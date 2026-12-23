@@ -2,7 +2,7 @@
 import re
 from collections import Counter
 from datetime import date
-from retrieval import STOP
+from .retrieval import STOP
 
 
 def words(text):

@@ -3,11 +3,11 @@ import json
 import os
 from http.client import HTTPSConnection, HTTPException
 from pathlib import Path
-from cached_sf import Cached
+from .cached_sf import Cached
 
 HOST="www.closerouter.site"
 PATH="/v1/chat/completions"
-KEY=Path(__file__).resolve().with_name("closerouter-key.txt")
+KEY=Path(os.environ.get("MEMO_CLOSEROUTER_KEY_FILE", Path(__file__).resolve().parents[1] / "closerouter-key.txt"))
 QA="cannbot-qwen3.8-flash"
 JUDGE="deepseek-v4-flash"
 BLIND=["glm-5.3-flash",JUDGE,QA]

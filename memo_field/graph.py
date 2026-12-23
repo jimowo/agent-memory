@@ -3,7 +3,7 @@ import calendar
 import re
 from datetime import date, timedelta
 from unicodedata import normalize
-from retrieval import STOP
+from .retrieval import STOP
 
 # Optional concept edges for broad questions whose answers often use examples.
 CONCEPTS = (

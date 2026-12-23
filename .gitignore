@@ -18,6 +18,11 @@ closerouter-key.txt
 logs/
 cache/
 **/closerouter/closerouter/
-v010/longmem/closerouter/
-v010/closerouter/selective/closerouter/
-v010/retry_main.txt
+**/v010/longmem/closerouter/
+**/v010/closerouter/selective/closerouter/
+**/v010/retry_main.txt
+
+.replay-*/
+*.egg-info/
+build/
+dist/

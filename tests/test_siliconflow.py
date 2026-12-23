@@ -1,11 +1,11 @@
 import unittest
 from unittest.mock import patch
 import json
-import memo_siliconflow as sf
+from memo_field import memo_siliconflow as sf
 
 
 class Integration(unittest.TestCase):
-    @patch("memo_siliconflow.HTTPSConnection")
+    @patch("memo_field.memo_siliconflow.HTTPSConnection")
     def test_flow(self,http):
         c = sf.Client("dummy")
         response = http.return_value.getresponse.return_value
@@ -24,7 +24,7 @@ class Integration(unittest.TestCase):
         with self.assertRaises(ValueError):
             c.post("/v1/rerank",{})
 
-    @patch("memo_siliconflow.HTTPSConnection")
+    @patch("memo_field.memo_siliconflow.HTTPSConnection")
     def test_blocked(self,http):
         http.return_value.connect.side_effect=PermissionError()
         with patch.object(sf.Path,"read_text") as read:

@@ -1,8 +1,10 @@
 # memo-field · 记忆场路线图
 
+> 这是 v0.6 时的计划与命令存档。当前入口见[评测指南](../benchmarks/README.md)，后续决策见[开发路线](../ROADMAP.md)。
+
 更新于 2026-12-21 · 核心版本 v0.5 · v0.6 全量检索评测完成
 
-**当前决策**　保留本地 Graph 为默认检索。[全量结果](FULL.md) 显示重排贡献主要收益，下一步验证回答质量。
+**当前决策**　保留本地 Graph 为默认检索。[全量结果](../benchmarks/results/v06/FULL.md) 显示重排贡献主要收益，下一步验证回答质量。
 
 ## 已交付与评测基线
 
@@ -14,16 +16,16 @@
 | v0.4 Field | 事件聚合、动态扩散、反馈权重 | 73.06% | 80.82% | 65.86% | 13.57% |
 | v0.5 Rules | 事实候选、摘要、检索键、来源追踪 | 73.26% | 80.17% | 66.10% | 13.21% |
 
-数据来自 [LoCoMo](https://github.com/snap-research/locomo) 的 10 组对话、5,882 条发言。1,986 道题中排除 446 道对抗题、7 道证据标注异常题，保留 1,533 道。开发期间查看过全量结果，以上为回归基线。详见 [README](README.md)。
+数据来自 [LoCoMo](https://github.com/snap-research/locomo) 的 10 组对话、5,882 条发言。1,986 道题中排除 446 道对抗题、7 道证据标注异常题，保留 1,533 道。开发期间查看过全量结果，以上为回归基线。详见 [README](../README.md)。
 
 Hit@K 衡量至少找回一条证据的题目比例。Recall@K 先算每道题的证据覆盖比例，再取平均。多跳全部命中要求找齐该题全部证据。每条发言独占一个名额。问答 Token F1 和模型裁判准确率单独报告。
 
 ## v0.6 · 硅基流动真实模型评测
 
 - [x] 接入 Qwen3-Embedding-4B 和 Qwen3-Reranker-4B。Windows 本机合成样例 Hit@1 成功，两次向量请求分别报告 25、9 tokens，重排用量未知。
-- [x] [联调脚本](memo_siliconflow.py) 和 [小样本评测](bench_siliconflow.py) 已落盘。24 项本地测试通过。
+- [x] [联调脚本](../memo_field/memo_siliconflow.py) 和 [小样本评测](../benchmarks/scripts/v0.6/bench_siliconflow.py) 已落盘。24 项本地测试通过。
 - [x] 首组 10 题验证完成。
-- [x] [全量脚本](full_sf.py) 独立建库、缓存、退避与续跑，[汇总脚本](report_sf.py) 输出逐题结果。
+- [x] [全量脚本](../benchmarks/scripts/v0.6/full_sf.py) 独立建库、缓存、退避与续跑，[汇总脚本](../benchmarks/scripts/v0.6/report_sf.py) 输出逐题结果。
 - [x] 已按账单单价估算新增费用 1.48 元，实际扣费待核对。
 
 | 对照组 | 输入与排序 | 主要判断 |
@@ -52,8 +54,8 @@ python bench_siliconflow.py --limit 10 --max-requests 100 --execute
 ### v0.7 · 端到端问答与消融
 
 - [ ] 固定回答模型、裁判、提示词和五条原文证据预算，分别开关 LLM 写入、Embedding 和 Reranker。检索前不得访问参考答案。
-- [ ] 将 [LoCoMo 评测](bench_locomo.py) 的统一阅读器接入四路候选。抽查裁判分歧，单独测试拒答与旧事实误召回。
-- [ ] 跑通 [LongMemEval](bench_longmemeval.py) 完整数据和官方评分流程。当前仅验证过单题样例，检索命中但抽取回答错误。
+- [ ] 将 [LoCoMo 评测](../benchmarks/bench_locomo.py) 的统一阅读器接入四路候选。抽查裁判分歧，单独测试拒答与旧事实误召回。
+- [ ] 跑通 [LongMemEval](../benchmarks/bench_longmemeval.py) 完整数据和官方评分流程。当前仅验证过单题样例，检索命中但抽取回答错误。
 
 ### v0.8 · 存储与规模验证
 
@@ -67,5 +69,4 @@ python bench_siliconflow.py --limit 10 --max-requests 100 --execute
 - [ ] 对照无记忆、Graph 和候选增强方案，按任务成功率、错误记忆引用率、时延和费用选择发布配置。
 - [ ] 验证旧库迁移、备份恢复、MCP 兼容和离线降级，发布可复现评测记录。
 
-[首组 10 题实测结果](PILOT.md) 已完成，费用待核对，全量结果见上文。
-
+[首组 10 题实测结果](../benchmarks/results/v06/PILOT.md) 已完成，费用待核对，全量结果见上文。

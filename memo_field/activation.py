@@ -4,7 +4,7 @@ from datetime import date
 from math import log, sqrt
 import re
 
-from retrieval import STOP
+from .retrieval import STOP
 
 
 def install(db):

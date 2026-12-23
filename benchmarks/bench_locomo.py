@@ -1,10 +1,10 @@
-"""Run python bench_locomo.py path/to/locomo10.json. No LLM or network required."""
+"""Run python -m benchmarks.bench_locomo path/to/locomo10.json. No LLM or network required."""
 import json
 import re
 import argparse
-from enrichment import chat
-from graph import event_day
-from reader import answer, token_f1
+from memo_field.enrichment import chat
+from memo_field.graph import event_day
+from memo_field.reader import answer, token_f1
 from collections import defaultdict
 from statistics import mean
 from time import perf_counter_ns
