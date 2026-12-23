@@ -4,7 +4,7 @@
 
 ## 安装与数据范围
 
-在仓库根目录即可运行 `python -m memo_field tools`。若希望从其他工作目录调用，可用 `python -m pip install .`，再执行 `memo-field tools`。Python 包和 MCP 继续使用离线核心版本 0.5.0，v0.15 标识评测迭代。
+在仓库根目录即可运行 `python -m memo_field tools`。若希望从其他工作目录调用，可用 `python -m pip install .`，再执行 `memo-field tools`。Python 包和 MCP 共用 `memo_field.__version__`。独立 Python 二读模块见 [liteFTP 预发行说明](rc014.md)，v0.15 标识评测迭代。
 
 `Field(path, user, space)` 固定一个用户和空间。相对数据库路径从调用进程的工作目录解析，父目录必须存在。生产数据建议用绝对路径，首次升级前备份旧库。每次召回都写调用记录，SQLite 单写者和同步模型调用会限制并发。
 

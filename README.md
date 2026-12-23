@@ -4,7 +4,11 @@
 
 [快速上手](#快速上手) · [Python 与 MCP](docs/usage.md) · [开发路线与 RC 选型](ROADMAP.md) · [评测与复现](benchmarks/README.md)
 
-**最新研究进展 · v0.15**　已冻结 [BCD2](benchmarks/results/v015/candidates/BCD2.json) 和 [ABCD2](benchmarks/results/v015/candidates/ABCD2.json) 两个问答候选。默认安装提供离线 Graph 检索。模型问答与候选复现单独放在 `benchmarks/`，运行快速示例无需密钥。
+**预发行版 · [v0.14.0-rc.1 · liteFTP](docs/rc014.md)**　[GitCode 下载](https://gitcode.com/qq_37917228/memo-field/releases) · [跑分对比](#longmemeval-s-跑分对比) · [核心能力与整合计划](docs/integration-plan.md)
+
+`main` 跟进最新开发，每个 RC 用独立 Git 标签固定。当前 Python 包提供可选的 `memo_field.liteftp.refine`，接收外部排名和初答，执行按需补检、Top 30 二读与偏好阅读。默认检索不联网。
+
+**最新研究进展 · v0.15**　已冻结 [BCD2](benchmarks/results/v015/candidates/BCD2.json) 和 [ABCD2](benchmarks/results/v015/candidates/ABCD2.json) 两个问答候选。默认安装提供离线 Graph 检索。完整问答实验与候选复现放在 `benchmarks/`，运行快速示例无需密钥。
 
 ## 快速上手
 
@@ -48,6 +52,32 @@ python -m memo_field --db memo.sqlite --user demo --space project mcp
 ```
 
 第二条命令启动 stdio 服务，等待客户端输入。[客户端配置与模型选项](docs/usage.md)包含绝对路径示例。原有 `python memo_field.py` 入口继续可用。用户与空间用于逻辑隔离，数据库文件需由调用方保护。
+
+## LongMemEval-S 跑分对比
+
+### 相同 500 题与本地评分规则
+
+| 系统与配置 | 总准确率 | 可答题正确 | 无答案通过 |
+|---|---:|---:|---:|
+| **memo-field v0.14 RC1 · liteFTP** | **93.6%** | 439/470 | 29/30 |
+| memo-field v0.14 · liteFP | 93.0% | 436/470 | 29/30 |
+| Mem0 OSS · GPT-5 抽取 | 91.6% | 428/470 | 30/30 |
+| Mem0 OSS · GPT-OSS-120B 抽取 | 89.8% | 421/470 | 28/30 |
+
+liteFTP 比 Mem0 GPT-5 公开输出重评多答对 **10/500**，无答案少通过 1 题。memo-field 使用 Qwen3.8 Flash 回答，Mem0 使用 GPT-5 回答。两者沿用项目 DeepSeek V4 Flash 评分流程和固定拒答规则。只重评了 [Mem0 公开答案](https://github.com/mem0ai/memory-benchmarks/tree/4b61c5d31b9c668a12b4f5e78064248a02c82d2b/results/oss)，没有重跑对方的建库与检索。题目和分歧分析曾用于调优，结果仅作回归参考。[本项目消融](benchmarks/results/v014/REPORT.md) · [重评记录](benchmarks/results/comparison/v012/REPORT.md)
+
+### 其他公开结果（不同模型与裁判）
+
+| 系统 | LongMemEval-S 准确率 | 测试来源 |
+|---|---:|---|
+| Hindsight v0.4.19 | 94.6% | [官方单查询，Gemini 回答和评分](https://hindsight.ai/articles/longmemeval-explained) |
+| EverOS | 80.4% | OmniMemEval 自托管复现 |
+| Graphiti / Zep | 79.8% | OmniMemEval 自托管复现 |
+| Hindsight | 72.2% | OmniMemEval 自托管复现 |
+| MemMachine | 63.6% | OmniMemEval 自托管复现 |
+| Cognee | 51.8% | OmniMemEval 自托管复现 |
+
+[OmniMemEval 结果表](https://github.com/MemTensor/OmniMemEval/blob/main/docs/user_memory/benchmark_results/longmemeval.md)使用其[评测协议](https://github.com/MemTensor/OmniMemEval/blob/main/docs/user_memory/results.md)。同一系统在不同协议下得分可能相差很大，两表不能合并排名。以上均为问答准确率，不能用作默认 Graph 检索的召回率或独立二读模块的准确率。
 
 ## v0.15 评测结果
 

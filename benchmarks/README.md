@@ -10,6 +10,7 @@
 |---|---|---|
 | `python -m unittest -q` | 当前核心、CLI、MCP、适配器 | 仓库文件 |
 | `python -m benchmarks verify` | 检查 BCD2 和 ABCD2 各 700 条记录及父快照完整性 | 仓库文件 |
+| `python -m benchmarks.rc014` | 核对 liteFTP 两套冻结结果 | 加 `--replay` 用本地缓存验证包内二读模块，见 [RC 说明](../docs/rc014.md) |
 | `python -m benchmarks test` | 版本实验的回归测试 | 缺少 BEAM 分片时跳过依赖该分片的测试 |
 | `python -m benchmarks replay` | 用原始缓存逐题重放 ABCD、ABCD2、BCD2 共 2,100 份输出 | 两套原始数据、DuckDB、检索及模型请求缓存 |
 

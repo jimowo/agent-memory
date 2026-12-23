@@ -4,6 +4,7 @@ import json
 import sqlite3
 import sys
 
+from ._version import __version__
 from .field import Field
 
 TOOLS = ("remember","recall","timeline","conflicts","resolve","explain","outcome","forget","episode","profile")
@@ -52,7 +53,7 @@ def serve(field):
             method, params = req["method"], req.get("params",{})
             if method == "initialize":
                 reply["result"] = {"protocolVersion":version,"capabilities":{"tools":{}},
-                                   "serverInfo":{"name":"memo-field","version":"0.5.0"}}
+                                   "serverInfo":{"name":"memo-field","version":__version__}}
             elif method == "ping":
                 reply["result"] = {}
             elif method == "tools/list":

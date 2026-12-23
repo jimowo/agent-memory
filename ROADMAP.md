@@ -1,6 +1,8 @@
 # memo-field 开发路线与版本选型
 
-**当前状态**　离线核心沿用 v0.5 的 Graph 默认检索。评测分支已冻结 v0.15 的 **BCD2** 和 **ABCD2**。历史上明确命名并冻结的发布候选是 **v0.10 RC、RC2**。本次冻结没有修改默认配置，也没有把 v0.15 提升为新的 RC。
+**发布管理**　`main` 保持最新，预发行版本使用不可移动的带注释标签。[v0.14.0-rc.1](docs/rc014.md) 选定 liteFTP 作为 Python 二读模块 RC，依据是 LongMemEval-S 全量准确率。此次发布晚于 v0.15 研究冻结。后续整合见[能力审计与发布计划](docs/integration-plan.md)。
+
+**研究冻结时的状态**　离线核心沿用 v0.5 的 Graph 默认检索。评测分支已冻结 v0.15 的 **BCD2** 和 **ABCD2**。历史上明确命名并冻结的发布候选是 **v0.10 RC、RC2**。本次冻结没有修改默认配置，也没有把 v0.15 提升为新的 RC。
 
 [本地使用](README.md) · [早期路线图与联调命令](docs/ROADMAP_v06.md) · [v0.15 完整消融](benchmarks/results/v015/ablation/REPORT.md) · [最新冻结清单](benchmarks/results/v015/candidates/sha256.json)
 
