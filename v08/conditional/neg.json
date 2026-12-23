@@ -1,0 +1,2101 @@
+[
+  {
+    "question": "What did Caroline and her family see during their camping trip last year?",
+    "conversation": 1,
+    "ev": {
+      "D10:14": {
+        "date": "2023-07-20",
+        "text": "Melanie: I'll always remember our camping trip last year when we saw the Perseid meteor shower. It was so amazing lying there and watching the sky light up with streaks of light. We all made wishes and felt so at one with the universe. That's a memory I'll never forget."
+      },
+      "D10:13": {
+        "date": "2023-07-20",
+        "text": "Caroline: Wow, Mel, that's awesome! What's your best camping memory?"
+      },
+      "D10:11": {
+        "date": "2023-07-20",
+        "text": "Caroline: Sounds special, those beach trips! Do you have any other summer traditions you all do together? Create those memories!"
+      },
+      "D9:10": {
+        "date": "2023-07-17",
+        "text": "Caroline: Seeing my mentee's face light up when they saw the support was the best! Such a special moment."
+      },
+      "D12:15": {
+        "date": "2023-08-17",
+        "text": "Caroline: I'm always here for you, Mel! We had a blast last year at the Pride fest. Those supportive friends definitely make everything worth it!"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D10:14",
+      "D10:13",
+      "D10:11",
+      "D9:10",
+      "D12:15"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What activity did Melanie used to do with her dad?",
+    "conversation": 1,
+    "ev": {
+      "D13:7": {
+        "date": "2023-08-23",
+        "text": "Caroline: That's so funny! I used to go horseback riding with my dad when I was a kid, we'd go through the fields, feeling the wind. It was so special. I've always had a love for horses!"
+      },
+      "D15:10": {
+        "date": "2023-08-28",
+        "text": "Melanie: That's great news, Caroline! Love seeing your dedication to helping others. Any specific projects or activities you're looking forward to there?"
+      },
+      "D5:4": {
+        "date": "2023-07-03",
+        "text": "Melanie: Wow, Caroline! That's great! I just signed up for a pottery class yesterday. It's like therapy for me, letting me express myself and get creative. Have you found any activities that make you feel the same way?"
+      },
+      "D16:20": {
+        "date": "2023-09-13",
+        "text": "Melanie: Yeah, it was so much fun! Those joyful moments definitely show us life's beauty."
+      },
+      "D13:8": {
+        "date": "2023-08-23",
+        "text": "Melanie: Wow, that sounds great - I agree, they're awesome. Here's a photo of my horse painting I did recently."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D13:7",
+      "D15:10",
+      "D5:4",
+      "D16:20",
+      "D13:8"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "How did Caroline feel about her family after the accident?",
+    "conversation": 1,
+    "ev": {
+      "D2:6": {
+        "date": "2023-05-25",
+        "text": "Caroline: That's great, Mel! Taking time for yourself is so important. You're doing an awesome job looking after yourself and your family!"
+      },
+      "D18:6": {
+        "date": "2023-10-20",
+        "text": "Caroline: The kids look so cute, Mel! I bet they bring lots of joy. How did they handle the accident?"
+      },
+      "D18:5": {
+        "date": "2023-10-20",
+        "text": "Melanie: Yeah, you're right, Caroline. Family's super important to me. Especially after the accident, I've thought a lot about how much I need them. They mean the world to me and I'm so thankful to have them. Thankfully, they enjoyed the Grand Canyon a lot!"
+      },
+      "D18:2": {
+        "date": "2023-10-20",
+        "text": "Caroline: Oops, sorry 'bout the accident! Must have been traumatizing for you guys. Thank goodness your son's okay. Life sure can be a roller coaster."
+      },
+      "D14:7": {
+        "date": "2023-08-25",
+        "text": "Caroline: Thanks, Melanie! I painted it after I visited the beach last week. Just seeing the sun dip below the horizon, all the amazing colors - it was amazing and calming. So I just had to try to capture that feeling in my painting."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D2:6",
+      "D18:6",
+      "D18:5",
+      "D18:2",
+      "D14:7"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What does Caroline say running has been great for?",
+    "conversation": 1,
+    "ev": {
+      "D10:1": {
+        "date": "2023-07-20",
+        "text": "Caroline: Hey Melanie! Just wanted to say hi!"
+      },
+      "D7:23": {
+        "date": "2023-07-12",
+        "text": "Caroline: Cool, Melanie! Running can really boost your mood. Keep it up!"
+      },
+      "D7:21": {
+        "date": "2023-07-12",
+        "text": "Caroline: Wow! What got you into running?"
+      },
+      "D7:22": {
+        "date": "2023-07-12",
+        "text": "Melanie: I've been running farther to de-stress, which has been great for my headspace."
+      },
+      "D7:19": {
+        "date": "2023-07-12",
+        "text": "Caroline: Love that purple color! For walking or running?"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D10:1",
+      "D7:23",
+      "D7:21",
+      "D7:22",
+      "D7:19"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What does Caroline love most about camping with her family?",
+    "conversation": 1,
+    "ev": {
+      "D8:31": {
+        "date": "2023-07-15",
+        "text": "Caroline: Wow, Mel, family love and support is the best!"
+      },
+      "D18:20": {
+        "date": "2023-10-20",
+        "text": "Caroline: Wow, that's awesome! What do you love most about camping with your fam?"
+      },
+      "D6:16": {
+        "date": "2023-07-06",
+        "text": "Melanie: Glad you have support, Caroline! Unconditional love is so important. Here's a pic of my family camping at the beach. We love it, it brings us closer!"
+      },
+      "D10:13": {
+        "date": "2023-07-20",
+        "text": "Caroline: Wow, Mel, that's awesome! What's your best camping memory?"
+      },
+      "D8:32": {
+        "date": "2023-07-15",
+        "text": "Melanie: Yeah, Caroline, my family's been great - their love and support really helped me through tough times. It's awesome! We even went on another camping trip in the forest."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D8:31",
+      "D18:20",
+      "D6:16",
+      "D10:13",
+      "D8:32"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What is Gina's attitude towards participating in the dance festival?",
+    "conversation": 2,
+    "ev": {
+      "D12:15": {
+        "date": "2023-05-27",
+        "text": "Gina: Yeah Jon, you've got the right attitude! Keep learning and growing through it all. Keep going!"
+      },
+      "D1:25": {
+        "date": "2023-01-20",
+        "text": "Gina: Wow, it looks awesome! Are they yours at the festival? They're so graceful!"
+      },
+      "D5:19": {
+        "date": "2023-02-08",
+        "text": "Gina: This is the right attitude! How have you been juggling dance and business goals?"
+      },
+      "D1:27": {
+        "date": "2023-01-20",
+        "text": "Gina: Wow, they look great! Can't wait to see them rock the festival. Gonna be awesome!"
+      },
+      "D1:26": {
+        "date": "2023-01-20",
+        "text": "Jon: Yeah, they're the ones performing at the festival! They've been practicing hard and will definitely impress with their grace and skill."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": [
+      "2",
+      "4"
+    ],
+    "competing_time": false,
+    "flag": "N",
+    "kept": [
+      "D1:25",
+      "D1:27"
+    ],
+    "filtered": true,
+    "fallback": false,
+    "retried": false,
+    "check": null,
+    "prediction": "Enthusiastic"
+  },
+  {
+    "question": "What did Gina receive from a dance contest?",
+    "conversation": 2,
+    "ev": {
+      "D9:10": {
+        "date": "2023-04-09",
+        "text": "Gina: Hey Jon! Got your back - dance is awesome for expressing yourself and finding happiness. Here's one of my trophies from a dance contest, nice reminder of the hard work, dedication and joy it brings."
+      },
+      "D1:23": {
+        "date": "2023-01-20",
+        "text": "Gina: Wow, it looks great! What dances do you practice? Got any projects planned?"
+      },
+      "D2:9": {
+        "date": "2023-01-29",
+        "text": "Gina: Sounds great! Marley's perfect; it's got the right amount of grip and movement. Can't wait to see your dance studio done!"
+      },
+      "D1:7": {
+        "date": "2023-01-20",
+        "text": "Gina: Wow Jon, same here! Dance is pretty much my go-to for stress relief. Got any fave styles?"
+      },
+      "D5:15": {
+        "date": "2023-02-08",
+        "text": "Gina: Thanks! Got the tattoo a few years ago, it stands for freedom - dancing without worrying what people think. A reminder to follow my passions and express myself."
+      }
+    },
+    "baseline": "trophy",
+    "pair": null,
+    "competing_time": false,
+    "flag": "C",
+    "kept": [
+      "D9:10"
+    ],
+    "filtered": true,
+    "fallback": false,
+    "retried": false,
+    "check": null,
+    "prediction": "trophy"
+  },
+  {
+    "question": "What did Jon design for his store?",
+    "conversation": 2,
+    "ev": {
+      "D3:5": {
+        "date": "2023-02-01",
+        "text": "Jon: Wow, it looks great! Must've taken you ages to design it. What made you pick out the furniture and decor?"
+      },
+      "D8:21": {
+        "date": "2023-04-03",
+        "text": "Jon: Gina, good luck with your store!"
+      },
+      "D16:5": {
+        "date": "2023-06-21",
+        "text": "Gina: This design reminds me of the grit it takes to stand out and face challenges."
+      },
+      "D5:6": {
+        "date": "2023-02-08",
+        "text": "Jon: It looks awesome. Your commitment and creativity in your business really stands out. How'd you come up with these cool designs?"
+      },
+      "D3:7": {
+        "date": "2023-02-01",
+        "text": "Jon: Your store looks great - your customers will be so comfy."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D3:5",
+      "D8:21",
+      "D16:5",
+      "D5:6",
+      "D3:7"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What does Jon's tattoo symbolize?",
+    "conversation": 2,
+    "ev": {
+      "D5:14": {
+        "date": "2023-02-08",
+        "text": "Jon: Love the tattoo, did you just get it?"
+      },
+      "D5:15": {
+        "date": "2023-02-08",
+        "text": "Gina: Thanks! Got the tattoo a few years ago, it stands for freedom - dancing without worrying what people think. A reminder to follow my passions and express myself."
+      },
+      "D17:20": {
+        "date": "2023-07-09",
+        "text": "Jon: Bye!"
+      },
+      "D15:17": {
+        "date": "2023-06-19",
+        "text": "Jon: Agreed!"
+      },
+      "D5:13": {
+        "date": "2023-02-08",
+        "text": "Gina: This quote kept me positive through tough times. We all need a push sometimes, right? Even made a tattoo to remind myself about it."
+      }
+    },
+    "baseline": "freedom",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D5:14",
+      "D5:15",
+      "D17:20",
+      "D15:17",
+      "D5:13"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": false,
+    "check": "MISMATCH",
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "Why did Gina shut down her bank account?",
+    "conversation": 2,
+    "ev": {
+      "D18:15": {
+        "date": "2023-07-21",
+        "text": "Gina: Let's create some cool content and manage your social media accounts."
+      },
+      "D8:1": {
+        "date": "2023-04-03",
+        "text": "Jon: Hey Gina, I had to shut down my bank account. It was tough, but I needed to do it for my biz."
+      },
+      "D12:17": {
+        "date": "2023-05-27",
+        "text": "Gina: Keep it up!"
+      },
+      "D17:15": {
+        "date": "2023-07-09",
+        "text": "Gina: You got this, Jon! Don't let the bumps in the road bring you down. Keep going and make your dreams a reality! I'm rooting for you!"
+      },
+      "D5:11": {
+        "date": "2023-02-08",
+        "text": "Gina: It's tough starting a biz, but don't let it get you down. You can make your studio work, I'm sure. And remember, I'm always here for you."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D18:15",
+      "D8:1",
+      "D12:17",
+      "D17:15",
+      "D5:11"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "How did Maria describe her kids' reaction at the military memorial?",
+    "conversation": 3,
+    "ev": {
+      "D27:12": {
+        "date": "2023-08-03",
+        "text": "Maria: Imagining visiting a military memorial makes me feel humble too. It's important for younger generations to remember and appreciate those who served."
+      },
+      "D27:9": {
+        "date": "2023-08-03",
+        "text": "John: Wow, Maria, that's so cool that you're making a difference like that! You're so inspiring. Last week, we had a meaningful experience at a military memorial. It really made an impact on my kids."
+      },
+      "D22:8": {
+        "date": "2023-07-05",
+        "text": "Maria: Yeah, memories and motivators definitely help us stay on track and keep us going."
+      },
+      "D24:2": {
+        "date": "2023-07-17",
+        "text": "Maria: Wow, John! That sounds awesome. It's so important to appreciate and support those who served in the military. Did you learn anything cool during your visit?"
+      },
+      "D27:8": {
+        "date": "2023-08-03",
+        "text": "Maria: One of the residents at the shelter, Cindy, wrote it. It's a heartfelt expression of gratitude and shows the impact of the support they receive."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D27:12",
+      "D27:9",
+      "D22:8",
+      "D24:2",
+      "D27:8"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What kind of food did Maria have on her dinner spread with her father?",
+    "conversation": 3,
+    "ev": {
+      "D13:16": {
+        "date": "2023-05-04",
+        "text": "Maria: Wow, John! It's great when you have that kind of support. My mom and I made some dinner together last night!"
+      },
+      "D20:13": {
+        "date": "2023-06-27",
+        "text": "Maria: Thanks, John! Gonna continue doing it - it's my way of spreading kindness and positivity."
+      },
+      "D32:16": {
+        "date": "2023-08-16",
+        "text": "Maria: Yeah, John! Let's keep spreading kindness. It's awesome to know we can bring joy and comfort to those who need it."
+      },
+      "D5:14": {
+        "date": "2023-01-28",
+        "text": "Maria: That's sweet. Spreading kindness and support can really make a difference, especially when someone is feeling down. Thanks for sharing."
+      },
+      "D2:21": {
+        "date": "2022-12-22",
+        "text": "Maria: Woah, that's a nice pic, John! You all obviously had a blast at dinner. Nothing beats getting together with loved ones for a good meal - it makes some awesome memories!"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D13:16",
+      "D20:13",
+      "D32:16",
+      "D5:14",
+      "D2:21"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What cause did the 5K charity run organized by Maria support?",
+    "conversation": 3,
+    "ev": {
+      "D10:10": {
+        "date": "2023-04-07",
+        "text": "Maria: Last weekend I did something new that had an impact on me. I participated in a 5K charity run for a homeless shelter. It was awesome being surrounded by people all there for the same cause. There's something special about the energy and sense of unity. It was truly rewarding and reminded me why I'm passionate about charity work."
+      },
+      "D29:5": {
+        "date": "2023-08-09",
+        "text": "Maria: John, that's awesome! That is such an important cause. It's an honor to know someone like you who takes initiative. The photo you shared is so powerful! Could you tell me more about how you organized the run?"
+      },
+      "D29:4": {
+        "date": "2023-08-09",
+        "text": "John: I set up a 5K charity run in our neighborhood. It was all for a good cause - to help out veterans and their families. We were able to raise some funds! Here's a pic from the day."
+      },
+      "D10:12": {
+        "date": "2023-04-07",
+        "text": "Maria: Here's a pic from the event! The energy was great, it was inspiring seeing everyone come together for a shared cause. It was awesome!"
+      },
+      "D11:16": {
+        "date": "2023-04-10",
+        "text": "Maria: We organized a meal for the shelter residents and I helped with getting everything ready. It was cool to see everyone together, eating and supporting each other."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D10:10",
+      "D29:5",
+      "D29:4",
+      "D10:12",
+      "D11:16"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "How is John's new puppy adjusting to its new home?",
+    "conversation": 3,
+    "ev": {
+      "D19:18": {
+        "date": "2023-06-16",
+        "text": "John: Thanks, Maria! I usually work during regular work hours, but sometimes I bring work home too."
+      },
+      "D31:19": {
+        "date": "2023-08-13",
+        "text": "John: Thanks, Maria! We love being outdoors - going for hikes, hanging out at the park, having picnics - plus playing board games and having movie nights at home. "
+      },
+      "D13:3": {
+        "date": "2023-05-04",
+        "text": "John: I just started going to boot camps with my fam last month. It's good for bonding and getting fit."
+      },
+      "D13:33": {
+        "date": "2023-05-04",
+        "text": "John: Yeah, Maria! We gotta push ourselves out of our comfort zones to experience new things and learn!"
+      },
+      "D30:1": {
+        "date": "2023-08-11",
+        "text": "Maria: Hey John! Long time no talk! Guess what - I got a puppy two weeks ago! Her name's Coco and she's adorable."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D19:18",
+      "D31:19",
+      "D13:3",
+      "D13:33",
+      "D30:1"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "Why did Maria start blogging about politics and policies?",
+    "conversation": 3,
+    "ev": {
+      "D12:4": {
+        "date": "2023-04-18",
+        "text": "Maria: Wow, John! Your hard work will definitely start conversations and create positive change. What policies have you been focusing on lately?"
+      },
+      "D12:2": {
+        "date": "2023-04-18",
+        "text": "Maria: Hey John, glad to hear you're fired up about something! Blogging can really make a difference. I agree that education and infrastructure are key to our community's growth."
+      },
+      "D12:3": {
+        "date": "2023-04-18",
+        "text": "John: Thanks, Maria! It's been great to talk to someone who understands the importance of these issues. Digging deeper into the political system has been eye-opening, so I'm researching policies and writing about my thoughts and ideas. Hoping to raise awareness and start conversations to create positive change."
+      },
+      "D12:1": {
+        "date": "2023-04-18",
+        "text": "John: Hey Maria, hope you're doing okay. Since we chatted last, I've been blogging about politics and the government. It's been a really satisfying experience and I care about making a real impact. We need way better education and infrastructure and I know firsthand how this impacts neighborhoods."
+      },
+      "D12:5": {
+        "date": "2023-04-18",
+        "text": "John: Recently, education reform and infrastructure development. Good access to quality education and updated infrastructure are key to a thriving and successful community. My goal is to get conversations going and get people involved by sharing ideas and taking action. It's really empowering to know I can help make a difference in people's lives."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D12:4",
+      "D12:2",
+      "D12:3",
+      "D12:1",
+      "D12:5"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What color did Joanna choose for her hair?",
+    "conversation": 4,
+    "ev": {
+      "D7:4": {
+        "date": "2022-04-15",
+        "text": "Joanna: Wow, your new hair color looks amazing! What made you choose that shade? Tell me all about it!"
+      },
+      "D7:5": {
+        "date": "2022-04-15",
+        "text": "Nate: Thanks Jo! I picked this color because it's bright and bold - like me! I wanted to stand out from the regular options."
+      },
+      "D7:2": {
+        "date": "2022-04-15",
+        "text": "Joanna: Wow, Nate! Can't wait to see it. Must feel so liberating! How're you feeling?"
+      },
+      "D5:5": {
+        "date": "2022-03-18",
+        "text": "Joanna: That pic's adorable! They always look so relaxed outside. What made you choose them as pets?"
+      },
+      "D21:7": {
+        "date": "2022-09-14",
+        "text": "Joanna: Wow, that looks amazing, Nate! I love the color and texture. It's great that you're making these options. Could you share the recipe? I'd love to try making it sometime!"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D7:4",
+      "D7:5",
+      "D7:2",
+      "D5:5",
+      "D21:7"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What filling did Nate use in the cake he made recently in May 2022?",
+    "conversation": 4,
+    "ev": {
+      "D3:12": {
+        "date": "2022-02-07",
+        "text": "Nate: Well I also made a dairy-free chocolate cake with berries on it the other day, maybe you would like that!"
+      },
+      "D21:14": {
+        "date": "2022-09-14",
+        "text": "Nate: That cake looks amazing, Joanna! How did you make it?"
+      },
+      "D22:8": {
+        "date": "2022-10-06",
+        "text": "Nate: I watched \"Little Women\" recently, and it was great! The acting was awesome and the story was so captivating. Definitely a good one!"
+      },
+      "D10:9": {
+        "date": "2022-05-02",
+        "text": "Joanna: Not much is new other than the screenplay. Been working on some projects and testing out dairy-free dessert recipes for friends and fam. Here's a pic of a cake I made recently!"
+      },
+      "D26:14": {
+        "date": "2022-11-04",
+        "text": "Nate: Thanks! It feels good to use my skills to make a difference."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D3:12",
+      "D21:14",
+      "D22:8",
+      "D10:9",
+      "D26:14"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What game was the second tournament that Joanna won based on?",
+    "conversation": 4,
+    "ev": {
+      "D10:4": {
+        "date": "2022-05-02",
+        "text": "Nate: Gaming has been my focus - practicing a lot and even winning a few tournaments. Last week I won my second tournament!"
+      },
+      "D14:9": {
+        "date": "2022-06-03",
+        "text": "Joanna: Way to go, Nate! Congratulations on your victory in the tournament! It must feel great to be recognized for your gaming skills."
+      },
+      "D1:3": {
+        "date": "2022-01-21",
+        "text": "Nate: Hey Joanna! That's cool! I won my first video game tournament last week - so exciting!"
+      },
+      "D10:5": {
+        "date": "2022-05-02",
+        "text": "Joanna: Wow, congrats! What game were you playing?"
+      },
+      "D14:8": {
+        "date": "2022-06-03",
+        "text": "Nate: I've been doing great - I just won another regional video game tournament last week! It was so cool, plus I met some new people. Connecting with fellow gamers is always awesome."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D10:4",
+      "D14:9",
+      "D1:3",
+      "D10:5",
+      "D14:8"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What does Nate do after receiving a rejection from a production company?",
+    "conversation": 4,
+    "ev": {
+      "D14:2": {
+        "date": "2022-06-03",
+        "text": "Nate: Sorry to hear that, Joanna. Rejection stinks, but it doesn't mean you're not talented. Don't give up on your dreams!"
+      },
+      "D14:4": {
+        "date": "2022-06-03",
+        "text": "Nate: Sure, just make sure you keep going and believing in yourself. Did something happen with the company?"
+      },
+      "D24:13": {
+        "date": "2022-10-21",
+        "text": "Nate: Bummer, Joanna. Is this the one you sent to a film contest? Rejections suck, but don't forget they don't define you. Keep at it and you'll find the perfect opportunity."
+      },
+      "D24:12": {
+        "date": "2022-10-21",
+        "text": "Joanna: Well, I had a bit of a setback recently - another rejection from a production company."
+      },
+      "D14:5": {
+        "date": "2022-06-03",
+        "text": "Joanna: They just sent me a generic rejection letter without much feedback. It's disheartening not knowing why it didn't work out."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D14:2",
+      "D14:4",
+      "D24:13",
+      "D24:12",
+      "D14:5"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What type of diet do Joanna's turtles have?",
+    "conversation": 4,
+    "ev": {
+      "D1:12": {
+        "date": "2022-01-21",
+        "text": "Joanna: Cool, Nate! So we both have similar interests. What type of movies do you like best?"
+      },
+      "D8:14": {
+        "date": "2022-04-17",
+        "text": "Joanna: So cute! I love your turtles so much!"
+      },
+      "D25:20": {
+        "date": "2022-10-25",
+        "text": "Joanna: Wow, that's fascinating! It's interesting how they have such a varied diet, including insects. Do you have a favorite among their food choices?"
+      },
+      "D20:12": {
+        "date": "2022-09-05",
+        "text": "Joanna: Yep! I've been making all sorts of desserts that work for everyone's diets - cookies, pies, cakes - everything! I'll share more recipes with you soon."
+      },
+      "D25:19": {
+        "date": "2022-10-25",
+        "text": "Nate: They eat a combination of vegetables, fruits, and insects. They have a varied diet."
+      }
+    },
+    "baseline": "insects",
+    "pair": null,
+    "competing_time": false,
+    "flag": "C",
+    "kept": [
+      "D25:20",
+      "D25:19"
+    ],
+    "filtered": true,
+    "fallback": false,
+    "retried": false,
+    "check": null,
+    "prediction": "vegetables, fruits, and insects"
+  },
+  {
+    "question": "What did John recently start learning in addition to being part of a travel club and working on studies?",
+    "conversation": 5,
+    "ev": {
+      "D27:6": {
+        "date": "2024-01-02",
+        "text": "John: Wow! Impressive you're learning German. I know a bit of it myself and Spanish, it makes travel so much easier. How's it going with your language studies?\n"
+      },
+      "D21:9": {
+        "date": "2023-12-06",
+        "text": "Tim: Joined a travel club and, like I said, working on studies. Also picked up new skills. Recently started learning an instrument. Challenging but fun, always admired musicians. Finally giving it a go."
+      },
+      "D27:36": {
+        "date": "2024-01-02",
+        "text": "John: Yeah! That's why I love traveling - it's a way to learn about different cultures and places."
+      },
+      "D21:10": {
+        "date": "2023-12-06",
+        "text": "John: Learning an instrument is really cool. What instrument are you playing? What genres of music do you want to learn?"
+      },
+      "D18:8": {
+        "date": "2023-11-16",
+        "text": "John: Nice work! Breaking it down into smaller parts is definitely a smart move. I wish you all the best on your exams!"
+      }
+    },
+    "baseline": "an instrument",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D27:6",
+      "D21:9",
+      "D27:36",
+      "D21:10",
+      "D18:8"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": false,
+    "check": "MISMATCH",
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What did Tim celebrate at a restaurant with teammates?",
+    "conversation": 5,
+    "ev": {
+      "D12:11": {
+        "date": "2023-10-02",
+        "text": "Tim: Wow, a candlelit dance in a cozy restaurant! Sounds like a fairytale! So special to share with your loved ones. Weddings truly are the best!"
+      },
+      "D21:17": {
+        "date": "2023-12-06",
+        "text": "Tim: Thanks for the helpful advice. Creating a constructive atmosphere and setting an example by working hard can really inspire people. It\u2019s also inspiring to use our own stories to encourage others. Much appreciated!"
+      },
+      "D3:4": {
+        "date": "2023-07-16",
+        "text": "Tim: Wow, sounds awesome! Winning after that game must have felt amazing - what was it like? Did you celebrate afterward?"
+      },
+      "D3:5": {
+        "date": "2023-07-16",
+        "text": "John: We were all exhausted but so happy. After that, we celebrated at a restaurant, laughing and reliving the intense moments - it felt amazing!"
+      },
+      "D11:3": {
+        "date": "2023-09-21",
+        "text": "John: Yeah, something cool happened! I attended a local restaurant with some new teammates last week. It was great getting to know them better."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D12:11",
+      "D21:17",
+      "D3:4",
+      "D3:5",
+      "D11:3"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": "MISMATCH",
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What organization is Tim teaming up with for his charity work?",
+    "conversation": 5,
+    "ev": {
+      "D28:13": {
+        "date": "2024-01-07",
+        "text": "Tim: Great job organizing the event. That's really making a difference!"
+      },
+      "D6:18": {
+        "date": "2023-08-11",
+        "text": "Tim: Making a difference like that is truly amazing. I can't wait to see the impact it'll have. All the best for your charity work!"
+      },
+      "D6:16": {
+        "date": "2023-08-11",
+        "text": "Tim: Winning a title and making a difference off the court is inspiring. How do you plan to kick off your charity work?"
+      },
+      "D6:17": {
+        "date": "2023-08-11",
+        "text": "John: I'm teaming up with a local organization that helps disadvantaged kids with sports and school. I'm hoping to use my platform to have a positive impact on the community and inspire others as well."
+      },
+      "D25:11": {
+        "date": "2023-12-19",
+        "text": "Tim: Hard work pays off, right? What have you and your team been up to lately?"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D28:13",
+      "D6:18",
+      "D6:16",
+      "D6:17",
+      "D25:11"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What does Tim want to do after his basketball career?",
+    "conversation": 5,
+    "ev": {
+      "D11:14": {
+        "date": "2023-09-21",
+        "text": "Tim: Wow, that looks amazing! What do you love most about your basketball career?"
+      },
+      "D6:14": {
+        "date": "2023-08-11",
+        "text": "Tim: Wow! You really made your childhood dream come true. It's impressive how your dedication and hard work paid off. It's awesome how our passions shape our lives. Do you have any big goals for your basketball career?"
+      },
+      "D11:18": {
+        "date": "2023-09-21",
+        "text": "Tim: Awesome! It's great that you have goals both on and off the court. It's wise to think about the future and building your brand. What are your thoughts on life after basketball?"
+      },
+      "D11:17": {
+        "date": "2023-09-21",
+        "text": "John: Definitely! I'm focusing on better shooting and making more of an impact on the court. I want to be known as a consistent performer and help my team. Off the court, I'm also looking into more endorsements and building my brand. It's important for me to think about life after basketball."
+      },
+      "D11:15": {
+        "date": "2023-09-21",
+        "text": "John: Thanks! I love playing pro ball - it's a constant challenge and keeps me growing. There's nothing like seeing myself get better and beating goals. Plus, playing with my teammates and having the fans cheer is awesome. Basketball gives me a great sense of satisfaction and purpose."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D11:14",
+      "D6:14",
+      "D11:18",
+      "D11:17",
+      "D11:15"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "Who is one of Tim's sources of inspiration for painting?",
+    "conversation": 5,
+    "ev": {
+      "D15:5": {
+        "date": "2023-10-21",
+        "text": "Tim: Thanks! Books, movies, and real-life experiences all fire up my creativity. For example, reading about castles in the UK gave me loads of ideas. Plus, certain authors are like goldmines of inspiration for me. Connecting with the things I love makes writing even more fun."
+      },
+      "D7:14": {
+        "date": "2023-08-17",
+        "text": "Tim: Yeah, that's true. Having them there to cheer you on can be a powerful source of strength."
+      },
+      "D26:18": {
+        "date": "2023-12-26",
+        "text": "Tim: Her women's rights advocacy is also a huge inspiration to me! Seeing people use their platform for causes like gender equality is really inspiring. It's so cool to see people making a difference."
+      },
+      "D27:28": {
+        "date": "2024-01-02",
+        "text": "John: Yeah. His journey is really inspiring. I have a painting in my room to remind me to stay true and be a leader in everything I do."
+      },
+      "D27:27": {
+        "date": "2024-01-02",
+        "text": "Tim: Wow, Aragorn's story is so inspiring - from a ranger to king of Gondor. It's amazing how he grows and achieves redemption throughout his journey."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": [
+      "3",
+      "5"
+    ],
+    "competing_time": false,
+    "flag": "N",
+    "kept": [
+      "D15:5",
+      "D7:14",
+      "D26:18",
+      "D27:28",
+      "D27:27"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "books, movies, real-life experiences, certain authors, castles in the UK, women's rights advocacy, Aragorn's story"
+  },
+  {
+    "question": "How did Andrew hear about the workshop on bonding with pets?",
+    "conversation": 6,
+    "ev": {
+      "D6:3": {
+        "date": "2023-05-11",
+        "text": "Andrew: That's awesome! Glad have the opportunity to bond with your pets. That workshop sounds cool. Where did you hear about it? And the one in the picture is adorable!"
+      },
+      "D6:9": {
+        "date": "2023-05-11",
+        "text": "Andrew: Thanks! I'm excited to hear about it. Have a great time at the workshop!"
+      },
+      "D6:4": {
+        "date": "2023-05-11",
+        "text": "Audrey: I know right? I saw this workshop flyer at my local pet store. It was a positive reinforcement training class and I wanted to give it a shot. The volunteer in the store was nice enough to let me meet their dog \u2013 he was so friendly and playful!"
+      },
+      "D17:11": {
+        "date": "2023-08-24",
+        "text": "Andrew: Lucky you! Pets sure bring a lot of love and joy. Can't wait till Toby and I bond better."
+      },
+      "D26:8": {
+        "date": "2023-10-28",
+        "text": "Andrew: That's good to hear! Keep up the good work!"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D6:3",
+      "D6:9",
+      "D6:4",
+      "D17:11",
+      "D26:8"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What type of drink did Andrew recently try at a new spot in town?",
+    "conversation": 6,
+    "ev": {
+      "D3:11": {
+        "date": "2023-04-16",
+        "text": "Andrew: My girlfriend and I love to discover new places to eat around town. It's a great way to try something new and wind down after a long week."
+      },
+      "D25:3": {
+        "date": "2023-10-24",
+        "text": "Andrew: Ouch! Are you feeling better? Sending healing vibes to you and your pups. So I recently tried out this new spot in town that serves sushi and it was great. Do you have anything that you've been wanting to try lately?"
+      },
+      "D3:13": {
+        "date": "2023-04-16",
+        "text": "Andrew: We found an awesome cafe with amazing pastries - the smell was just irresistible!"
+      },
+      "D23:5": {
+        "date": "2023-10-13",
+        "text": "Andrew: So this new spot just opened the other day. It's awesome with a sick view and vibe."
+      },
+      "D24:2": {
+        "date": "2023-10-19",
+        "text": "Andrew: Hi Audrey! Pets really can make our lives better, huh? Speaking of which, I've got some awesome news -- I recently adopted another pup from a shelter. He's the best."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D3:11",
+      "D25:3",
+      "D3:13",
+      "D23:5",
+      "D24:2"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What type of dog was Audrey looking to adopt based on her living space?",
+    "conversation": 6,
+    "ev": {
+      "D5:4": {
+        "date": "2023-05-06",
+        "text": "Audrey: That's some good advice! It's important to consider the space and energy needs of a dog."
+      },
+      "D24:3": {
+        "date": "2023-10-19",
+        "text": "Audrey: Wow! That's awesome news! How's he doing in his new home?"
+      },
+      "D5:7": {
+        "date": "2023-05-06",
+        "text": "Andrew: I'm looking for a place near a park or woods, so I can stay close to nature and give the dog a large open space to run around"
+      },
+      "D5:3": {
+        "date": "2023-05-06",
+        "text": "Andrew: Meeting all these adorable pups has been awesome! For those considering getting a pup, the size of living space and the exercise needs of the breed are important. For me, a person living in an apartment, a smaller dog would be best, but if one is active, consider getting one that loves to play and run."
+      },
+      "D24:2": {
+        "date": "2023-10-19",
+        "text": "Andrew: Hi Audrey! Pets really can make our lives better, huh? Speaking of which, I've got some awesome news -- I recently adopted another pup from a shelter. He's the best."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D5:4",
+      "D24:3",
+      "D5:7",
+      "D5:3",
+      "D24:2"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What did Audrey and her GF do on the Monday before July 24, 2023?",
+    "conversation": 6,
+    "ev": {
+      "D13:2": {
+        "date": "2023-07-27",
+        "text": "Audrey: Hi Andrew! I'm good, thanks. That's awesome about the pet shelter volunteering. Helping animals really is great and you can tell when they're happy! So happy for you getting to experience that! I should do that someday too!"
+      },
+      "D20:2": {
+        "date": "2023-10-01",
+        "text": "Audrey: Hey Andrew! Great to hear from you. Have fun at the beach trip! Bet you can't wait to get out to the nature. Can't wait for our hike with the dogs next month. They always put a smile on my face - life's just not the same without them!"
+      },
+      "D17:2": {
+        "date": "2023-08-24",
+        "text": "Audrey: Hey! Actually I've never been fishing. It's always been just chilling at the lake. I remember this moment a few years back when I sat by a gorgeous lake in the mountains with friends. So peaceful and calming. Just the sound of the birds, the stillness of the water, and the fresh air - it was so special. But yeah I have never gone on a fishing trip before. Here's a photo of the trip to the lake with my friend."
+      },
+      "D24:1": {
+        "date": "2023-10-19",
+        "text": "Audrey: Hey Andrew, hope you're doing ok. I recently had a good week - I went to a pet store last Monday to buy toys for my dogs and it was great seeing them so excited when I got them home. It made me realize how much I love them and how much joy they bring me."
+      },
+      "D7:3": {
+        "date": "2023-06-02",
+        "text": "Audrey: Yeah, I took them for a hike before. We went to a national park last week and made it to this beautiful peak. It was stunning during the sunset, and I'll never forget it. My furry pals were running around as it was so awesome. It felt like a slice of paradise. The breeze was nice and you could hear birds chirping."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D13:2",
+      "D20:2",
+      "D17:2",
+      "D24:1",
+      "D7:3"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What is essential to keep the dogs looking good according to Andrew?",
+    "conversation": 6,
+    "ev": {
+      "D17:3": {
+        "date": "2023-08-24",
+        "text": "Andrew: Wow, they look like they're loving the mountain life. How do you keep them looking good out there?"
+      },
+      "D17:4": {
+        "date": "2023-08-24",
+        "text": "Audrey: Yeah they really do enjoy the mountain life. Regular grooming is essential to keep them looking good. Daily brushing, regular baths, nail trims, and lots of love is what helps them stay healthy and happy. It's all about keeping them in good shape."
+      },
+      "D26:8": {
+        "date": "2023-10-28",
+        "text": "Andrew: That's good to hear! Keep up the good work!"
+      },
+      "D2:24": {
+        "date": "2023-04-02",
+        "text": "Andrew: Thanks! I'll keep looking until I find it. Super excited for what's next!"
+      },
+      "D18:21": {
+        "date": "2023-09-06",
+        "text": "Andrew: Thanks! I appreciate the help. I'll keep searching for that perfect place for dogs!"
+      }
+    },
+    "baseline": "Regular grooming",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D17:3",
+      "D17:4",
+      "D26:8",
+      "D2:24",
+      "D18:21"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": false,
+    "check": "MISMATCH",
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "Why did John and Samantha choose an apartment near McGee's bar?",
+    "conversation": 7,
+    "ev": {
+      "D23:10": {
+        "date": "2022-09-04",
+        "text": "John: I chose headphones from Sennheiser. Judging by the reviews, they have excellent sound. Also, I bought a mouse from Logitech."
+      },
+      "D29:11": {
+        "date": "2022-10-31",
+        "text": "John: You love spending time together in this bar, don't you?"
+      },
+      "D29:10": {
+        "date": "2022-10-31",
+        "text": "James: Of course, this was a mutual and informed decision. We rented an apartment not far from McGee's bar."
+      },
+      "D29:12": {
+        "date": "2022-10-31",
+        "text": "James: We just love it! I\u2019ll be honest, one of the criteria for our choice of apartment was this particular bar nearby."
+      },
+      "D13:9": {
+        "date": "2022-06-13",
+        "text": "John: Cool! Did you choose this course because you love football?"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "C",
+    "kept": [
+      "D29:10",
+      "D29:12"
+    ],
+    "filtered": true,
+    "fallback": true,
+    "retried": true,
+    "check": null,
+    "prediction": "one of the criteria for their choice of apartment was this particular bar nearby"
+  },
+  {
+    "question": "What games were played at the gaming tournament organized by James on 31 October, 2022?",
+    "conversation": 7,
+    "ev": {
+      "D29:2": {
+        "date": "2022-10-31",
+        "text": "James: Hey John! Awesome job organizing a gaming tournament for a children's hospital! Combining gaming and a good cause - that's really cool! Tell me more about who helped out and what other games were played."
+      },
+      "D10:5": {
+        "date": "2022-05-08",
+        "text": "James: Wow John, organizing that tournament for charity must have been a ton of effort, but it sounds like it was so worth it!"
+      },
+      "D4:2": {
+        "date": "2022-04-04",
+        "text": "James: Hey John! Yeah, it's been a while. I've been busy, but I joined an online gaming tournament yesterday. It was so intense and fun! Here is a photo report."
+      },
+      "D4:4": {
+        "date": "2022-04-04",
+        "text": "James: It was so much fun! I did pretty well in the tournament; I made it to the semis and won some rounds. It was such a rush! Here's a screenshot of my character."
+      },
+      "D18:8": {
+        "date": "2022-08-06",
+        "text": "James: Cool! You always mentioned your love for gaming. What other game do you want to organize competitions for? And what`s your plan now?"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D29:2",
+      "D10:5",
+      "D4:2",
+      "D4:4",
+      "D18:8"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What did James create for the charitable foundation that helped generate reports for analysis?",
+    "conversation": 7,
+    "ev": {
+      "D22:15": {
+        "date": "2022-09-01",
+        "text": "James: I'm proud of them too! Seeing the next generation pick up coding and making their own games is awesome. Can't wait to see what they create!"
+      },
+      "D30:11": {
+        "date": "2022-11-05",
+        "text": "James: Sure, I'd love to check out some resources on chess openings. Thank you!"
+      },
+      "D11:5": {
+        "date": "2022-05-11",
+        "text": "John: Yeah, here's a screenshot of the system. It'll make tracking inventory, resources, and donations run smoother and generate reports for analysis. Feels great knowing my skills are making a real difference to them."
+      },
+      "D11:6": {
+        "date": "2022-05-11",
+        "text": "James: Wow John, that's awesome! What motivated you to create such an amazing system for them?"
+      },
+      "D22:5": {
+        "date": "2022-09-01",
+        "text": "James: I've always loved playing strategy games like Civilization and Total War, so I decided to challenge myself and create one of my own."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D22:15",
+      "D30:11",
+      "D11:5",
+      "D11:6",
+      "D22:5"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What inspired James to create his painting?",
+    "conversation": 7,
+    "ev": {
+      "D27:6": {
+        "date": "2022-10-13",
+        "text": "James: Playing video games was always great, but creating my own game was really special. Witcher 3 gave me a ton of inspiration, with its amazing world and story. Plus, it pushed me to create something cool."
+      },
+      "D22:5": {
+        "date": "2022-09-01",
+        "text": "James: I've always loved playing strategy games like Civilization and Total War, so I decided to challenge myself and create one of my own."
+      },
+      "D6:8": {
+        "date": "2022-04-20",
+        "text": "James: That's so cool you had a similar experience. I bet you felt inspired seeing it in person."
+      },
+      "D24:6": {
+        "date": "2022-09-18",
+        "text": "James: A few weeks ago I had this crazy dream that led to some creative ideas. It was so vivid I woke up with some interesting thoughts!"
+      },
+      "D22:13": {
+        "date": "2022-09-01",
+        "text": "James: Wow! It's inspiring how fast they learn and the good time they're having. I bet they'll be creating their own complex projects soon!"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D27:6",
+      "D22:5",
+      "D6:8",
+      "D24:6",
+      "D22:13"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": "OK",
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What did John adopt in April 2022?",
+    "conversation": 7,
+    "ev": {
+      "D5:16": {
+        "date": "2022-04-12",
+        "text": "John: Take care!"
+      },
+      "D1:37": {
+        "date": "2022-03-17",
+        "text": "John: Agreed, James!"
+      },
+      "D5:2": {
+        "date": "2022-04-12",
+        "text": "John: Hey James! Congrats on getting a pup! They really do make days brighter. I haven't made much progress with gaming lately, life's been busy with work and stuff but it's always nice to remember how happy gaming makes me. It's a good way to forget the stresses of life."
+      },
+      "D17:37": {
+        "date": "2022-07-22",
+        "text": "John: Take care, bye!"
+      },
+      "D16:16": {
+        "date": "2022-07-09",
+        "text": "John: Take care, bye!"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D5:16",
+      "D1:37",
+      "D5:2",
+      "D17:37",
+      "D16:16"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What method does Jolene suggest Deborah to try for organizing tasks based on importance and urgency?",
+    "conversation": 8,
+    "ev": {
+      "D10:13": {
+        "date": "2023-03-22",
+        "text": "Deborah: The Eisenhower Matrix sorts tasks into four boxes, categorizing them based on their urgency and importance. It can be really useful for organizing and prioritizing. Here's a breakdown. "
+      },
+      "D10:11": {
+        "date": "2023-03-22",
+        "text": "Deborah: Want me to tell you about it? It helps you organize things based on how important and urgent they are."
+      },
+      "D10:12": {
+        "date": "2023-03-22",
+        "text": "Jolene: Sure, tell me more about it! It sounds useful."
+      },
+      "D16:11": {
+        "date": "2023-08-01",
+        "text": "Deborah:  If you're interested, I can suggest some routines for you to try."
+      },
+      "D18:3": {
+        "date": "2023-08-16",
+        "text": "Jolene: Thanks, Deb! I've been trying out some time management strategies recently and started using a bullet journal. It's been really helpful for tracking my tasks and staying organized."
+      }
+    },
+    "baseline": "Eisenhower Matrix",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D10:13",
+      "D10:11",
+      "D10:12",
+      "D16:11",
+      "D18:3"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": false,
+    "check": "MISMATCH",
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "How does Deborah plan to involve local engineers in her idea of teaching STEM to underprivileged kids?",
+    "conversation": 8,
+    "ev": {
+      "D5:8": {
+        "date": "2023-02-09",
+        "text": "Deborah: That sounds great, Jolene! It's a great way to help and inspire others. They would benefit a lot from your knowledge. Have you thought of a plan yet?"
+      },
+      "D9:7": {
+        "date": "2023-03-13",
+        "text": "Deborah: I find it calming and wanted to share that with others. Giving people peace and awareness brings me so much happiness."
+      },
+      "D22:9": {
+        "date": "2023-08-26",
+        "text": "Deborah: You've got a lot of amazing plans for the future. Which projects are you most interested in getting involved in?"
+      },
+      "D5:6": {
+        "date": "2023-02-09",
+        "text": "Deborah: Let's go into more detail."
+      },
+      "D5:9": {
+        "date": "2023-02-09",
+        "text": "Jolene: Haven't finished planning yet but I'm thinking of teaming up with local schools/centers to do workshops. We could even invite engineers as guest speakers to show kids their career options."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D5:8",
+      "D9:7",
+      "D22:9",
+      "D5:6",
+      "D5:9"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "How did Deborah come to have her pet, Susie?",
+    "conversation": 8,
+    "ev": {
+      "D16:5": {
+        "date": "2023-08-01",
+        "text": "Deborah: They can really provide love and comfort, especially during tough times. How did you come to have Susie?"
+      },
+      "D28:29": {
+        "date": "2023-09-15",
+        "text": "Deborah: The love pets give is priceless."
+      },
+      "D28:25": {
+        "date": "2023-09-15",
+        "text": "Deborah: Hey, that's Susie or Seraphim? How long has he been hanging out with you?"
+      },
+      "D16:4": {
+        "date": "2023-08-01",
+        "text": "Jolene: Your support means a lot. Susie really helps when times get tough. Pets have been great company. Video games have also been a nice distraction."
+      },
+      "D28:26": {
+        "date": "2023-09-15",
+        "text": "Jolene: It`s Susie! I've had her for two years now. "
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "N",
+    "kept": [
+      "D16:5",
+      "D28:29",
+      "D28:25",
+      "D16:4",
+      "D28:26"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What was the video game console that Deborah's parents got her at age 10?",
+    "conversation": 8,
+    "ev": {
+      "D19:7": {
+        "date": "2023-08-19",
+        "text": "Deborah: I used to play some video games, but it's been a while. It's a good way to relax after a busy day. Do you have any game suggestions? What's your favorite game?"
+      },
+      "D24:6": {
+        "date": "2023-09-03",
+        "text": "Jolene: Our loved ones sure are supportive! When I was 10, my parents got me that and it was the start of my passion for video games."
+      },
+      "D24:9": {
+        "date": "2023-09-03",
+        "text": "Deborah: That's awesome! Sounds like you had a lot of support from your parents. What was your favorite game to play with mom?"
+      },
+      "D20:2": {
+        "date": "2023-08-21",
+        "text": "Deborah: Hey Jolene! Good to hear from you. That`s cool! Been thinking about a few big moments lately - went to a place that held a lot of memories for me. Sat on a bench where we used to chat and it brought back a lot of emotions. "
+      },
+      "D24:5": {
+        "date": "2023-09-03",
+        "text": "Deborah: Relationships with family and friends are so vital. My yoga pals have been my second family - we've held each other up through a lot. The other day I found this old photo. That was when I first started doing yoga. My mum was my biggest fan and source of motivation. She'd often come to my classes with me."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D19:7",
+      "D24:6",
+      "D24:9",
+      "D20:2",
+      "D24:5"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What kind of event did Deborah present at recently?",
+    "conversation": 8,
+    "ev": {
+      "D25:12": {
+        "date": "2023-09-06",
+        "text": "Deborah: I recently saw this wonderful sunrise again."
+      },
+      "D12:9": {
+        "date": "2023-04-09",
+        "text": "Deborah: This kind of comfort can be really helpful when times get tough."
+      },
+      "D21:6": {
+        "date": "2023-08-24",
+        "text": "Jolene: My goal is to be successful in my field and make a positive impact. I've been studying, attending workshops, and networking to make it happen. Recently, I had the opportunity to present at a virtual conference and received positive feedback.  It was a great experience and confirmed that I'm on the right track."
+      },
+      "D3:13": {
+        "date": "2023-02-01",
+        "text": "Jolene: Thanks for the kind words!"
+      },
+      "D19:3": {
+        "date": "2023-08-19",
+        "text": "Deborah:  Well done! As for me, I've been focusing on teaching yoga and spending time with the community. Organizing a yoga event last month was really cool."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": [
+      "3",
+      "5"
+    ],
+    "competing_time": false,
+    "flag": "N",
+    "kept": [
+      "D25:12",
+      "D12:9",
+      "D21:6",
+      "D3:13",
+      "D19:3"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "yoga event"
+  },
+  {
+    "question": "What frustrating issue did Evan face at the supermarket?",
+    "conversation": 9,
+    "ev": {
+      "D9:4": {
+        "date": "2023-08-27",
+        "text": "Evan: Thanks, Sam. I appreciate the concern. Life throws us curveballs - that's life, right? By the way, remember that book I was talking about? It just gets better with every page, can't let it out of my hands!"
+      },
+      "D9:2": {
+        "date": "2023-08-27",
+        "text": "Evan: Wow, Sam, great! Glad your new diet/exercise is going well. As for me, I've hit a sore spot lately. Twisted my knee last Friday and it's really painful, so it's been tough to stay consistent with my usual fitness routine. It's really frustrating because staying active is like, mega-important to me."
+      },
+      "D25:14": {
+        "date": "2024-01-11",
+        "text": "Evan: Got it. When health stuff cramps your style, it sucks. But small moments outdoors can make a big impact. This photo reminds me of last spring when I was feeling a bit down, but the vibrant colors brought a smile to my face, even if just for a moment. Remember to find joy in the little things."
+      },
+      "D18:1": {
+        "date": "2023-12-05",
+        "text": "Evan: Hey Sam, good to hear from you. I've hit a bit of a snag - my new Prius, the one I just bought, broke down. It's a bit of a stressor since I rely on it for my active lifestyle and road trips. It's frustrating when new things go awry so soon."
+      },
+      "D3:16": {
+        "date": "2023-06-06",
+        "text": "Sam: Cool, can't wait! Thank you. By the way, I'm coming from the shop and I had a frustrating issue at the supermarket. The self-checkout machines were all broken, my mood is terrible now!"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D9:4",
+      "D9:2",
+      "D25:14",
+      "D18:1",
+      "D3:16"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What did Sam mention he had been searching for fruitlessly for half an hour?",
+    "conversation": 9,
+    "ev": {
+      "D6:14": {
+        "date": "2023-08-13",
+        "text": "Sam: Oh, I'll definitely be your cheerleader once I get some sleep, Evan! Funny you mention that, I had this amazing dream last night where I was soaring over skyscrapers. It felt incredible! Makes me wonder what it signifies..."
+      },
+      "D6:13": {
+        "date": "2023-08-13",
+        "text": "Evan: Absolutely, Sam. Remember, every small victory is a step forward, so keep up the good work! I'm cheering for you! And hey, I could use some cheering too - I've been searching for my keys for the last half hour with no luck! I'm losing it every week.."
+      },
+      "D17:23": {
+        "date": "2023-11-21",
+        "text": "Sam: It's heavenly!"
+      },
+      "D6:18": {
+        "date": "2023-08-13",
+        "text": "Sam: That's for sure!"
+      },
+      "D17:27": {
+        "date": "2023-11-21",
+        "text": "Sam: Take care, buddy. Hang in there!"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D6:14",
+      "D6:13",
+      "D17:23",
+      "D6:18",
+      "D17:27"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "How did Sam describe the process of creating the painting with the bird flying over it?",
+    "conversation": 9,
+    "ev": {
+      "D24:22": {
+        "date": "2024-01-10",
+        "text": "Sam: That looks zen. Gonna go for some beach walks - thanks for the tip, Evan! I want to brag, I had that recurring dream again where I'm flying over skyscrapers!"
+      },
+      "D5:20": {
+        "date": "2023-08-07",
+        "text": "Sam: Little stuff matters - it builds our resilience over time."
+      },
+      "D21:15": {
+        "date": "2023-12-26",
+        "text": "Sam: That's stunning! What emotions did you create this painting with?"
+      },
+      "D21:16": {
+        "date": "2023-12-26",
+        "text": "Evan: I painted this with a sense of joy and freedom. The spontaneous strokes and bold colors reflect a playful and liberated mood, embracing the creative process without restraint."
+      },
+      "D23:26": {
+        "date": "2024-01-06",
+        "text": "Sam: Sounds amazing, Ev! Skiing, trying local dishes, and enjoying the breathtaking views - the perfect honeymoon. Have an incredible time creating unforgettable memories!"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D24:22",
+      "D5:20",
+      "D21:15",
+      "D21:16",
+      "D23:26"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What electronics issue has been frustrating Evan lately?",
+    "conversation": 9,
+    "ev": {
+      "D9:2": {
+        "date": "2023-08-27",
+        "text": "Evan: Wow, Sam, great! Glad your new diet/exercise is going well. As for me, I've hit a sore spot lately. Twisted my knee last Friday and it's really painful, so it's been tough to stay consistent with my usual fitness routine. It's really frustrating because staying active is like, mega-important to me."
+      },
+      "D9:4": {
+        "date": "2023-08-27",
+        "text": "Evan: Thanks, Sam. I appreciate the concern. Life throws us curveballs - that's life, right? By the way, remember that book I was talking about? It just gets better with every page, can't let it out of my hands!"
+      },
+      "D3:16": {
+        "date": "2023-06-06",
+        "text": "Sam: Cool, can't wait! Thank you. By the way, I'm coming from the shop and I had a frustrating issue at the supermarket. The self-checkout machines were all broken, my mood is terrible now!"
+      },
+      "D18:1": {
+        "date": "2023-12-05",
+        "text": "Evan: Hey Sam, good to hear from you. I've hit a bit of a snag - my new Prius, the one I just bought, broke down. It's a bit of a stressor since I rely on it for my active lifestyle and road trips. It's frustrating when new things go awry so soon."
+      },
+      "D3:17": {
+        "date": "2023-06-06",
+        "text": "Evan: Sorry you were in that situation, hopefully it won't happen again!"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": [
+      "4",
+      "3"
+    ],
+    "competing_time": false,
+    "flag": "N",
+    "kept": [
+      "D9:2",
+      "D9:4",
+      "D3:16",
+      "D18:1",
+      "D3:17"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "How does Sam describe the island he grew up on?",
+    "conversation": 9,
+    "ev": {
+      "D24:2": {
+        "date": "2024-01-10",
+        "text": "Sam: Hey Evan, what's up? What happened? Let me know."
+      },
+      "D24:4": {
+        "date": "2024-01-10",
+        "text": "Sam: What's up with that incident? All good now?"
+      },
+      "D17:19": {
+        "date": "2023-11-21",
+        "text": "Sam: Wow, that spot looks gorgeous. Growing up there must have been so peaceful and stunning."
+      },
+      "D5:22": {
+        "date": "2023-08-07",
+        "text": "Sam: Yep, small steps add up. Stay consistent and don't give up!"
+      },
+      "D17:18": {
+        "date": "2023-11-21",
+        "text": "Evan: This little island is where I grew up and it's my happy place."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D24:2",
+      "D24:4",
+      "D17:19",
+      "D5:22",
+      "D17:18"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What was the necklace Dave received meant to remind him of?",
+    "conversation": 10,
+    "ev": {
+      "D4:25": {
+        "date": "2023-05-01",
+        "text": "Dave: Wow, that's a great necklace! Where did you get it?"
+      },
+      "D4:27": {
+        "date": "2023-05-01",
+        "text": "Dave: Awesome, Calvin! Keep pushing and making music, it'll remind us why we keep hustling."
+      },
+      "D22:9": {
+        "date": "2023-10-08",
+        "text": "Dave: Thanks, Calvin! Means a lot. I'm going to keep chasing my dreams and working hard. Conversations like this remind me why I love what I do."
+      },
+      "D4:26": {
+        "date": "2023-05-01",
+        "text": "Calvin: Thanks, Dave! I got it from another artist as a gift - it's a great reminder of why I keep hustling as a musician!"
+      },
+      "D4:24": {
+        "date": "2023-05-01",
+        "text": "Calvin: Glad to help, Dave! So awesome to see you doing your thing and making a difference. Your hard work and talent totally deserve all the recognition. Keep on keepin' on, bud! Take a look at this beautiful necklace with a diamond pendant, that's so stunning!"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D4:25",
+      "D4:27",
+      "D22:9",
+      "D4:26",
+      "D4:24"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What type of videos does Dave usually watch on his television?",
+    "conversation": 10,
+    "ev": {
+      "D28:30": {
+        "date": "2023-11-02",
+        "text": "Dave: Wow, nice setup! What do you usually watch on it?"
+      },
+      "D28:31": {
+        "date": "2023-11-02",
+        "text": "Calvin: Thanks, Dave! I usually watch music videos, concerts, and documentaries about artists and their creative process. It's cool to learn more about the industry and see what others do. Plus, it's a source of inspiration for me."
+      },
+      "D28:28": {
+        "date": "2023-11-02",
+        "text": "Dave: Wow, your studio looks stunning! How do you like hanging out here? Do you watch much TV?"
+      },
+      "D5:11": {
+        "date": "2023-05-03",
+        "text": "Dave: If I'm having trouble coming up with ideas, I usually immerse myself in something I love, like concerts or my favorite albums. Doing that usually helps to jumpstart my inspiration. Maybe try taking a break from music and explore other things. Plus, have some fun while you're at it!"
+      },
+      "D23:9": {
+        "date": "2023-10-15",
+        "text": "Dave: The Fireworks headlined the festival."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D28:30",
+      "D28:31",
+      "D28:28",
+      "D5:11",
+      "D23:9"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What sports activity is Dave planning to try after the tour with Frank Ocean?",
+    "conversation": 10,
+    "ev": {
+      "D9:15": {
+        "date": "2023-06-21",
+        "text": "Calvin: Nope, not yet! I haven't been there before, but it's on my to-do list for after my tour with Frank Ocean ends. Can't wait to see them in person! Look at that snowy peak."
+      },
+      "D25:1": {
+        "date": "2023-10-23",
+        "text": "Dave: Hey Calvin, how's the tour with Frank Ocean? I was pondering our chat the other day about fame and its impact on relationships. It must be awesome but it must have its own struggles too. How are you juggling your job plus your personal life?"
+      },
+      "D9:16": {
+        "date": "2023-06-21",
+        "text": "Dave: Looks awesome! Have you ever tried skiing before? It looks like loads of fun!"
+      },
+      "D3:9": {
+        "date": "2023-04-20",
+        "text": "Calvin: Thanks, Dave! I'm dreaming of touring the world, performing for different people and connecting with them. I hope my music can reach a global audience and make an impact. I'm also looking forward to my upcoming trip to Boston after I finish the Frank Ocean tour. I've heard that the music scene there is awesome, so I can't wait to check it out!"
+      },
+      "D24:3": {
+        "date": "2023-10-19",
+        "text": "Calvin: Thanks, Dave! The tour has been great, the energy from the crowd is awesome and jamming with Frank Ocean is a dream come true. It's been amazing!"
+      }
+    },
+    "baseline": "Dave is planning to try skiing.",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D9:15",
+      "D25:1",
+      "D9:16",
+      "D3:9",
+      "D24:3"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": false,
+    "check": "MISMATCH",
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "When did Calvin first get interested in motorcycles?",
+    "conversation": 10,
+    "ev": {
+      "D2:5": {
+        "date": "2023-03-26",
+        "text": "Calvin: Woohoo! I finally got myself this beauty. Here's a pic from yesterday when I took it for a ride. Can't believe I'm actually driving it. Definitely what I deserve after all this hard work. Every time I step in, it's like an adrenaline rush!"
+      },
+      "D11:10": {
+        "date": "2023-07-21",
+        "text": "Calvin: I started making music to follow my dreams, and I'm stoked about how far I've come. Collaborating with others and learning from them keeps me motivated. Surrounding myself with positive energy and passion helps as well."
+      },
+      "D30:4": {
+        "date": "2023-11-17",
+        "text": "Calvin: Thanks, Dave! Had an awesome time. I had a really interesting chat with this cool artist and we clicked over music and art. We talked about our favorite artists, art, and how the power of music connects us all. It was such an inspiring conversation - I feel like I'm on a creative high. We have a photo together, take a look!"
+      },
+      "D30:2": {
+        "date": "2023-11-17",
+        "text": "Calvin: Hey Dave, it's great to hear from you! Can't wait to see your pics. I went to a fancy gala in Boston yesterday and met some interesting people. Check out this pic of me and the crew!"
+      },
+      "D18:5": {
+        "date": "2023-09-13",
+        "text": "Calvin: Yeah, moments like this remind me why I got into music - making a difference and sharing my own story. It's exciting to get positive feedback and it gives me strength to keep going and reach more people. My journey's just getting started!"
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": true,
+    "flag": "X",
+    "kept": [
+      "D2:5",
+      "D11:10",
+      "D30:4",
+      "D30:2",
+      "D18:5"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  },
+  {
+    "question": "What realization did the nightclub experience bring to Dave?",
+    "conversation": 10,
+    "ev": {
+      "D19:9": {
+        "date": "2023-09-15",
+        "text": "Dave: Thanks, Calvin! It's so satisfying to see this brought back to life, especially with people's reactions when they see the finished product - makes all the hard work worth it."
+      },
+      "D15:5": {
+        "date": "2023-08-22",
+        "text": "Dave: Wow, Tokyo sounds like an incredible experience!"
+      },
+      "D29:2": {
+        "date": "2023-11-13",
+        "text": "Dave: Whoa, that's great Calvin! Seeing your old friend must have brought back so many memories. It's awesome to have someone who's been there since the start to support us."
+      },
+      "D9:20": {
+        "date": "2023-06-21",
+        "text": "Dave: Sounds good, Calvin! Good company and great music, lift the mood and bring a lot of positive emotions! I have to go now. I'll see you soon!"
+      },
+      "D26:10": {
+        "date": "2023-10-25",
+        "text": "Dave: That's great, Calvin. We both have discovered something that brings us fulfillment. It's a fortunate thing for us."
+      }
+    },
+    "baseline": "insufficient information",
+    "pair": null,
+    "competing_time": false,
+    "flag": "X",
+    "kept": [
+      "D19:9",
+      "D15:5",
+      "D29:2",
+      "D9:20",
+      "D26:10"
+    ],
+    "filtered": false,
+    "fallback": false,
+    "retried": true,
+    "check": null,
+    "prediction": "insufficient information"
+  }
+]

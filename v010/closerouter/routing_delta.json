@@ -1,0 +1,191 @@
+[
+  {
+    "id": "N1-157",
+    "question": "What does Melanie's necklace symbolize?",
+    "candidate": "The necklace belongs to Caroline, not Melanie. Caroline's necklace symbolizes love, faith, and strength, and serves as a reminder of her roots and family support.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N1-163",
+    "question": "What kind of counseling and mental health services is Melanie interested in pursuing?",
+    "candidate": "It is Caroline, not Melanie, who is interested in pursuing counseling and mental health services — specifically working with trans people, helping them accept themselves and supporting their mental health.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N3-168",
+    "question": "What did John do to feel closer to a community and his faith?",
+    "candidate": "It was Maria, not John, who joined a nearby church to feel closer to a community and her faith.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N3-177",
+    "question": "Why did John need to help his cousin find a new place to live?",
+    "candidate": "The evidence does not support this premise. It was Maria's cousin who needed help finding a new place to live, not John's cousin. Maria's cousin had to leave and find a new place in a hurry after having a tough time recently.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N3-172",
+    "question": "What important values does Maria want to teach her kids through adopting a rescue dog?",
+    "candidate": "The evidence does not support this. It was John, not Maria, who discussed adopting a rescue dog to teach his kids responsibility and compassion. Maria only affirmed his idea.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N4-257",
+    "question": "Why did Joanna get a third turtle?",
+    "candidate": "It was Nate who got a third turtle, not Joanna.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N4-256",
+    "question": "What did Nate take a picture of near Fort Wayne last summer?",
+    "candidate": "The evidence shows it was Joanna, not Nate, who took the picture near Fort Wayne last summer. She photographed a sunset on a hike.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N5-186",
+    "question": "What kind of articles has John been writing about for the online magazine?",
+    "candidate": "The evidence shows it was Tim, not John, who has been writing articles about fantasy novels for an online magazine.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N6-135",
+    "question": "What special memories does Andrew have with his childhood dog, Max?",
+    "candidate": "The memories with Max belong to Audrey, not Andrew. Andrew is the one asking about Audrey's childhood dog.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N6-148",
+    "question": "Why does Andrew make jewelry out of recycled objects?",
+    "candidate": "It is actually Audrey, not Andrew, who makes jewelry out of recycled objects. She does it to show her love of creativity and sustainability, to combine her passions of making jewelry and making a difference, and as a small step in reducing waste.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N6-132",
+    "question": "What did Andrew set up in the backyard for their dogs on June 26, 2023?",
+    "candidate": "It was Audrey, not Andrew, who set up a doggy play area in the backyard with agility stuff and toys.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N7-165",
+    "question": "What made James leave his IT job?",
+    "candidate": "It was John, not James, who left his IT job; he wanted something that made a difference.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N7-158",
+    "question": "What did James create for the charitable foundation that helped generate reports for analysis?",
+    "candidate": "John (not James) created a system for tracking inventory, resources, and donations",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N8-204",
+    "question": "What activity does Jolene incorporate into her daily routine after going for a morning jog in the park?",
+    "candidate": "The morning jog in the park was Deborah's activity, not Jolene's. Deborah stated she would incorporate the morning jog into her daily routine.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N9-166",
+    "question": "What did Sam mention he had been searching for fruitlessly for half an hour?",
+    "candidate": "It was Evan, not Sam, who mentioned he had been searching for his keys for the last half hour with no luck.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N10-193",
+    "question": "What did Dave do recently at his Japanese house?",
+    "candidate": "The Japanese house belongs to Calvin, not Dave. There is no evidence of Dave having a Japanese house or doing anything at one.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N10-175",
+    "question": "Why did Dave get his guitar customized with a shiny finish?",
+    "candidate": "Because it gives it a unique look and it goes with Calvin's style. (Note: It was Calvin's guitar, not Dave's.)",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N10-169",
+    "question": "What workshop did Calvin get picked for on 11 August, 2023?",
+    "candidate": "The car mod workshop (it was Dave, not Calvin, who got picked for it)",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "N10-161",
+    "question": "What type of cars does Calvin work on at his shop?",
+    "candidate": "The shop belongs to Dave, not Calvin. Dave works on all kinds of cars, from regular maintenance to full restorations of classic cars.",
+    "before": "W",
+    "after": "R"
+  },
+  {
+    "id": "P27",
+    "question": "When did Melanie read the book \"nothing is impossible\"?",
+    "candidate": "2022",
+    "before": "R",
+    "after": "C"
+  },
+  {
+    "id": "P263",
+    "question": "When did John get his dog Max?",
+    "candidate": "2013",
+    "before": "R",
+    "after": "C"
+  },
+  {
+    "id": "P423",
+    "question": "When did Nate attend a cooking show?",
+    "candidate": "2022-09-12",
+    "before": "R",
+    "after": "C"
+  },
+  {
+    "id": "P630",
+    "question": "When did John get an ankle injury in 2023?",
+    "candidate": "The week before 2023-11-16",
+    "before": "R",
+    "after": "C"
+  },
+  {
+    "id": "P764",
+    "question": "When did Audrey make muffins for herself?",
+    "candidate": "the week before 2023-04-16",
+    "before": "R",
+    "after": "W"
+  },
+  {
+    "id": "P920",
+    "question": "When did John spend time with his sister and dogs?",
+    "candidate": "2022-07-21",
+    "before": "R",
+    "after": "C"
+  },
+  {
+    "id": "P930",
+    "question": "When did James, Samantha and John go to the baseball game together?",
+    "candidate": "2022-09-11",
+    "before": "R",
+    "after": "C"
+  },
+  {
+    "id": "P1076",
+    "question": "When did Deborah go to an art show with Anna?",
+    "candidate": "2023-04-09",
+    "before": "R",
+    "after": "C"
+  }
+]

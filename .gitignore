@@ -1,0 +1,23 @@
+__pycache__/
+*.sqlite*
+.venv/
+
+locomo10.json
+.cache/
+pilot.tmp
+closerouter-key.txt
+
+# Local model credentials, request caches and transient logs
+.env
+.env.*
+*key.txt
+*.pem
+*.key
+*.log
+*.tmp
+logs/
+cache/
+**/closerouter/closerouter/
+v010/longmem/closerouter/
+v010/closerouter/selective/closerouter/
+v010/retry_main.txt

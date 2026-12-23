@@ -1,0 +1,17 @@
+Graph 47.42 73.19 80.17 66.06 60.34 10.24 multi 13.21
+Mem0 34.18 58.9 68.3 51.75 46.25 8.09 multi 11.43
+LangGraph 34.18 58.9 68.3 51.75 46.25 8.09 multi 11.43
+BM25 26.48 48.34 57.4 43.58 39.99 8.13 multi 3.21
+GraphRerank 60.99 81.15 85.26 73.73 67.51 11.73 multi 23.57
+Rerank 62.17 84.21 88.71 76.69 69.86 11.62 multi 25.71
+Graph normalized 45.64 48.1 nonTime 44.99
+Graph 42.59 19.96 [26.68, 33.51, 12.35, 54.65] 4.33 797
+GraphRerank normalized 50.47 55.27 nonTime 49.21
+GraphRerank 47.26 22.5 [34.81, 39.87, 17.13, 57.51] 4.67 910
+Rerank normalized 52.18 56.71 nonTime 50.98
+Rerank 48.99 22.64 [38.02, 41.41, 18.91, 58.81] 4.87 926
+Memobase normalized 53.16 67.65 nonTime 49.33
+Memobase 52.71 24.4 [46.73, 65.49, 24.02, 52.97] 3.43 N/A
+Mem0-platform normalized 46.7 59.99 nonTime 43.19
+Mem0-platform 46.43 15.85 [30.4, 58.7, 26.26, 49.3] 18.76 N/A
+same dense top5 1533

@@ -1,0 +1,20 @@
+{
+  "version": "v0.12-AS",
+  "graph": 50,
+  "dense": 50,
+  "rrf_constant": 60,
+  "candidates": 30,
+  "protected_dense_graph": [
+    0,
+    0
+  ],
+  "depth": [
+    10,
+    15,
+    20
+  ],
+  "guard": "S",
+  "reader": "cannbot-qwen3.8-flash",
+  "judge": "deepseek-v4-flash",
+  "source": "../snapshot"
+}

@@ -1,0 +1,15 @@
+{
+  "v010/closerouter/rc_frozen/baseline.jsonl": "da86e0df13e5d440b3fd44f141263af8a5d77dc2967fdbec849d598a2a038b58",
+  "v010/closerouter/rc_frozen/conditional_v08.py": "29cc098c7b8a47c3be26640727e3587a3e21ab6c0dd1c7c962f864c0a7e09bf3",
+  "v010/closerouter/rc_frozen/labels.txt": "097107665c2022371f2c47afcb4ee83f5984de039c2431592b98760b1a8a8fd1",
+  "v010/closerouter/rc_frozen/reader_v010.py": "026ddf0cf8ae54a9a57fc63c4f65592b55fab18753ce34ee8cb3590e3ce60ca5",
+  "v010/closerouter/rc_frozen/recover_cr.py": "bfb6396621bd2aefcdabc6be46140991676d6ba34d0bfdcbcccecfae3ef56d94",
+  "v010/closerouter/rc_frozen/regression_cr.py": "0732d4686f1e00bca3ace18c457bbf8ef08d86383119f29a4fdd8303e8881748",
+  "v010/closerouter/rc_frozen/REPORT.md": "edc9839edc6158bf4febcdb112a459f6a71352c6076b56424c09624f75c02572",
+  "v010/closerouter/rc_frozen/run_recovery_cr.py": "33ab56352744361ba7e15b5ffc64e8a98c71738dfdf76c4bc0890511a5117fe5",
+  "v010/closerouter/rc_frozen/selective_cr.py": "dd382930d516716ef2ad041269b2db5a0770af4bb58950c77f3a494a550bda82",
+  "v010/closerouter/rc_frozen/temporal_v09.py": "06975646f1ad4fd7466f4c87ecbe1c645f34c463d5387bab75605af7dac72edb",
+  "locomo10.json": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+  "full_results.json": "2e1a6c233a284caffeafa799705313a579dbc6f8cbbef2b83de2984affad27d5",
+  "v010/inputs.json": "7bc3310e98823558c97167dd4bd2e24516cc1401429c9d18fc747f8ebb64c33a"
+}

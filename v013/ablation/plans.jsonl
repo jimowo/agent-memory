@@ -1,0 +1,500 @@
+{"id": "b46e15ee", "reasons": [], "advice": false, "extra": []}
+{"id": "c7cf7dfd", "reasons": [], "advice": false, "extra": []}
+{"id": "2a1811e2", "reasons": [], "advice": false, "extra": []}
+{"id": "4dfccbf7", "reasons": [], "advice": false, "extra": []}
+{"id": "e9327a54", "reasons": [], "advice": false, "extra": []}
+{"id": "58bf7951", "reasons": [], "advice": false, "extra": []}
+{"id": "5a4f22c0", "reasons": [], "advice": false, "extra": []}
+{"id": "e56a43b9", "reasons": [], "advice": false, "extra": []}
+{"id": "f523d9fe", "reasons": [], "advice": false, "extra": []}
+{"id": "b46e15ed", "reasons": [], "advice": false, "extra": []}
+{"id": "60bf93ed", "reasons": [], "advice": false, "extra": []}
+{"id": "fca762bc", "reasons": [], "advice": false, "extra": []}
+{"id": "08f4fc43", "reasons": [], "advice": false, "extra": []}
+{"id": "4388e9dd", "reasons": [], "advice": false, "extra": []}
+{"id": "6a1eabeb", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_468eb064", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_7a0daae1", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_4929293b", "reasons": [], "advice": false, "extra": []}
+{"id": "c4f10528", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_468eb063", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_61e13b3c", "reasons": [], "advice": false, "extra": []}
+{"id": "bb7c3b45", "reasons": [], "advice": false, "extra": []}
+{"id": "1d4da289", "reasons": [], "advice": false, "extra": []}
+{"id": "4c36ccef", "reasons": [], "advice": false, "extra": []}
+{"id": "a346bb18", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "58ef2f1c", "reasons": [], "advice": false, "extra": []}
+{"id": "72e3ee87", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "1a8a66a6", "reasons": ["refusal", "aggregation"], "advice": false, "extra": ["D10:0", "D11:2"]}
+{"id": "3c1045c8", "reasons": ["refusal", "aggregation"], "advice": false, "extra": ["D26:0"]}
+{"id": "e25c3b8d", "reasons": [], "advice": false, "extra": []}
+{"id": "a3045048", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "58470ed2", "reasons": [], "advice": false, "extra": []}
+{"id": "8464fc84", "reasons": [], "advice": false, "extra": []}
+{"id": "6e984302", "reasons": ["refusal", "uncertain"], "advice": false, "extra": ["D40:0", "D40:2", "D40:4", "D40:6", "D40:8", "D40:10"]}
+{"id": "66f24dbb", "reasons": [], "advice": false, "extra": []}
+{"id": "7e00a6cb", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_c27434e8", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "bc8a6e93", "reasons": [], "advice": false, "extra": []}
+{"id": "2c63a862", "reasons": [], "advice": false, "extra": []}
+{"id": "3e321797", "reasons": [], "advice": false, "extra": []}
+{"id": "eeda8a6d", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "2318644b", "reasons": [], "advice": false, "extra": []}
+{"id": "07741c45", "reasons": [], "advice": false, "extra": []}
+{"id": "9aaed6a3", "reasons": ["refusal", "uncertain"], "advice": false, "extra": ["D22:0", "D22:2", "D22:4", "D22:6", "D22:8", "D22:10"]}
+{"id": "e8a79c70", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "18dcd5a5", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_f2262a51", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_372c3eed", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "edced276", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "1f2b8d4f", "reasons": [], "advice": false, "extra": []}
+{"id": "1568498a", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_70e84552", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_8279ba03", "reasons": ["refusal", "uncertain"], "advice": false, "extra": ["D33:0", "D31:0", "D31:2", "D31:4", "D31:6", "D31:8", "D31:10"]}
+{"id": "af8d2e46", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "8cf51dda", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_483dd43c", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "50635ada", "reasons": [], "advice": false, "extra": []}
+{"id": "77eafa52", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_f420262d", "reasons": [], "advice": false, "extra": []}
+{"id": "577d4d32", "reasons": [], "advice": false, "extra": []}
+{"id": "ba358f49_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "a2f3aa27", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "e6041065", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_e414231e", "reasons": [], "advice": false, "extra": []}
+{"id": "71017277", "reasons": ["refusal", "uncertain"], "advice": false, "extra": ["D36:4", "D36:6", "D36:8", "D37:0", "D37:2", "D37:4"]}
+{"id": "75832dbd", "reasons": ["advice"], "advice": true, "extra": ["D7:2", "D7:4", "D7:6", "D7:10", "D12:1", "D22:1"]}
+{"id": "cc5ded98", "reasons": [], "advice": false, "extra": []}
+{"id": "91b15a6e", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_7ca326fa", "reasons": ["aggregation", "uncertain"], "advice": false, "extra": ["D20:0"]}
+{"id": "d52b4f67", "reasons": [], "advice": false, "extra": []}
+{"id": "3ba21379", "reasons": ["aggregation"], "advice": false, "extra": ["D8:0"]}
+{"id": "affe2881", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "b0479f84", "reasons": ["advice"], "advice": true, "extra": ["D38:4", "D39:0", "D36:0", "D29:8", "D29:10", "D38:8", "D27:6", "D10:4", "D23:6", "D39:6", "D44:2"]}
+{"id": "0e4e4c46", "reasons": [], "advice": false, "extra": []}
+{"id": "e47becba", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_1d4ab0c9", "reasons": [], "advice": false, "extra": []}
+{"id": "36580ce8", "reasons": [], "advice": false, "extra": []}
+{"id": "0bc8ad92", "reasons": [], "advice": false, "extra": []}
+{"id": "4100d0a0", "reasons": [], "advice": false, "extra": []}
+{"id": "89941a93", "reasons": ["aggregation"], "advice": false, "extra": ["D29:0", "D29:6", "D29:8", "D29:10"]}
+{"id": "c8f1aeed", "reasons": [], "advice": false, "extra": []}
+{"id": "d596882b", "reasons": [], "advice": false, "extra": []}
+{"id": "29f2956b", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_b5700ca0", "reasons": [], "advice": false, "extra": []}
+{"id": "1da05512", "reasons": ["refusal", "advice"], "advice": true, "extra": ["D41:0", "D41:2", "D41:6", "D41:8", "D44:0"]}
+{"id": "e5ba910e_abs", "reasons": ["refusal", "aggregation"], "advice": false, "extra": []}
+{"id": "8ebdbe50", "reasons": [], "advice": false, "extra": []}
+{"id": "1faac195", "reasons": [], "advice": false, "extra": []}
+{"id": "95bcc1c8", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "0edc2aef", "reasons": ["refusal", "advice", "uncertain"], "advice": true, "extra": ["D41:6", "D42:0", "D25:0", "D22:6"]}
+{"id": "5831f84d", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "8aef76bc", "reasons": [], "advice": false, "extra": []}
+{"id": "b9cfe692", "reasons": [], "advice": false, "extra": []}
+{"id": "5e1b23de", "reasons": [], "advice": false, "extra": []}
+{"id": "09d032c9", "reasons": ["refusal", "advice", "uncertain"], "advice": true, "extra": ["D28:8", "D41:0", "D41:2", "D28:4", "D28:6"]}
+{"id": "71a3fd6b", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_15e38248", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "f685340e_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "70b3e69b", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_1e4a8aec", "reasons": [], "advice": false, "extra": []}
+{"id": "603deb26", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_0a05b494", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "caf9ead2", "reasons": [], "advice": false, "extra": []}
+{"id": "dccbc061", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_8279ba02", "reasons": [], "advice": false, "extra": []}
+{"id": "9a707b81", "reasons": [], "advice": false, "extra": []}
+{"id": "d905b33f", "reasons": [], "advice": false, "extra": []}
+{"id": "945e3d21", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_1916e0ea", "reasons": [], "advice": false, "extra": []}
+{"id": "e3fc4d6e", "reasons": [], "advice": false, "extra": []}
+{"id": "cc6d1ec1", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "5809eb10", "reasons": [], "advice": false, "extra": []}
+{"id": "a4996e51", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "982b5123_abs", "reasons": ["refusal", "uncertain"], "advice": false, "extra": []}
+{"id": "15745da0_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "488d3006", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_4edbafa2", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "51b23612", "reasons": [], "advice": false, "extra": []}
+{"id": "4fd1909e", "reasons": [], "advice": false, "extra": []}
+{"id": "d3ab962e", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "d24813b1", "reasons": ["advice"], "advice": true, "extra": ["D21:8", "D21:4", "D21:0", "D7:0", "D7:8", "D7:10", "D38:2"]}
+{"id": "0bb5a684", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_1d80365e", "reasons": ["aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "21436231", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "f0853d11", "reasons": [], "advice": false, "extra": []}
+{"id": "e982271f", "reasons": [], "advice": false, "extra": []}
+{"id": "85fa3a3f", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "dfde3500", "reasons": [], "advice": false, "extra": []}
+{"id": "b6019101", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_2c50253f", "reasons": [], "advice": false, "extra": []}
+{"id": "7a87bd0c", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "07b6f563", "reasons": ["advice"], "advice": true, "extra": ["D35:2", "D35:6", "D49:8", "D49:10", "D28:0", "D35:8", "D35:10", "D27:0"]}
+{"id": "352ab8bd", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_d6585ce8", "reasons": ["aggregation"], "advice": false, "extra": ["D23:0", "D26:2", "D49:0", "D18:4", "D23:2", "D2:8", "D49:2", "D23:4"]}
+{"id": "1b9b7252", "reasons": [], "advice": false, "extra": []}
+{"id": "ba61f0b9", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "8a2466db", "reasons": ["advice"], "advice": true, "extra": ["D8:2", "D8:4", "D8:8", "D8:14", "D39:6", "D27:2", "D27:6", "D7:6", "D34:2", "D23:6"]}
+{"id": "gpt4_2f91af09", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "76d63226", "reasons": [], "advice": false, "extra": []}
+{"id": "db467c8c", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "c960da58", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "e493bb7c", "reasons": [], "advice": false, "extra": []}
+{"id": "6cb6f249", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "edced276_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "ad7109d1", "reasons": [], "advice": false, "extra": []}
+{"id": "852ce960", "reasons": [], "advice": false, "extra": []}
+{"id": "88432d0a", "reasons": ["aggregation"], "advice": false, "extra": ["D22:0", "D39:6", "D8:2", "D8:6", "D8:8", "D22:8"]}
+{"id": "eac54adc", "reasons": [], "advice": false, "extra": []}
+{"id": "3fe836c9", "reasons": [], "advice": false, "extra": []}
+{"id": "1d4e3b97", "reasons": ["advice"], "advice": true, "extra": ["D40:8"]}
+{"id": "73d42213", "reasons": [], "advice": false, "extra": []}
+{"id": "6d550036", "reasons": ["aggregation"], "advice": false, "extra": ["D28:8", "D39:2", "D24:0"]}
+{"id": "gpt4_2312f94c", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "ccb36322", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_5dcc0aab", "reasons": [], "advice": false, "extra": []}
+{"id": "a08a253f", "reasons": ["aggregation"], "advice": false, "extra": ["D28:8", "D41:2"]}
+{"id": "aae3761f", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "dcfa8644", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_cd90e484", "reasons": [], "advice": false, "extra": []}
+{"id": "22d2cb42", "reasons": [], "advice": false, "extra": []}
+{"id": "94f70d80", "reasons": [], "advice": false, "extra": []}
+{"id": "71017276", "reasons": [], "advice": false, "extra": []}
+{"id": "07741c44", "reasons": [], "advice": false, "extra": []}
+{"id": "80ec1f4f_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "gpt4_76048e76", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "6071bd76", "reasons": [], "advice": false, "extra": []}
+{"id": "6613b389", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_b0863698", "reasons": [], "advice": false, "extra": []}
+{"id": "7161e7e2", "reasons": [], "advice": false, "extra": []}
+{"id": "6ade9755", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_2655b836", "reasons": [], "advice": false, "extra": []}
+{"id": "a11281a2", "reasons": [], "advice": false, "extra": []}
+{"id": "54026fce", "reasons": ["advice"], "advice": true, "extra": ["D26:4", "D26:6", "D26:8", "D26:10", "D23:0", "D19:0", "D34:6", "D30:8"]}
+{"id": "3249768e", "reasons": [], "advice": false, "extra": []}
+{"id": "4f54b7c9", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "36b9f61e", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "75f70248", "reasons": ["advice"], "advice": true, "extra": ["D14:0"]}
+{"id": "gpt4_af6db32f", "reasons": [], "advice": false, "extra": []}
+{"id": "86f00804", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_4ef30696", "reasons": [], "advice": false, "extra": []}
+{"id": "0862e8bf_abs", "reasons": ["refusal", "uncertain"], "advice": false, "extra": []}
+{"id": "37d43f65", "reasons": [], "advice": false, "extra": []}
+{"id": "4baee567", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_6dc9b45b", "reasons": [], "advice": false, "extra": []}
+{"id": "bcbe585f", "reasons": [], "advice": false, "extra": []}
+{"id": "778164c6", "reasons": ["refusal", "uncertain"], "advice": false, "extra": []}
+{"id": "gpt4_d6585ce9", "reasons": [], "advice": false, "extra": []}
+{"id": "25e5aa4f", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_68e94287", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "8c18457d", "reasons": [], "advice": false, "extra": []}
+{"id": "0e5e2d1a", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_4929293a", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "370a8ff4", "reasons": [], "advice": false, "extra": []}
+{"id": "19b5f2b3_abs", "reasons": ["refusal", "uncertain"], "advice": false, "extra": []}
+{"id": "dc439ea3", "reasons": [], "advice": false, "extra": []}
+{"id": "bc149d6b", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "ec81a493", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "a1eacc2a", "reasons": ["aggregation"], "advice": false, "extra": ["D42:6", "D30:10"]}
+{"id": "gpt4_93159ced", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "184da446", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "cf22b7bf", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_78cf46a3", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_4cd9eba1", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "c4ea545c", "reasons": [], "advice": false, "extra": []}
+{"id": "099778bb", "reasons": ["uncertain"], "advice": false, "extra": ["D42:8"]}
+{"id": "fea54f57", "reasons": [], "advice": false, "extra": []}
+{"id": "71315a70", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "4b24c848", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "00ca467f", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "c6853660", "reasons": [], "advice": false, "extra": []}
+{"id": "38146c39", "reasons": ["advice", "uncertain"], "advice": true, "extra": ["D30:14", "D30:12", "D30:10", "D30:8", "D30:4", "D43:2", "D43:4"]}
+{"id": "8cf4d046", "reasons": ["aggregation"], "advice": false, "extra": ["D43:0"]}
+{"id": "61f8c8f8", "reasons": [], "advice": false, "extra": []}
+{"id": "88432d0a_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "gpt4_213fd887", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "6222b6eb", "reasons": [], "advice": false, "extra": []}
+{"id": "a9f6b44c", "reasons": ["aggregation"], "advice": false, "extra": ["D13:2", "D13:4"]}
+{"id": "60159905", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "0977f2af", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_c27434e8_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "c2ac3c61", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "7a8d0b71", "reasons": [], "advice": false, "extra": []}
+{"id": "51a45a95", "reasons": ["refusal", "uncertain"], "advice": false, "extra": []}
+{"id": "gpt4_fe651585", "reasons": ["aggregation"], "advice": false, "extra": ["D46:0", "D46:4"]}
+{"id": "a96c20ee", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_e05b82a6", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "2ebe6c90", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_59149c77", "reasons": [], "advice": false, "extra": []}
+{"id": "0db4c65d", "reasons": [], "advice": false, "extra": []}
+{"id": "311778f1", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "37f165cf", "reasons": ["refusal", "uncertain"], "advice": false, "extra": []}
+{"id": "b759caee", "reasons": [], "advice": false, "extra": []}
+{"id": "681a1674", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "1e043500", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_fe651585_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "gpt4_2ba83207", "reasons": [], "advice": false, "extra": []}
+{"id": "21d02d0d", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "6c49646a", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "86b68151", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_74aed68e", "reasons": [], "advice": false, "extra": []}
+{"id": "b86304ba", "reasons": ["uncertain"], "advice": false, "extra": []}
+{"id": "ed4ddc30", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "4d6b87c8", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "3a704032", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "80ec1f4f", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "8a137a7f", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_68e94288", "reasons": [], "advice": false, "extra": []}
+{"id": "60bf93ed_abs", "reasons": ["refusal", "uncertain"], "advice": false, "extra": []}
+{"id": "545bd2b5", "reasons": [], "advice": false, "extra": []}
+{"id": "6f9b354f", "reasons": [], "advice": false, "extra": []}
+{"id": "eeda8a6d_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "2bf43736", "reasons": [], "advice": false, "extra": []}
+{"id": "0a34ad58", "reasons": ["advice"], "advice": true, "extra": ["D13:10", "D13:4", "D41:0", "D32:12"]}
+{"id": "gpt4_93f6379c", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "dad224aa", "reasons": [], "advice": false, "extra": []}
+{"id": "c5e8278d", "reasons": [], "advice": false, "extra": []}
+{"id": "f8c5f88b", "reasons": [], "advice": false, "extra": []}
+{"id": "51c32626", "reasons": [], "advice": false, "extra": []}
+{"id": "1c549ce4", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "81507db6", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "6aeb4375", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "af082822", "reasons": [], "advice": false, "extra": []}
+{"id": "0100672e", "reasons": [], "advice": false, "extra": []}
+{"id": "4bc144e2", "reasons": [], "advice": false, "extra": []}
+{"id": "01493427", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "e48988bc", "reasons": [], "advice": false, "extra": []}
+{"id": "0f05491a", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "f685340e", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "a3838d2b", "reasons": ["aggregation"], "advice": false, "extra": ["D37:0", "D35:4", "D30:0", "D24:2"]}
+{"id": "1de5cff2", "reasons": [], "advice": false, "extra": []}
+{"id": "b320f3f8", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "2ce6a0f2", "reasons": ["aggregation"], "advice": false, "extra": ["D8:6", "D18:0"]}
+{"id": "c18a7dc8", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": ["D26:8"]}
+{"id": "gpt4_2f584639", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "a06e4cfe", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_7ddcf75f", "reasons": [], "advice": false, "extra": []}
+{"id": "a40e080f", "reasons": [], "advice": false, "extra": []}
+{"id": "4dfccbf8", "reasons": [], "advice": false, "extra": []}
+{"id": "95228167", "reasons": ["advice"], "advice": true, "extra": ["D27:4", "D27:6"]}
+{"id": "a89d7624", "reasons": ["advice"], "advice": true, "extra": ["D34:10", "D34:12", "D35:0", "D35:4", "D2:0", "D2:2", "D32:4", "D32:6", "D16:0", "D13:0"]}
+{"id": "gpt4_f420262c", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_2f8be40d", "reasons": ["aggregation"], "advice": false, "extra": ["D9:2", "D15:0"]}
+{"id": "c14c00dd", "reasons": [], "advice": false, "extra": []}
+{"id": "c4a1ceb8", "reasons": ["aggregation"], "advice": false, "extra": ["D31:0", "D48:6", "D48:8", "D48:10"]}
+{"id": "c8090214_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "gpt4_1a1dc16d", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "60036106", "reasons": ["aggregation"], "advice": false, "extra": ["D38:2", "D39:2"]}
+{"id": "gpt4_5438fa52", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "cc539528", "reasons": [], "advice": false, "extra": []}
+{"id": "b6025781", "reasons": ["advice"], "advice": true, "extra": ["D19:8", "D24:10", "D24:8", "D22:4", "D30:8", "D45:0", "D28:8", "D22:8", "D19:4", "D30:6"]}
+{"id": "2133c1b5_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "gpt4_d12ceb0e", "reasons": ["aggregation"], "advice": false, "extra": ["D6:2"]}
+{"id": "d01c6aa8", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "3f1e9474", "reasons": [], "advice": false, "extra": []}
+{"id": "3b6f954b", "reasons": [], "advice": false, "extra": []}
+{"id": "118b2229", "reasons": [], "advice": false, "extra": []}
+{"id": "b3c15d39", "reasons": [], "advice": false, "extra": []}
+{"id": "d6062bb9", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "eaca4986", "reasons": [], "advice": false, "extra": []}
+{"id": "0bc8ad93", "reasons": ["uncertain"], "advice": false, "extra": []}
+{"id": "35a27287", "reasons": ["advice", "uncertain"], "advice": true, "extra": ["D43:2", "D15:0", "D24:0", "D44:2", "D40:8"]}
+{"id": "c8090214", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "faba32e5", "reasons": [], "advice": false, "extra": []}
+{"id": "59524333", "reasons": [], "advice": false, "extra": []}
+{"id": "720133ac", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "1c0ddc50", "reasons": ["advice"], "advice": true, "extra": ["D34:2", "D3:10", "D20:0", "D8:0", "D6:6", "D23:6", "D34:6"]}
+{"id": "2311e44b_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "46a3abf7", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_e061b84f", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_21adecb5", "reasons": [], "advice": false, "extra": []}
+{"id": "28bcfaac", "reasons": [], "advice": false, "extra": []}
+{"id": "1903aded", "reasons": [], "advice": false, "extra": []}
+{"id": "505af2f5", "reasons": ["advice"], "advice": true, "extra": ["D8:4", "D47:8", "D52:10", "D52:8", "D8:8", "D28:8", "D52:0", "D8:2", "D8:6", "D8:10"]}
+{"id": "gpt4_a1b77f9c", "reasons": ["aggregation"], "advice": false, "extra": ["D26:6", "D28:2", "D35:4", "D38:2", "D40:4", "D41:4", "D35:8", "D40:0"]}
+{"id": "gpt4_2487a7cb", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "10e09553", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_93159ced_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": ["D29:0", "D9:4", "D9:8"]}
+{"id": "e3038f8c", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "0ea62687", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_e414231f", "reasons": [], "advice": false, "extra": []}
+{"id": "6456829e_abs", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "bbf86515", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "92a0aa75", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "gpt4_88806d6e", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "1192316e", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "6b168ec8", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "e4e14d04", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_31ff4165", "reasons": ["aggregation"], "advice": false, "extra": ["D14:4", "D14:6", "D14:8", "D14:10"]}
+{"id": "gpt4_59149c78", "reasons": [], "advice": false, "extra": []}
+{"id": "2311e44b", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_b5700ca9", "reasons": [], "advice": false, "extra": []}
+{"id": "2b8f3739", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_65aabe59", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "9ea5eabc", "reasons": ["aggregation"], "advice": false, "extra": ["D20:6", "D20:8", "D20:0", "D0:4", "D0:6"]}
+{"id": "2788b940", "reasons": ["aggregation"], "advice": false, "extra": ["D43:2", "D41:4", "D41:8"]}
+{"id": "5025383b", "reasons": [], "advice": false, "extra": []}
+{"id": "0862e8bf", "reasons": [], "advice": false, "extra": []}
+{"id": "06878be2", "reasons": ["advice"], "advice": true, "extra": ["D35:8", "D35:12", "D35:2"]}
+{"id": "a82c026e", "reasons": [], "advice": false, "extra": []}
+{"id": "06db6396", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "9a707b82", "reasons": [], "advice": false, "extra": []}
+{"id": "19b5f2b3", "reasons": [], "advice": false, "extra": []}
+{"id": "2ebe6c92", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_fa19884c", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_e072b769", "reasons": [], "advice": false, "extra": []}
+{"id": "cc06de0d", "reasons": [], "advice": false, "extra": []}
+{"id": "60d45044", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "41698283", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "caf03d32", "reasons": ["advice"], "advice": true, "extra": ["D50:4", "D50:16", "D50:8"]}
+{"id": "9ee3ecd6", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_1e4a8aeb", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_7f6b06db", "reasons": ["aggregation"], "advice": false, "extra": ["D30:2", "D39:10", "D44:2"]}
+{"id": "c8c3f81d", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_194be4b3", "reasons": ["aggregation"], "advice": false, "extra": ["D1:8", "D6:8", "D6:10"]}
+{"id": "ac031881", "reasons": ["uncertain"], "advice": false, "extra": ["D5:10", "D5:2"]}
+{"id": "18bc8abd", "reasons": [], "advice": false, "extra": []}
+{"id": "89527b6b", "reasons": [], "advice": false, "extra": []}
+{"id": "60472f9c", "reasons": ["aggregation"], "advice": false, "extra": ["D0:0", "D0:2", "D37:6", "D37:8", "D29:4"]}
+{"id": "2e6d26dc", "reasons": ["aggregation"], "advice": false, "extra": ["D34:10", "D34:2", "D4:6", "D17:6"]}
+{"id": "ba358f49", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": ["D28:2"]}
+{"id": "ce6d2d27", "reasons": [], "advice": false, "extra": []}
+{"id": "a96c20ee_abs", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_a2d1d1f6", "reasons": [], "advice": false, "extra": []}
+{"id": "f4f1d8a4_abs", "reasons": ["refusal", "uncertain"], "advice": false, "extra": []}
+{"id": "gpt4_4fc4f797", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_59c863d7", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "b29f3365", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "d682f1a2", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "6aeb4375_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "57f827a0", "reasons": ["refusal", "advice", "uncertain"], "advice": true, "extra": ["D7:2", "D7:0", "D34:6", "D34:8", "D34:10", "D34:2", "D34:4", "D17:10"]}
+{"id": "a1cc6108", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": ["D20:0"]}
+{"id": "078150f1", "reasons": [], "advice": false, "extra": []}
+{"id": "8550ddae", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": ["D29:0", "D29:8", "D29:10"]}
+{"id": "c7dc5443", "reasons": [], "advice": false, "extra": []}
+{"id": "993da5e2", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_5501fe77", "reasons": [], "advice": false, "extra": []}
+{"id": "9bbe84a2", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_a56e767c", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_e061b84g", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_7fce9456", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": ["D39:0"]}
+{"id": "9d25d4e0", "reasons": ["aggregation"], "advice": false, "extra": ["D14:4", "D14:2", "D14:8"]}
+{"id": "3d86fd0a", "reasons": [], "advice": false, "extra": []}
+{"id": "8b9d4367", "reasons": [], "advice": false, "extra": []}
+{"id": "09ba9854_abs", "reasons": ["refusal"], "advice": false, "extra": []}
+{"id": "6b7dfb22", "reasons": ["advice"], "advice": true, "extra": ["D36:0", "D36:2", "D36:10", "D28:0", "D28:4", "D28:6", "D43:8", "D43:10", "D42:4", "D42:10", "D38:10", "D9:0"]}
+{"id": "b01defab", "reasons": [], "advice": false, "extra": []}
+{"id": "08e075c7", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "28dc39ac", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "a3332713", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "853b0a1d", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "06f04340", "reasons": ["advice"], "advice": true, "extra": ["D16:6", "D16:8", "D16:10", "D16:12"]}
+{"id": "09ba9854", "reasons": [], "advice": false, "extra": []}
+{"id": "5a7937c8", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "87f22b4a", "reasons": [], "advice": false, "extra": []}
+{"id": "55241a1f", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "eac54add", "reasons": ["refusal", "uncertain"], "advice": false, "extra": ["D31:0", "D31:10", "D31:6", "D31:2", "D30:0", "D30:2", "D30:4", "D31:4"]}
+{"id": "ef9cf60a", "reasons": [], "advice": false, "extra": []}
+{"id": "f9e8c073", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "e66b632c", "reasons": [], "advice": false, "extra": []}
+{"id": "001be529", "reasons": [], "advice": false, "extra": []}
+{"id": "10d9b85a", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "2698e78f_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "42ec0761", "reasons": [], "advice": false, "extra": []}
+{"id": "d851d5ba", "reasons": ["aggregation"], "advice": false, "extra": ["D43:6"]}
+{"id": "f4f1d8a4", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_385a5000", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "d23cf73b", "reasons": ["aggregation"], "advice": false, "extra": ["D43:10", "D20:4", "D20:6", "D20:8"]}
+{"id": "6456829e", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "6a27ffc2", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "4adc0475", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "195a1a1b", "reasons": ["advice"], "advice": true, "extra": ["D5:0", "D8:0", "D8:4", "D8:6", "D40:0", "D40:6", "D37:0", "D39:8", "D26:6", "D44:0", "D7:6", "D2:0"]}
+{"id": "0ddfec37_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "0a995998", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "982b5123", "reasons": [], "advice": false, "extra": []}
+{"id": "8e91e7d9", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": ["D18:2", "D22:0", "D19:8", "D3:0"]}
+{"id": "8077ef71", "reasons": [], "advice": false, "extra": []}
+{"id": "6ae235be", "reasons": [], "advice": false, "extra": []}
+{"id": "26bdc477", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_85da3956", "reasons": [], "advice": false, "extra": []}
+{"id": "75499fd8", "reasons": [], "advice": false, "extra": []}
+{"id": "fca70973", "reasons": ["advice"], "advice": true, "extra": ["D44:6", "D44:8", "D44:10", "D44:4", "D34:2", "D34:0"]}
+{"id": "e01b8e2f", "reasons": [], "advice": false, "extra": []}
+{"id": "7024f17c", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "eace081b", "reasons": [], "advice": false, "extra": []}
+{"id": "45dc21b6", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "d7c942c3", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_2d58bcd6", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_372c3eed_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": ["D19:0"]}
+{"id": "65240037", "reasons": [], "advice": false, "extra": []}
+{"id": "89941a94", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_731e37d7", "reasons": ["aggregation"], "advice": false, "extra": ["D17:0", "D17:10"]}
+{"id": "gpt4_6ed717ea", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_9a159967", "reasons": [], "advice": false, "extra": []}
+{"id": "8752c811", "reasons": [], "advice": false, "extra": []}
+{"id": "e831120c", "reasons": [], "advice": false, "extra": []}
+{"id": "27016adc", "reasons": [], "advice": false, "extra": []}
+{"id": "618f13b2", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "726462e0", "reasons": [], "advice": false, "extra": []}
+{"id": "7401057b", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "5d3d2817", "reasons": [], "advice": false, "extra": []}
+{"id": "561fabcd", "reasons": [], "advice": false, "extra": []}
+{"id": "32260d93", "reasons": ["advice", "uncertain"], "advice": true, "extra": ["D36:0", "D37:0", "D36:2", "D29:0", "D29:4", "D29:6", "D29:8", "D7:0", "D3:0"]}
+{"id": "29f2956b_abs", "reasons": ["refusal", "uncertain"], "advice": false, "extra": []}
+{"id": "8e9d538c", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_2f56ae70", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_7bc6cf22", "reasons": [], "advice": false, "extra": []}
+{"id": "c19f7a0b", "reasons": [], "advice": false, "extra": []}
+{"id": "830ce83f", "reasons": [], "advice": false, "extra": []}
+{"id": "b5ef892d", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "ceb54acb", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_8e165409", "reasons": [], "advice": false, "extra": []}
+{"id": "031748ae_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "41275add", "reasons": [], "advice": false, "extra": []}
+{"id": "bc8a6e93_abs", "reasons": ["refusal", "uncertain"], "advice": false, "extra": []}
+{"id": "7405e8b1", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_70e84552_abs", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": []}
+{"id": "8fb83627", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "3fdac837", "reasons": ["aggregation"], "advice": false, "extra": ["D31:0"]}
+{"id": "7527f7e2", "reasons": [], "advice": false, "extra": []}
+{"id": "gpt4_0b2f1d21", "reasons": ["aggregation"], "advice": false, "extra": ["D12:6"]}
+{"id": "8979f9ec", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "efc3f7c2", "reasons": [], "advice": false, "extra": []}
+{"id": "6e984301", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_d84a3211", "reasons": ["aggregation"], "advice": false, "extra": ["D0:8", "D9:0", "D10:8", "D46:4"]}
+{"id": "0ddfec37", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_98f46fc6", "reasons": ["aggregation"], "advice": false, "extra": ["D6:0", "D6:2"]}
+{"id": "1a1907b4", "reasons": ["advice"], "advice": true, "extra": ["D16:6", "D16:0", "D16:8", "D11:6", "D35:0", "D29:0"]}
+{"id": "2133c1b5", "reasons": ["aggregation"], "advice": false, "extra": ["D27:0", "D27:2", "D27:8", "D40:4"]}
+{"id": "gpt4_ec93e27f", "reasons": [], "advice": false, "extra": []}
+{"id": "15745da0", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "f35224e0", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "d6233ab6", "reasons": ["advice", "uncertain"], "advice": true, "extra": ["D12:0", "D11:0", "D25:10", "D15:0"]}
+{"id": "2698e78f", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "157a136e", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "5c40ec5b", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_18c2b244", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "129d1232", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_fa19884d", "reasons": ["refusal", "uncertain"], "advice": false, "extra": ["D33:10", "D32:0", "D32:2", "D32:4", "D32:6", "D32:8", "D33:2"]}
+{"id": "e61a7584", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "16c90bf4", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_45189cb4", "reasons": ["aggregation"], "advice": false, "extra": ["D3:0", "D4:2"]}
+{"id": "7e974930", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "1cea1afa", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_d31cdae3", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_b4a80587", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "67e0d0f2", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "f0e564bc", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "ef66a6e5", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "031748ae", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "c9f37c46", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_f49edff3", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_d9af6064", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_7de946e7", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_8c8961ae", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "bf659f65", "reasons": ["aggregation"], "advice": false, "extra": ["D32:0", "D3:4"]}
+{"id": "69fee5aa", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "gpt4_ab202e7f", "reasons": ["aggregation"], "advice": false, "extra": []}
+{"id": "dd2973ad", "reasons": ["refusal", "uncertain"], "advice": false, "extra": []}
+{"id": "gpt4_7abb270c", "reasons": ["refusal", "aggregation", "uncertain"], "advice": false, "extra": ["D6:6", "D9:6", "D14:0", "D19:0", "D30:0"]}
+{"id": "afdc33df", "reasons": ["advice", "uncertain"], "advice": true, "extra": ["D35:0", "D35:6", "D7:4", "D8:8", "D39:0", "D7:2", "D39:6"]}

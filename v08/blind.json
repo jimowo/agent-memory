@@ -1,0 +1,2627 @@
+[
+  {
+    "i": 28,
+    "question": "Would Caroline pursue writing as a career option?",
+    "reference": "LIkely no; though she likes reading, she wants to be a counselor",
+    "source": [
+      [
+        "4:33 pm on 12 July, 2023",
+        "Caroline",
+        "Thanks, Mell! I'm still looking into counseling and mental health jobs. It's important to me that people have someone to talk to, and I want to help make that happen."
+      ],
+      [
+        "4:33 pm on 12 July, 2023",
+        "Caroline",
+        "Thanks so much, Mel! Seeing this pic just made me appreciate my love of reading even more. Books guide me, motivate me and help me discover who I am. They're a huge part of my journey, and this one's reminding me to keep going and never give up!"
+      ]
+    ],
+    "answer": "No",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 28,
+    "question": "Would Caroline pursue writing as a career option?",
+    "reference": "LIkely no; though she likes reading, she wants to be a counselor",
+    "source": [
+      [
+        "4:33 pm on 12 July, 2023",
+        "Caroline",
+        "Thanks, Mell! I'm still looking into counseling and mental health jobs. It's important to me that people have someone to talk to, and I want to help make that happen."
+      ],
+      [
+        "4:33 pm on 12 July, 2023",
+        "Caroline",
+        "Thanks so much, Mel! Seeing this pic just made me appreciate my love of reading even more. Books guide me, motivate me and help me discover who I am. They're a huge part of my journey, and this one's reminding me to keep going and never give up!"
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 31,
+    "question": "When did Melanie go camping in June?",
+    "reference": "The week before 27 June 2023",
+    "source": [
+      [
+        "10:37 am on 27 June, 2023",
+        "Melanie",
+        "It was an awesome time, Caroline! We explored nature, roasted marshmallows around the campfire and even went on a hike. The view from the top was amazing! The 2 younger kids love nature. It was so special having these moments together as a family - I'll never forget it!"
+      ]
+    ],
+    "answer": "the week before 2023-06-27",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 28,
+    "question": "Would Caroline pursue writing as a career option?",
+    "reference": "LIkely no; though she likes reading, she wants to be a counselor",
+    "source": [
+      [
+        "4:33 pm on 12 July, 2023",
+        "Caroline",
+        "Thanks, Mell! I'm still looking into counseling and mental health jobs. It's important to me that people have someone to talk to, and I want to help make that happen."
+      ],
+      [
+        "4:33 pm on 12 July, 2023",
+        "Caroline",
+        "Thanks so much, Mel! Seeing this pic just made me appreciate my love of reading even more. Books guide me, motivate me and help me discover who I am. They're a huge part of my journey, and this one's reminding me to keep going and never give up!"
+      ]
+    ],
+    "answer": "Yes",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 31,
+    "question": "When did Melanie go camping in June?",
+    "reference": "The week before 27 June 2023",
+    "source": [
+      [
+        "10:37 am on 27 June, 2023",
+        "Melanie",
+        "It was an awesome time, Caroline! We explored nature, roasted marshmallows around the campfire and even went on a hike. The view from the top was amazing! The 2 younger kids love nature. It was so special having these moments together as a family - I'll never forget it!"
+      ]
+    ],
+    "answer": "2022",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 31,
+    "question": "When did Melanie go camping in June?",
+    "reference": "The week before 27 June 2023",
+    "source": [
+      [
+        "10:37 am on 27 June, 2023",
+        "Melanie",
+        "It was an awesome time, Caroline! We explored nature, roasted marshmallows around the campfire and even went on a hike. The view from the top was amazing! The 2 younger kids love nature. It was so special having these moments together as a family - I'll never forget it!"
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 99,
+    "question": "What kind of place does Caroline want to create for people?",
+    "reference": "a safe and inviting place for people to grow",
+    "source": [
+      [
+        "10:37 am on 27 June, 2023",
+        "Caroline",
+        "Thanks, Melanie. It really mattered. My own journey and the support I got made a huge difference. Now I want to help people go through it too. I saw how counseling and support groups improved my life, so I started caring more about mental health and understanding myself. Now I'm passionate about creating a safe, inviting place for people to grow."
+      ]
+    ],
+    "answer": "A safe and loving home",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 99,
+    "question": "What kind of place does Caroline want to create for people?",
+    "reference": "a safe and inviting place for people to grow",
+    "source": [
+      [
+        "10:37 am on 27 June, 2023",
+        "Caroline",
+        "Thanks, Melanie. It really mattered. My own journey and the support I got made a huge difference. Now I want to help people go through it too. I saw how counseling and support groups improved my life, so I started caring more about mental health and understanding myself. Now I'm passionate about creating a safe, inviting place for people to grow."
+      ]
+    ],
+    "answer": "A safe, inviting place for people to grow",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 99,
+    "question": "What kind of place does Caroline want to create for people?",
+    "reference": "a safe and inviting place for people to grow",
+    "source": [
+      [
+        "10:37 am on 27 June, 2023",
+        "Caroline",
+        "Thanks, Melanie. It really mattered. My own journey and the support I got made a huge difference. Now I want to help people go through it too. I saw how counseling and support groups improved my life, so I started caring more about mental health and understanding myself. Now I'm passionate about creating a safe, inviting place for people to grow."
+      ]
+    ],
+    "answer": "a safe and loving home for kids, a library for her future children, a symbol of togetherness, and a safe, inviting place for people to grow",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 124,
+    "question": "Where did Oliver hide his bone once?",
+    "reference": "In Melanie's slipper",
+    "source": [
+      [
+        "3:31 pm on 23 August, 2023",
+        "Melanie",
+        "Oliver's hilarious! He hid his bone in my slipper once! Cute, right? Almost as silly as when I got to feed a horse a carrot. "
+      ]
+    ],
+    "answer": "in Melanie's slipper",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 124,
+    "question": "Where did Oliver hide his bone once?",
+    "reference": "In Melanie's slipper",
+    "source": [
+      [
+        "3:31 pm on 23 August, 2023",
+        "Melanie",
+        "Oliver's hilarious! He hid his bone in my slipper once! Cute, right? Almost as silly as when I got to feed a horse a carrot. "
+      ]
+    ],
+    "answer": "in my slipper",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 141,
+    "question": "How do Melanie and Caroline describe their journey through life together?",
+    "reference": "An ongoing adventure of learning and growing.",
+    "source": [
+      [
+        "10:31 am on 13 October, 2023",
+        "Caroline",
+        "Yep, Melanie! Being ourselves is such a great feeling. It's an ongoing adventure of learning and growing."
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 141,
+    "question": "How do Melanie and Caroline describe their journey through life together?",
+    "reference": "An ongoing adventure of learning and growing.",
+    "source": [
+      [
+        "10:31 am on 13 October, 2023",
+        "Caroline",
+        "Yep, Melanie! Being ourselves is such a great feeling. It's an ongoing adventure of learning and growing."
+      ]
+    ],
+    "answer": "They describe it as a journey, trip, and adventure of learning, exploring, and growing together, where they motivate and help each other, make a real impact, and tackle life's challenges.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 141,
+    "question": "How do Melanie and Caroline describe their journey through life together?",
+    "reference": "An ongoing adventure of learning and growing.",
+    "source": [
+      [
+        "10:31 am on 13 October, 2023",
+        "Caroline",
+        "Yep, Melanie! Being ourselves is such a great feeling. It's an ongoing adventure of learning and growing."
+      ]
+    ],
+    "answer": "They describe it as a journey of learning, exploring, and growing together, where they motivate and help each other to make an impact, and where having each other makes life's struggles more bearable.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 148,
+    "question": "What do Melanie's family give her?",
+    "reference": "Strength and motivation",
+    "source": [
+      [
+        "6:55 pm on 20 October, 2023",
+        "Melanie",
+        "They're really amazing. Wish I was that resilient too. But they give me the strength to keep going."
+      ]
+    ],
+    "answer": "love, motivation, strength",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 148,
+    "question": "What do Melanie's family give her?",
+    "reference": "Strength and motivation",
+    "source": [
+      [
+        "6:55 pm on 20 October, 2023",
+        "Melanie",
+        "They're really amazing. Wish I was that resilient too. But they give me the strength to keep going."
+      ]
+    ],
+    "answer": "love, support, motivation, joy, strength",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 148,
+    "question": "What do Melanie's family give her?",
+    "reference": "Strength and motivation",
+    "source": [
+      [
+        "6:55 pm on 20 October, 2023",
+        "Melanie",
+        "They're really amazing. Wish I was that resilient too. But they give me the strength to keep going."
+      ]
+    ],
+    "answer": "love and strength",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 155,
+    "question": "Why did Jon decide to start his dance studio?",
+    "reference": "He lost his job and decided to start his own business to share his passion.",
+    "source": [
+      [
+        "4:04 pm on 20 January, 2023",
+        "Jon",
+        "Hey Gina! Good to see you too. Lost my job as a banker yesterday, so I'm gonna take a shot at starting my own business."
+      ],
+      [
+        "4:04 pm on 20 January, 2023",
+        "Jon",
+        "Sorry to hear that! I'm starting a dance studio 'cause I'm passionate about dancing and it'd be great to share it with others."
+      ]
+    ],
+    "answer": "Passion for dancing, desire to share it, and losing his job.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 155,
+    "question": "Why did Jon decide to start his dance studio?",
+    "reference": "He lost his job and decided to start his own business to share his passion.",
+    "source": [
+      [
+        "4:04 pm on 20 January, 2023",
+        "Jon",
+        "Hey Gina! Good to see you too. Lost my job as a banker yesterday, so I'm gonna take a shot at starting my own business."
+      ],
+      [
+        "4:04 pm on 20 January, 2023",
+        "Jon",
+        "Sorry to hear that! I'm starting a dance studio 'cause I'm passionate about dancing and it'd be great to share it with others."
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 155,
+    "question": "Why did Jon decide to start his dance studio?",
+    "reference": "He lost his job and decided to start his own business to share his passion.",
+    "source": [
+      [
+        "4:04 pm on 20 January, 2023",
+        "Jon",
+        "Hey Gina! Good to see you too. Lost my job as a banker yesterday, so I'm gonna take a shot at starting my own business."
+      ],
+      [
+        "4:04 pm on 20 January, 2023",
+        "Jon",
+        "Sorry to hear that! I'm starting a dance studio 'cause I'm passionate about dancing and it'd be great to share it with others."
+      ]
+    ],
+    "answer": "inspired by lifelong passion and escape, pushed by job loss",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 1,
+      "Qwen/Qwen3.5-27B": 1
+    }
+  },
+  {
+    "i": 175,
+    "question": "Which events has Jon participated in to promote his business venture?",
+    "reference": "fair, networking events, dance competition",
+    "source": [
+      [
+        "11:24 am on 25 April, 2023",
+        "Jon",
+        "Hi Gina! I just wanted to fill you in on my business. Yesterday, I went to a fair to show off my studio, it was both stressful and great! I got some possible leads, so that was awesome. But overall, I've learned that this biz is no cakewalk and having confidence in yourself is important for making it successful!"
+      ],
+      [
+        "2:15 pm on 21 June, 2023",
+        "Jon",
+        "That's awesome, Gina! Yesterday I chose to go to networking events to make things happen. It's been tough but I'm staying determined and focused."
+      ],
+      [
+        "1:26 pm on 3 April, 2023",
+        "Gina",
+        "Oof, that's tough, Jon. I got some new offers and promotions going on my online store to try and bring in new customers. It's been a wild ride starting my business, but I'm not giving up!"
+      ]
+    ],
+    "answer": "networking events",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 0,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 175,
+    "question": "Which events has Jon participated in to promote his business venture?",
+    "reference": "fair, networking events, dance competition",
+    "source": [
+      [
+        "11:24 am on 25 April, 2023",
+        "Jon",
+        "Hi Gina! I just wanted to fill you in on my business. Yesterday, I went to a fair to show off my studio, it was both stressful and great! I got some possible leads, so that was awesome. But overall, I've learned that this biz is no cakewalk and having confidence in yourself is important for making it successful!"
+      ],
+      [
+        "2:15 pm on 21 June, 2023",
+        "Jon",
+        "That's awesome, Gina! Yesterday I chose to go to networking events to make things happen. It's been tough but I'm staying determined and focused."
+      ],
+      [
+        "1:26 pm on 3 April, 2023",
+        "Gina",
+        "Oof, that's tough, Jon. I got some new offers and promotions going on my online store to try and bring in new customers. It's been a wild ride starting my business, but I'm not giving up!"
+      ]
+    ],
+    "answer": "2023-04-24 fair, 2023-06-20 networking events",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 175,
+    "question": "Which events has Jon participated in to promote his business venture?",
+    "reference": "fair, networking events, dance competition",
+    "source": [
+      [
+        "11:24 am on 25 April, 2023",
+        "Jon",
+        "Hi Gina! I just wanted to fill you in on my business. Yesterday, I went to a fair to show off my studio, it was both stressful and great! I got some possible leads, so that was awesome. But overall, I've learned that this biz is no cakewalk and having confidence in yourself is important for making it successful!"
+      ],
+      [
+        "2:15 pm on 21 June, 2023",
+        "Jon",
+        "That's awesome, Gina! Yesterday I chose to go to networking events to make things happen. It's been tough but I'm staying determined and focused."
+      ],
+      [
+        "1:26 pm on 3 April, 2023",
+        "Gina",
+        "Oof, that's tough, Jon. I got some new offers and promotions going on my online store to try and bring in new customers. It's been a wild ride starting my business, but I'm not giving up!"
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 255,
+    "question": "What desserts has Maria made?",
+    "reference": "Banana split sundae, Peach cobbler",
+    "source": [
+      [
+        "3:18 pm on 4 May, 2023",
+        "Maria",
+        "Thanks, John! It had lots of great things like salads, sandwiches, and homemade desserts. My favorite is the amazing banana split sundae - I enjoy it after a day of volunteering. It's a little moment of joy in life - balance is key!"
+      ],
+      [
+        "6:10 pm on 22 December, 2022",
+        "Maria",
+        "I can picture you all laughing and having a blast making your own pizzas - a great way to bond! I made some peach cobbler recently, it was great."
+      ]
+    ],
+    "answer": "peach cobbler, banana split sundae, cakes",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 255,
+    "question": "What desserts has Maria made?",
+    "reference": "Banana split sundae, Peach cobbler",
+    "source": [
+      [
+        "3:18 pm on 4 May, 2023",
+        "Maria",
+        "Thanks, John! It had lots of great things like salads, sandwiches, and homemade desserts. My favorite is the amazing banana split sundae - I enjoy it after a day of volunteering. It's a little moment of joy in life - balance is key!"
+      ],
+      [
+        "6:10 pm on 22 December, 2022",
+        "Maria",
+        "I can picture you all laughing and having a blast making your own pizzas - a great way to bond! I made some peach cobbler recently, it was great."
+      ]
+    ],
+    "answer": "peach cobbler, banana split sundae",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 255,
+    "question": "What desserts has Maria made?",
+    "reference": "Banana split sundae, Peach cobbler",
+    "source": [
+      [
+        "3:18 pm on 4 May, 2023",
+        "Maria",
+        "Thanks, John! It had lots of great things like salads, sandwiches, and homemade desserts. My favorite is the amazing banana split sundae - I enjoy it after a day of volunteering. It's a little moment of joy in life - balance is key!"
+      ],
+      [
+        "6:10 pm on 22 December, 2022",
+        "Maria",
+        "I can picture you all laughing and having a blast making your own pizzas - a great way to bond! I made some peach cobbler recently, it was great."
+      ]
+    ],
+    "answer": "banana split sundae, peach cobbler",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 279,
+    "question": "What exercises has John done?",
+    "reference": "Weight training, Circuit training, Kickboxing, yoga",
+    "source": [
+      [
+        "12:24 am on 7 April, 2023",
+        "John",
+        "Hey Maria, I'm so excited to tell you I started a weekend yoga class with a colleague - it's awesome! I feel great, both mentally and physically after each session. I'd been wanting to try yoga for a while and finally took the plunge. Simple stretching and breathing is having such a positive effect on my wellbeing. And the instructor is great too."
+      ],
+      [
+        "11:01 am on 17 December, 2022",
+        "John",
+        "Woah, Maria, that sounds cool! I'm doing kickboxing and it's giving me so much energy."
+      ],
+      [
+        "6:21 pm on 22 July, 2023",
+        "John",
+        "Yeah, they offer a a bunch, like yoga, kickboxing, and circuit training. It keeps things interesting!"
+      ],
+      [
+        "6:21 pm on 22 July, 2023",
+        "John",
+        "I've done weight training so far too. It was challenging but peaceful, kinda like yoga."
+      ]
+    ],
+    "answer": "weight training",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 0,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 288,
+    "question": "When did John participate in a 5K charity run?",
+    "reference": "first weekend of August 2023",
+    "source": [
+      [
+        "8:06 pm on 9 August, 2023",
+        "John",
+        "Hey Maria! Congrats on the recognition! It's really touching to see how much you're doing to help out. Last weekend, I participated in a community event to raise money for a good cause. We got a great turnout and it was amazing to be surrounded by so many supportive people."
+      ],
+      [
+        "8:06 pm on 9 August, 2023",
+        "John",
+        "I set up a 5K charity run in our neighborhood. It was all for a good cause - to help out veterans and their families. We were able to raise some funds! Here's a pic from the day."
+      ]
+    ],
+    "answer": "2023-08-06",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 279,
+    "question": "What exercises has John done?",
+    "reference": "Weight training, Circuit training, Kickboxing, yoga",
+    "source": [
+      [
+        "12:24 am on 7 April, 2023",
+        "John",
+        "Hey Maria, I'm so excited to tell you I started a weekend yoga class with a colleague - it's awesome! I feel great, both mentally and physically after each session. I'd been wanting to try yoga for a while and finally took the plunge. Simple stretching and breathing is having such a positive effect on my wellbeing. And the instructor is great too."
+      ],
+      [
+        "11:01 am on 17 December, 2022",
+        "John",
+        "Woah, Maria, that sounds cool! I'm doing kickboxing and it's giving me so much energy."
+      ],
+      [
+        "6:21 pm on 22 July, 2023",
+        "John",
+        "Yeah, they offer a a bunch, like yoga, kickboxing, and circuit training. It keeps things interesting!"
+      ],
+      [
+        "6:21 pm on 22 July, 2023",
+        "John",
+        "I've done weight training so far too. It was challenging but peaceful, kinda like yoga."
+      ]
+    ],
+    "answer": "weight training, yoga, kickboxing, circuit training, boot camps",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 288,
+    "question": "When did John participate in a 5K charity run?",
+    "reference": "first weekend of August 2023",
+    "source": [
+      [
+        "8:06 pm on 9 August, 2023",
+        "John",
+        "Hey Maria! Congrats on the recognition! It's really touching to see how much you're doing to help out. Last weekend, I participated in a community event to raise money for a good cause. We got a great turnout and it was amazing to be surrounded by so many supportive people."
+      ],
+      [
+        "8:06 pm on 9 August, 2023",
+        "John",
+        "I set up a 5K charity run in our neighborhood. It was all for a good cause - to help out veterans and their families. We were able to raise some funds! Here's a pic from the day."
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 313,
+    "question": "Where did Maria get the idea for the castle shadow box in her home?",
+    "reference": "England",
+    "source": [
+      [
+        "6:03 pm on 6 March, 2023",
+        "Maria",
+        "Thanks, John! I got the idea from that trip to England a few years ago - I was mesmerized by the castles. I wanted to bring that same magic to my home, like a reminder of the world's beauty. I made a painting too!"
+      ]
+    ],
+    "answer": "England",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 313,
+    "question": "Where did Maria get the idea for the castle shadow box in her home?",
+    "reference": "England",
+    "source": [
+      [
+        "6:03 pm on 6 March, 2023",
+        "Maria",
+        "Thanks, John! I got the idea from that trip to England a few years ago - I was mesmerized by the castles. I wanted to bring that same magic to my home, like a reminder of the world's beauty. I made a painting too!"
+      ]
+    ],
+    "answer": "London",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 437,
+    "question": "How many times has Nate taken his turtles on a walk?",
+    "reference": "Twice.",
+    "source": [
+      [
+        "8:16 pm on 25 October, 2022",
+        "Nate",
+        "I was bored today, so I just took my turtles out for a walk."
+      ],
+      [
+        "6:59 pm on 18 March, 2022",
+        "Nate",
+        "It's normal to have doubts, but you've worked hard and put tons of passion into it. Believe in yourself and things will work out. Here, look at this cute pic - walking them always reminds me to enjoy the small stuff!"
+      ]
+    ],
+    "answer": "2",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 0,
+      "Qwen/Qwen3.5-27B": 1
+    }
+  },
+  {
+    "i": 437,
+    "question": "How many times has Nate taken his turtles on a walk?",
+    "reference": "Twice.",
+    "source": [
+      [
+        "8:16 pm on 25 October, 2022",
+        "Nate",
+        "I was bored today, so I just took my turtles out for a walk."
+      ],
+      [
+        "6:59 pm on 18 March, 2022",
+        "Nate",
+        "It's normal to have doubts, but you've worked hard and put tons of passion into it. Believe in yourself and things will work out. Here, look at this cute pic - walking them always reminds me to enjoy the small stuff!"
+      ]
+    ],
+    "answer": "1",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 450,
+    "question": "What pets does Nate have?",
+    "reference": "A dog and threeturtles.",
+    "source": [
+      [
+        "7:49 pm on 20 May, 2022",
+        "Nate",
+        "Way to go! I just got a new addition to the family, this is Max!"
+      ],
+      [
+        "5:54 pm on 9 November, 2022",
+        "Nate",
+        "That sounds incredible! Nature truly has a way of reminding us to appreciate the beauty around us, and moments like those really stay with you. These critters also make me appreciate life's little joys. And guess what? I got them a new friend!"
+      ],
+      [
+        "6:44 pm on 17 April, 2022",
+        "Nate",
+        "Sounds fun! I probably also have loads of books I haven't read in years. Sounds like a blast from the past!"
+      ]
+    ],
+    "answer": "Nate has turtles and a dog.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 450,
+    "question": "What pets does Nate have?",
+    "reference": "A dog and threeturtles.",
+    "source": [
+      [
+        "7:49 pm on 20 May, 2022",
+        "Nate",
+        "Way to go! I just got a new addition to the family, this is Max!"
+      ],
+      [
+        "5:54 pm on 9 November, 2022",
+        "Nate",
+        "That sounds incredible! Nature truly has a way of reminding us to appreciate the beauty around us, and moments like those really stay with you. These critters also make me appreciate life's little joys. And guess what? I got them a new friend!"
+      ],
+      [
+        "6:44 pm on 17 April, 2022",
+        "Nate",
+        "Sounds fun! I probably also have loads of books I haven't read in years. Sounds like a blast from the past!"
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 450,
+    "question": "What pets does Nate have?",
+    "reference": "A dog and threeturtles.",
+    "source": [
+      [
+        "7:49 pm on 20 May, 2022",
+        "Nate",
+        "Way to go! I just got a new addition to the family, this is Max!"
+      ],
+      [
+        "5:54 pm on 9 November, 2022",
+        "Nate",
+        "That sounds incredible! Nature truly has a way of reminding us to appreciate the beauty around us, and moments like those really stay with you. These critters also make me appreciate life's little joys. And guess what? I got them a new friend!"
+      ],
+      [
+        "6:44 pm on 17 April, 2022",
+        "Nate",
+        "Sounds fun! I probably also have loads of books I haven't read in years. Sounds like a blast from the past!"
+      ]
+    ],
+    "answer": "Nate has a turtle and a dog.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 0,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 459,
+    "question": "How has Nate tried to disburse his vegan ice-cream recipes?",
+    "reference": "teaching others, cooking show",
+    "source": [
+      [
+        "6:12 pm on 14 August, 2022",
+        "Nate",
+        "Thanks, Joanna! Your words mean a lot. Since we last spoke, I started teaching people how to make this. Sharing my love for dairy-free desserts has been fun and rewarding."
+      ],
+      [
+        "1:43 pm on 14 September, 2022",
+        "Nate",
+        "Hey Joanna, I'm no writer like you, but something pretty awesome happened. Last Monday I got to teach people vegan ice cream recipes on my own cooking show! It was a bit nerve-wracking to put myself out there, but it was a blast. Plus, I picked up a few new recipes!"
+      ]
+    ],
+    "answer": "2022-06-24: shared with some people in his vegan diet group; 2022-09-14: taught people on his own cooking show",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 459,
+    "question": "How has Nate tried to disburse his vegan ice-cream recipes?",
+    "reference": "teaching others, cooking show",
+    "source": [
+      [
+        "6:12 pm on 14 August, 2022",
+        "Nate",
+        "Thanks, Joanna! Your words mean a lot. Since we last spoke, I started teaching people how to make this. Sharing my love for dairy-free desserts has been fun and rewarding."
+      ],
+      [
+        "1:43 pm on 14 September, 2022",
+        "Nate",
+        "Hey Joanna, I'm no writer like you, but something pretty awesome happened. Last Monday I got to teach people vegan ice cream recipes on my own cooking show! It was a bit nerve-wracking to put myself out there, but it was a blast. Plus, I picked up a few new recipes!"
+      ]
+    ],
+    "answer": "Last Monday (2022-09-12): taught people on his own cooking show.\nLast Friday (2022-06-17): shared with people in his vegan diet group.\nSince 2022-08-14: started teaching people how to make it.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 1,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 459,
+    "question": "How has Nate tried to disburse his vegan ice-cream recipes?",
+    "reference": "teaching others, cooking show",
+    "source": [
+      [
+        "6:12 pm on 14 August, 2022",
+        "Nate",
+        "Thanks, Joanna! Your words mean a lot. Since we last spoke, I started teaching people how to make this. Sharing my love for dairy-free desserts has been fun and rewarding."
+      ],
+      [
+        "1:43 pm on 14 September, 2022",
+        "Nate",
+        "Hey Joanna, I'm no writer like you, but something pretty awesome happened. Last Monday I got to teach people vegan ice cream recipes on my own cooking show! It was a bit nerve-wracking to put myself out there, but it was a blast. Plus, I picked up a few new recipes!"
+      ]
+    ],
+    "answer": "shared with a vegan diet group (2022-06-24), taught on a cooking show (2022-09-14), offered to send to Joanna (2022-02-25)",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 473,
+    "question": "What is Nate's favorite movie trilogy?",
+    "reference": "Lord of the Rings",
+    "source": [
+      [
+        "7:44 pm on 21 April, 2022",
+        "Nate",
+        "Yeah, for sure! This trilogy is one of my faves. The world building, battles, and storytelling always blow me away!"
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 473,
+    "question": "What is Nate's favorite movie trilogy?",
+    "reference": "Lord of the Rings",
+    "source": [
+      [
+        "7:44 pm on 21 April, 2022",
+        "Nate",
+        "Yeah, for sure! This trilogy is one of my faves. The world building, battles, and storytelling always blow me away!"
+      ]
+    ],
+    "answer": "The Lord of the Rings",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 498,
+    "question": "What kind of films does Joanna enjoy?",
+    "reference": "Dramas and emotionally-driven films",
+    "source": [
+      [
+        "7:44 pm on 21 April, 2022",
+        "Joanna",
+        "Thanks Nate! I'm gonna keep writing, but if acting calls out I might give it a try. I really enjoy dramas and emotionally-driven films. What about you? What inspires your passion?"
+      ]
+    ],
+    "answer": "dramas and emotionally-driven films",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 498,
+    "question": "What kind of films does Joanna enjoy?",
+    "reference": "Dramas and emotionally-driven films",
+    "source": [
+      [
+        "7:44 pm on 21 April, 2022",
+        "Joanna",
+        "Thanks Nate! I'm gonna keep writing, but if acting calls out I might give it a try. I really enjoy dramas and emotionally-driven films. What about you? What inspires your passion?"
+      ]
+    ],
+    "answer": "Dramas, romcoms, emotionally-driven films",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 530,
+    "question": "What type of ice cream does Joanna mention that Nate makes and is delicious?",
+    "reference": "Coconut milk ice cream",
+    "source": [
+      [
+        "6:12 pm on 14 August, 2022",
+        "Joanna",
+        "Yum, Nate! I love it when you make coconut milk icecream, it's so good!"
+      ]
+    ],
+    "answer": "coconut milk",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 530,
+    "question": "What type of ice cream does Joanna mention that Nate makes and is delicious?",
+    "reference": "Coconut milk ice cream",
+    "source": [
+      [
+        "6:12 pm on 14 August, 2022",
+        "Joanna",
+        "Yum, Nate! I love it when you make coconut milk icecream, it's so good!"
+      ]
+    ],
+    "answer": "coconut milk ice cream",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 530,
+    "question": "What type of ice cream does Joanna mention that Nate makes and is delicious?",
+    "reference": "Coconut milk ice cream",
+    "source": [
+      [
+        "6:12 pm on 14 August, 2022",
+        "Joanna",
+        "Yum, Nate! I love it when you make coconut milk icecream, it's so good!"
+      ]
+    ],
+    "answer": "coconut",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 538,
+    "question": "What is Nate's favorite dish from the cooking show he hosted?",
+    "reference": "Coconut milk ice cream",
+    "source": [
+      [
+        "1:43 pm on 14 September, 2022",
+        "Nate",
+        "Coconut milk ice cream is at the top of my list. It's so smooth and creamy with a tropical coconut twist. Plus, it's dairy-free for people who can't have lactose or who want vegan options. Here's a snap of the ice cream I made."
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 0,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 538,
+    "question": "What is Nate's favorite dish from the cooking show he hosted?",
+    "reference": "Coconut milk ice cream",
+    "source": [
+      [
+        "1:43 pm on 14 September, 2022",
+        "Nate",
+        "Coconut milk ice cream is at the top of my list. It's so smooth and creamy with a tropical coconut twist. Plus, it's dairy-free for people who can't have lactose or who want vegan options. Here's a snap of the ice cream I made."
+      ]
+    ],
+    "answer": "Coconut milk ice cream",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 550,
+    "question": "What does Joanna recommend to make a living room comfy like hers?",
+    "reference": "couch for multiple people, fluffy blanket, lights that can be dimmed",
+    "source": [
+      [
+        "10:58 am on 9 October, 2022",
+        "Joanna",
+        "Sure! For one, you should get a couch that can sit multiple people so that you can lay down if you want, and make sure its really fluffy! Also invest in a blanket that has a little bit of weight to it, and some lights that can be dimmed."
+      ]
+    ],
+    "answer": "couch that can sit multiple people, really fluffy, weighted blanket, dimmable lights",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 550,
+    "question": "What does Joanna recommend to make a living room comfy like hers?",
+    "reference": "couch for multiple people, fluffy blanket, lights that can be dimmed",
+    "source": [
+      [
+        "10:58 am on 9 October, 2022",
+        "Joanna",
+        "Sure! For one, you should get a couch that can sit multiple people so that you can lay down if you want, and make sure its really fluffy! Also invest in a blanket that has a little bit of weight to it, and some lights that can be dimmed."
+      ]
+    ],
+    "answer": "A couch that can sit multiple people, a weighted blanket, and dimmable lights.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 558,
+    "question": "What does Joanna use to remember her dog from Michigan?",
+    "reference": "naming a stuffed animal dog Tilly",
+    "source": [
+      [
+        "2:01 pm on 21 October, 2022",
+        "Joanna",
+        "I used to have a dog back in Michigan with that name, but then I got allergic and we had to get rid of her. The name helps me remember her back when I used to be able to hold and squeeze animal without an allergic reaction!"
+      ]
+    ],
+    "answer": "stuffed animal dog",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 558,
+    "question": "What does Joanna use to remember her dog from Michigan?",
+    "reference": "naming a stuffed animal dog Tilly",
+    "source": [
+      [
+        "2:01 pm on 21 October, 2022",
+        "Joanna",
+        "I used to have a dog back in Michigan with that name, but then I got allergic and we had to get rid of her. The name helps me remember her back when I used to be able to hold and squeeze animal without an allergic reaction!"
+      ]
+    ],
+    "answer": "the name",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 1,
+      "Qwen/Qwen3.5-27B": 1
+    }
+  },
+  {
+    "i": 558,
+    "question": "What does Joanna use to remember her dog from Michigan?",
+    "reference": "naming a stuffed animal dog Tilly",
+    "source": [
+      [
+        "2:01 pm on 21 October, 2022",
+        "Joanna",
+        "I used to have a dog back in Michigan with that name, but then I got allergic and we had to get rid of her. The name helps me remember her back when I used to be able to hold and squeeze animal without an allergic reaction!"
+      ]
+    ],
+    "answer": "the stuffed animal dog",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 596,
+    "question": "What kind of writing does Tim do?",
+    "reference": "comments on favorite books in a fantasy literature forum, articles on fantasy novels, studying characters, themes, and making book recommendations, writing a fantasy novel",
+    "source": [
+      [
+        "5:51 pm on 21 October, 2023",
+        "Tim",
+        "That castle looks amazing! I hope I get to visit it someday. My writing is going well: I'm in the middle of fantasy novel and it's a bit nerve-wracking but so exciting! All my hard work is paying off. Writing brings such joy and it's incredible how it can create a whole new world. Thanks so much for believing in me!"
+      ],
+      [
+        "5:08 pm on 15 June, 2023",
+        "Tim",
+        "Last night I joined a fantasy literature forum and had a great talk about my fave books. It was so enriching!"
+      ],
+      [
+        "4:17 pm on 2 August, 2023",
+        "Tim",
+        "Thanks! I found this opportunity on a fantasy lit forum and thought it'd be perfect since I love fantasy. I shared my ideas with the magazine and they liked them! It's been awesome to spread my love of fantasy."
+      ],
+      [
+        "4:17 pm on 2 August, 2023",
+        "Tim",
+        "Thanks! I've been writing about different fantasy novels, studying characters, themes, and making book recommendations."
+      ]
+    ],
+    "answer": "fantasy novels, articles",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 596,
+    "question": "What kind of writing does Tim do?",
+    "reference": "comments on favorite books in a fantasy literature forum, articles on fantasy novels, studying characters, themes, and making book recommendations, writing a fantasy novel",
+    "source": [
+      [
+        "5:51 pm on 21 October, 2023",
+        "Tim",
+        "That castle looks amazing! I hope I get to visit it someday. My writing is going well: I'm in the middle of fantasy novel and it's a bit nerve-wracking but so exciting! All my hard work is paying off. Writing brings such joy and it's incredible how it can create a whole new world. Thanks so much for believing in me!"
+      ],
+      [
+        "5:08 pm on 15 June, 2023",
+        "Tim",
+        "Last night I joined a fantasy literature forum and had a great talk about my fave books. It was so enriching!"
+      ],
+      [
+        "4:17 pm on 2 August, 2023",
+        "Tim",
+        "Thanks! I found this opportunity on a fantasy lit forum and thought it'd be perfect since I love fantasy. I shared my ideas with the magazine and they liked them! It's been awesome to spread my love of fantasy."
+      ],
+      [
+        "4:17 pm on 2 August, 2023",
+        "Tim",
+        "Thanks! I've been writing about different fantasy novels, studying characters, themes, and making book recommendations."
+      ]
+    ],
+    "answer": "fantasy novels",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 596,
+    "question": "What kind of writing does Tim do?",
+    "reference": "comments on favorite books in a fantasy literature forum, articles on fantasy novels, studying characters, themes, and making book recommendations, writing a fantasy novel",
+    "source": [
+      [
+        "5:51 pm on 21 October, 2023",
+        "Tim",
+        "That castle looks amazing! I hope I get to visit it someday. My writing is going well: I'm in the middle of fantasy novel and it's a bit nerve-wracking but so exciting! All my hard work is paying off. Writing brings such joy and it's incredible how it can create a whole new world. Thanks so much for believing in me!"
+      ],
+      [
+        "5:08 pm on 15 June, 2023",
+        "Tim",
+        "Last night I joined a fantasy literature forum and had a great talk about my fave books. It was so enriching!"
+      ],
+      [
+        "4:17 pm on 2 August, 2023",
+        "Tim",
+        "Thanks! I found this opportunity on a fantasy lit forum and thought it'd be perfect since I love fantasy. I shared my ideas with the magazine and they liked them! It's been awesome to spread my love of fantasy."
+      ],
+      [
+        "4:17 pm on 2 August, 2023",
+        "Tim",
+        "Thanks! I've been writing about different fantasy novels, studying characters, themes, and making book recommendations."
+      ]
+    ],
+    "answer": "Fantasy novel articles",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 0,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 608,
+    "question": "Which TV series does Tim mention watching?",
+    "reference": "That, Wheel of Time",
+    "source": [
+      [
+        "3:36 pm on 11 November, 2023",
+        "John",
+        "Hey Tim! Great to chat again. So much has happened!"
+      ],
+      [
+        "3:36 pm on 11 November, 2023",
+        "John",
+        "Yeah, I saw \"That\"! It's amazing to see those worlds and characters come alive. It's a great way to escape reality!"
+      ],
+      [
+        "3:35 pm on 26 December, 2023",
+        "Tim",
+        "I'm really excited to watch this new show that's coming out called \"The Wheel of Time\". It's based on a book series that I love."
+      ]
+    ],
+    "answer": "The Wheel of Time",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 608,
+    "question": "Which TV series does Tim mention watching?",
+    "reference": "That, Wheel of Time",
+    "source": [
+      [
+        "3:36 pm on 11 November, 2023",
+        "John",
+        "Hey Tim! Great to chat again. So much has happened!"
+      ],
+      [
+        "3:36 pm on 11 November, 2023",
+        "John",
+        "Yeah, I saw \"That\"! It's amazing to see those worlds and characters come alive. It's a great way to escape reality!"
+      ],
+      [
+        "3:35 pm on 26 December, 2023",
+        "Tim",
+        "I'm really excited to watch this new show that's coming out called \"The Wheel of Time\". It's based on a book series that I love."
+      ]
+    ],
+    "answer": "The Wheel of Time, Harry Potter, Game of Thrones, Elf",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 613,
+    "question": "What month did Tim plan on going to Universal Studios?",
+    "reference": "September, 2023",
+    "source": [
+      [
+        "2:52 pm on 31 August, 2023",
+        "Tim",
+        "Thanks! Excited to try this. Love experimenting with spices. By the way, have you been to Universal Studios? Planning a trip there next month."
+      ]
+    ],
+    "answer": "2023-09",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 613,
+    "question": "What month did Tim plan on going to Universal Studios?",
+    "reference": "September, 2023",
+    "source": [
+      [
+        "2:52 pm on 31 August, 2023",
+        "Tim",
+        "Thanks! Excited to try this. Love experimenting with spices. By the way, have you been to Universal Studios? Planning a trip there next month."
+      ]
+    ],
+    "answer": "September 2023",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 644,
+    "question": "What does John do to share his knowledge?",
+    "reference": "gives seminars, mentors younger players.",
+    "source": [
+      [
+        "1:50 pm on 17 October, 2023",
+        "John",
+        "Seems like forever since we caught up! I'm now mentoring the younger players on my team. It's super rewarding and I'm loving sharing my skills and knowledge with them. It's also a great way for me to stay involved in the game during the off-season."
+      ],
+      [
+        "3:35 pm on 26 December, 2023",
+        "John",
+        "Hey Tim! Great to hear from you. My week's been busy - I started doing seminars, helping people with their sports and marketing. It's been awesome!"
+      ]
+    ],
+    "answer": "Mentoring younger players and conducting seminars.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 643,
+    "question": "What books has John read?",
+    "reference": "inpsiring book on dreaming big, The Alchemist, fantasy series, non-fiction books on personal development, Dune",
+    "source": [
+      [
+        "8:17 pm on 21 September, 2023",
+        "Tim",
+        "Great bookshelf! I saw that you had \"The Alchemist\" on there, one of my favorites. Did you enjoy it?"
+      ],
+      [
+        "3:36 pm on 11 November, 2023",
+        "John",
+        "Yep, I just finished this amazing fantasy series. It was a wild ride with so many twists. The author is amazing at creating awesome storylines and characters - I love getting lost in those fantasy worlds."
+      ],
+      [
+        "10:22 am on 21 November, 2023",
+        "John",
+        "I love non-fiction books about personal development and mindset. They help me know myself better. Do you enjoy reading other types of books as well?"
+      ],
+      [
+        "10:22 am on 21 November, 2023",
+        "John",
+        "I recently finished rereading \"The Alchemist\" - it was really inspiring. It made me think again about following dreams and searching for our own personal legends. I felt really motivated and hopeful after reading it."
+      ],
+      [
+        "7:42 pm on 8 December, 2023",
+        "John",
+        "I'm reading \"Dune\" by Frank Herbert. It's a great story about religion and human control over ecology. What about you? What's the last book that moved you?"
+      ],
+      [
+        "4:17 pm on 2 August, 2023",
+        "John",
+        "I've been reading this inspiring book, it reminds me to keep dreaming."
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 643,
+    "question": "What books has John read?",
+    "reference": "inpsiring book on dreaming big, The Alchemist, fantasy series, non-fiction books on personal development, Dune",
+    "source": [
+      [
+        "8:17 pm on 21 September, 2023",
+        "Tim",
+        "Great bookshelf! I saw that you had \"The Alchemist\" on there, one of my favorites. Did you enjoy it?"
+      ],
+      [
+        "3:36 pm on 11 November, 2023",
+        "John",
+        "Yep, I just finished this amazing fantasy series. It was a wild ride with so many twists. The author is amazing at creating awesome storylines and characters - I love getting lost in those fantasy worlds."
+      ],
+      [
+        "10:22 am on 21 November, 2023",
+        "John",
+        "I love non-fiction books about personal development and mindset. They help me know myself better. Do you enjoy reading other types of books as well?"
+      ],
+      [
+        "10:22 am on 21 November, 2023",
+        "John",
+        "I recently finished rereading \"The Alchemist\" - it was really inspiring. It made me think again about following dreams and searching for our own personal legends. I felt really motivated and hopeful after reading it."
+      ],
+      [
+        "7:42 pm on 8 December, 2023",
+        "John",
+        "I'm reading \"Dune\" by Frank Herbert. It's a great story about religion and human control over ecology. What about you? What's the last book that moved you?"
+      ],
+      [
+        "4:17 pm on 2 August, 2023",
+        "John",
+        "I've been reading this inspiring book, it reminds me to keep dreaming."
+      ]
+    ],
+    "answer": "The Alchemist",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 0,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 644,
+    "question": "What does John do to share his knowledge?",
+    "reference": "gives seminars, mentors younger players.",
+    "source": [
+      [
+        "1:50 pm on 17 October, 2023",
+        "John",
+        "Seems like forever since we caught up! I'm now mentoring the younger players on my team. It's super rewarding and I'm loving sharing my skills and knowledge with them. It's also a great way for me to stay involved in the game during the off-season."
+      ],
+      [
+        "3:35 pm on 26 December, 2023",
+        "John",
+        "Hey Tim! Great to hear from you. My week's been busy - I started doing seminars, helping people with their sports and marketing. It's been awesome!"
+      ]
+    ],
+    "answer": "Mentoring younger players, giving seminars, writing and mailing",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 644,
+    "question": "What does John do to share his knowledge?",
+    "reference": "gives seminars, mentors younger players.",
+    "source": [
+      [
+        "1:50 pm on 17 October, 2023",
+        "John",
+        "Seems like forever since we caught up! I'm now mentoring the younger players on my team. It's super rewarding and I'm loving sharing my skills and knowledge with them. It's also a great way for me to stay involved in the game during the off-season."
+      ],
+      [
+        "3:35 pm on 26 December, 2023",
+        "John",
+        "Hey Tim! Great to hear from you. My week's been busy - I started doing seminars, helping people with their sports and marketing. It's been awesome!"
+      ]
+    ],
+    "answer": "Mentoring younger players, providing advice and support, and conducting seminars.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 699,
+    "question": "What motivates John's team to get better, according to John?",
+    "reference": "facing tough opponents",
+    "source": [
+      [
+        "1:50 pm on 13 October, 2023",
+        "John",
+        "Thanks! We faced tough opponents but that's what drives us to get better. We back each other up and won't quit."
+      ]
+    ],
+    "answer": "tough opponents, struggles, challenges, strong team/support, supportive people",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 1,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 699,
+    "question": "What motivates John's team to get better, according to John?",
+    "reference": "facing tough opponents",
+    "source": [
+      [
+        "1:50 pm on 13 October, 2023",
+        "John",
+        "Thanks! We faced tough opponents but that's what drives us to get better. We back each other up and won't quit."
+      ]
+    ],
+    "answer": "tough opponents",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 710,
+    "question": "What type of meal does John often cook using a slow cooker?",
+    "reference": "honey garlic chicken with roasted veg",
+    "source": [
+      [
+        "5:51 pm on 21 October, 2023",
+        "John",
+        "Definitely! I make this yummy honey garlic chicken with roasted veg a lot. It's one of my favorites. I'm always trying out new recipes, so let me know if you want suggestions!"
+      ],
+      [
+        "5:51 pm on 21 October, 2023",
+        "Tim",
+        "Mmm, that sounds delicious, John! Can I get the recipe for it?"
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 0,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 714,
+    "question": "Why do Tim and John find LeBron inspiring?",
+    "reference": "LeBron's determination and the epic block in Game 7 of the '16 Finals",
+    "source": [
+      [
+        "11:41 am on 6 November, 2023",
+        "John",
+        "Remember that epic block in Game 7 of the '16 Finals? He chased down Iguodala and pinned the ball against the backboard. That kind of determination and heart is why I love basketball."
+      ],
+      [
+        "11:41 am on 6 November, 2023",
+        "Tim",
+        "I just love watching LeBron. There was this Finals game a few years back with an epic block that totally changed the game and ended up winning it. Seeing him go for it like that was such an inspiration - never give up, you know?"
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 714,
+    "question": "Why do Tim and John find LeBron inspiring?",
+    "reference": "LeBron's determination and the epic block in Game 7 of the '16 Finals",
+    "source": [
+      [
+        "11:41 am on 6 November, 2023",
+        "John",
+        "Remember that epic block in Game 7 of the '16 Finals? He chased down Iguodala and pinned the ball against the backboard. That kind of determination and heart is why I love basketball."
+      ],
+      [
+        "11:41 am on 6 November, 2023",
+        "Tim",
+        "I just love watching LeBron. There was this Finals game a few years back with an epic block that totally changed the game and ended up winning it. Seeing him go for it like that was such an inspiration - never give up, you know?"
+      ]
+    ],
+    "answer": "Tim: epic block in a Finals game; John: determination, heart, work ethic, dedication",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 1,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 710,
+    "question": "What type of meal does John often cook using a slow cooker?",
+    "reference": "honey garlic chicken with roasted veg",
+    "source": [
+      [
+        "5:51 pm on 21 October, 2023",
+        "John",
+        "Definitely! I make this yummy honey garlic chicken with roasted veg a lot. It's one of my favorites. I'm always trying out new recipes, so let me know if you want suggestions!"
+      ],
+      [
+        "5:51 pm on 21 October, 2023",
+        "Tim",
+        "Mmm, that sounds delicious, John! Can I get the recipe for it?"
+      ]
+    ],
+    "answer": "honey garlic chicken with roasted veg",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 714,
+    "question": "Why do Tim and John find LeBron inspiring?",
+    "reference": "LeBron's determination and the epic block in Game 7 of the '16 Finals",
+    "source": [
+      [
+        "11:41 am on 6 November, 2023",
+        "John",
+        "Remember that epic block in Game 7 of the '16 Finals? He chased down Iguodala and pinned the ball against the backboard. That kind of determination and heart is why I love basketball."
+      ],
+      [
+        "11:41 am on 6 November, 2023",
+        "Tim",
+        "I just love watching LeBron. There was this Finals game a few years back with an epic block that totally changed the game and ended up winning it. Seeing him go for it like that was such an inspiration - never give up, you know?"
+      ]
+    ],
+    "answer": "inspiration from epic block in Finals game, determination and heart, skills and leadership, winning title and making difference off court",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 806,
+    "question": "How many pets did Andrew have, as of September 2023?",
+    "reference": "one",
+    "source": [
+      [
+        "10:05 am on 11 July, 2023",
+        "Andrew",
+        "Hey! So much has changed since last time we talked - meet Toby, my puppy. He's a bundle of joy and I couldn't resist taking him home, city living and all. How've you been?"
+      ],
+      [
+        "6:12 pm on 19 October, 2023",
+        "Andrew",
+        "Hi Audrey! Pets really can make our lives better, huh? Speaking of which, I've got some awesome news -- I recently adopted another pup from a shelter. He's the best."
+      ]
+    ],
+    "answer": "1",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 1,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 808,
+    "question": "What does Andrew view his pets as?",
+    "reference": "Family",
+    "source": [
+      [
+        "9:58 pm on 16 August, 2023",
+        "Andrew",
+        "Totally get it, pets bring such joy and feel like family. I can't imagine life without them."
+      ],
+      [
+        "9:02 am on 22 November, 2023",
+        "Andrew",
+        "Yeah, it's great! Dogs are always there for us. We should count ourselves lucky to have such amazing furry friends as family member."
+      ]
+    ],
+    "answer": "friends, confidantes, family",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 0,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 808,
+    "question": "What does Andrew view his pets as?",
+    "reference": "Family",
+    "source": [
+      [
+        "9:58 pm on 16 August, 2023",
+        "Andrew",
+        "Totally get it, pets bring such joy and feel like family. I can't imagine life without them."
+      ],
+      [
+        "9:02 am on 22 November, 2023",
+        "Andrew",
+        "Yeah, it's great! Dogs are always there for us. We should count ourselves lucky to have such amazing furry friends as family member."
+      ]
+    ],
+    "answer": "family",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 806,
+    "question": "How many pets did Andrew have, as of September 2023?",
+    "reference": "one",
+    "source": [
+      [
+        "10:05 am on 11 July, 2023",
+        "Andrew",
+        "Hey! So much has changed since last time we talked - meet Toby, my puppy. He's a bundle of joy and I couldn't resist taking him home, city living and all. How've you been?"
+      ],
+      [
+        "6:12 pm on 19 October, 2023",
+        "Andrew",
+        "Hi Audrey! Pets really can make our lives better, huh? Speaking of which, I've got some awesome news -- I recently adopted another pup from a shelter. He's the best."
+      ]
+    ],
+    "answer": "2",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 2,
+      "Qwen/Qwen3.5-27B": 1
+    }
+  },
+  {
+    "i": 808,
+    "question": "What does Andrew view his pets as?",
+    "reference": "Family",
+    "source": [
+      [
+        "9:58 pm on 16 August, 2023",
+        "Andrew",
+        "Totally get it, pets bring such joy and feel like family. I can't imagine life without them."
+      ],
+      [
+        "9:02 am on 22 November, 2023",
+        "Andrew",
+        "Yeah, it's great! Dogs are always there for us. We should count ourselves lucky to have such amazing furry friends as family member."
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 903,
+    "question": "How many charity tournaments has John organized till date?",
+    "reference": "two",
+    "source": [
+      [
+        "12:45 am on 8 May, 2022",
+        "John",
+        "Hey James! No worries, I know you are really busy at work. I'm good, thanks for asking. Oh, I've been organizing something with my friends yesterday - it was cool! Guess what it was, I'll give you a little hint."
+      ],
+      [
+        "12:37 am on 31 October, 2022",
+        "John",
+        "Hey James! Hope you're doing great. I've some amazing news - I held a gaming tourney with my buddies last night. We played Fortnite and a few other games. We raised a decent amount for a children's hospital. Combining gaming and a good cause felt awesome!"
+      ]
+    ],
+    "answer": "1",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 1,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 903,
+    "question": "How many charity tournaments has John organized till date?",
+    "reference": "two",
+    "source": [
+      [
+        "12:45 am on 8 May, 2022",
+        "John",
+        "Hey James! No worries, I know you are really busy at work. I'm good, thanks for asking. Oh, I've been organizing something with my friends yesterday - it was cool! Guess what it was, I'll give you a little hint."
+      ],
+      [
+        "12:37 am on 31 October, 2022",
+        "John",
+        "Hey James! Hope you're doing great. I've some amazing news - I held a gaming tourney with my buddies last night. We played Fortnite and a few other games. We raised a decent amount for a children's hospital. Combining gaming and a good cause felt awesome!"
+      ]
+    ],
+    "answer": "2",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 2,
+      "Qwen/Qwen3.5-27B": 1
+    }
+  },
+  {
+    "i": 930,
+    "question": "When did James, Samantha and John go to the baseball game together?",
+    "reference": "September 11, 2022",
+    "source": [
+      [
+        "9:23 pm on 4 September, 2022",
+        "James",
+        "Thanks, John. She and I are going to a baseball game next Sunday, want to join? I'll show you what Samantha looks like."
+      ],
+      [
+        "9:23 pm on 4 September, 2022",
+        "John",
+        "Yeah! Let's do it. It'll be a fun experience!"
+      ]
+    ],
+    "answer": "2022-09-11",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 936,
+    "question": "What kind of programming-related events has John hosted?",
+    "reference": "online programming competition, programming seminar",
+    "source": [
+      [
+        "2:14 pm on 13 October, 2022",
+        "John",
+        "Hey James! How's it going? I had a blast last week when my programmer friends and I organized an online comp. It was awesome to see everyone show off their skills! Anything new in your life?"
+      ],
+      [
+        "7:36 pm on 21 October, 2022",
+        "John",
+        "Lesson learned - save progress! By the way, I organized the programming seminar last week."
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 930,
+    "question": "When did James, Samantha and John go to the baseball game together?",
+    "reference": "September 11, 2022",
+    "source": [
+      [
+        "9:23 pm on 4 September, 2022",
+        "James",
+        "Thanks, John. She and I are going to a baseball game next Sunday, want to join? I'll show you what Samantha looks like."
+      ],
+      [
+        "9:23 pm on 4 September, 2022",
+        "John",
+        "Yeah! Let's do it. It'll be a fun experience!"
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 936,
+    "question": "What kind of programming-related events has John hosted?",
+    "reference": "online programming competition, programming seminar",
+    "source": [
+      [
+        "2:14 pm on 13 October, 2022",
+        "John",
+        "Hey James! How's it going? I had a blast last week when my programmer friends and I organized an online comp. It was awesome to see everyone show off their skills! Anything new in your life?"
+      ],
+      [
+        "7:36 pm on 21 October, 2022",
+        "John",
+        "Lesson learned - save progress! By the way, I organized the programming seminar last week."
+      ]
+    ],
+    "answer": "programming seminar, online comp, programming mentor",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 974,
+    "question": "What did John create for the charitable foundation that helped generate reports for analysis?",
+    "reference": "computer application on smartphones",
+    "source": [
+      [
+        "5:00 pm on 11 May, 2022",
+        "John",
+        "Previously, this foundation used paper records and all inventory was recorded manually. I made an application that structured their work, and now everything they need for inventory is in one application on their smartphone."
+      ]
+    ],
+    "answer": "software tool",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 0,
+      "Qwen/Qwen3.5-27B": 1
+    }
+  },
+  {
+    "i": 974,
+    "question": "What did John create for the charitable foundation that helped generate reports for analysis?",
+    "reference": "computer application on smartphones",
+    "source": [
+      [
+        "5:00 pm on 11 May, 2022",
+        "John",
+        "Previously, this foundation used paper records and all inventory was recorded manually. I made an application that structured their work, and now everything they need for inventory is in one application on their smartphone."
+      ]
+    ],
+    "answer": "an application",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 974,
+    "question": "What did John create for the charitable foundation that helped generate reports for analysis?",
+    "reference": "computer application on smartphones",
+    "source": [
+      [
+        "5:00 pm on 11 May, 2022",
+        "John",
+        "Previously, this foundation used paper records and all inventory was recorded manually. I made an application that structured their work, and now everything they need for inventory is in one application on their smartphone."
+      ]
+    ],
+    "answer": "application",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1018,
+    "question": "What does John feel about starting the journey as a programming mentor for game developers?",
+    "reference": "excited and inspired",
+    "source": [
+      [
+        "9:20 am on 3 October, 2022",
+        "John",
+        "I'm so excited and inspired! It's a great chance to help them and boost my own skills. I love sharing what I know and seeing others reach their potential - it's so rewarding!"
+      ]
+    ],
+    "answer": "Excited",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1018,
+    "question": "What does John feel about starting the journey as a programming mentor for game developers?",
+    "reference": "excited and inspired",
+    "source": [
+      [
+        "9:20 am on 3 October, 2022",
+        "John",
+        "I'm so excited and inspired! It's a great chance to help them and boost my own skills. I love sharing what I know and seeing others reach their potential - it's so rewarding!"
+      ]
+    ],
+    "answer": "John feels excited, inspired, and motivated to share his knowledge and help others.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1018,
+    "question": "What does John feel about starting the journey as a programming mentor for game developers?",
+    "reference": "excited and inspired",
+    "source": [
+      [
+        "9:20 am on 3 October, 2022",
+        "John",
+        "I'm so excited and inspired! It's a great chance to help them and boost my own skills. I love sharing what I know and seeing others reach their potential - it's so rewarding!"
+      ]
+    ],
+    "answer": "John feels excited, inspired, and proud about starting the journey as a programming mentor for game developers.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 1,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 1022,
+    "question": "What did James lose progress on due to a power outage?",
+    "reference": "a game",
+    "source": [
+      [
+        "7:36 pm on 21 October, 2022",
+        "James",
+        "Three days ago my apartment lost power - so annoying because I had just gotten to the big reveal in that game! Had to wait hours before playing again."
+      ]
+    ],
+    "answer": "the big reveal in that game",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1022,
+    "question": "What did James lose progress on due to a power outage?",
+    "reference": "a game",
+    "source": [
+      [
+        "7:36 pm on 21 October, 2022",
+        "James",
+        "Three days ago my apartment lost power - so annoying because I had just gotten to the big reveal in that game! Had to wait hours before playing again."
+      ]
+    ],
+    "answer": "a game",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1022,
+    "question": "What did James lose progress on due to a power outage?",
+    "reference": "a game",
+    "source": [
+      [
+        "7:36 pm on 21 October, 2022",
+        "James",
+        "Three days ago my apartment lost power - so annoying because I had just gotten to the big reveal in that game! Had to wait hours before playing again."
+      ]
+    ],
+    "answer": "football simulator",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 1031,
+    "question": "What is the name of John's cousin's dog?",
+    "reference": "Luna",
+    "source": [
+      [
+        "8:57 pm on 7 November, 2022",
+        "John",
+        "Their name is Luna. "
+      ]
+    ],
+    "answer": "Luna",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1031,
+    "question": "What is the name of John's cousin's dog?",
+    "reference": "Luna",
+    "source": [
+      [
+        "8:57 pm on 7 November, 2022",
+        "John",
+        "Their name is Luna. "
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 1170,
+    "question": "What made being part of the running group easy for Deborah to stay motivated?",
+    "reference": "helping and pushing each other during runs",
+    "source": [
+      [
+        "7:37 pm on 9 July, 2023",
+        "Deborah",
+        "Oh, I'm having a blast with it! We help and push each other during our runs, which makes it so much easier to stay motivated.  I have a lot of my photos from this activity."
+      ]
+    ],
+    "answer": "mutual support and encouragement",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1170,
+    "question": "What made being part of the running group easy for Deborah to stay motivated?",
+    "reference": "helping and pushing each other during runs",
+    "source": [
+      [
+        "7:37 pm on 9 July, 2023",
+        "Deborah",
+        "Oh, I'm having a blast with it! We help and push each other during our runs, which makes it so much easier to stay motivated.  I have a lot of my photos from this activity."
+      ]
+    ],
+    "answer": "supportive group",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1178,
+    "question": "What kind of yoga routine does Deborah recommend to Jolene?",
+    "reference": "A gentle flow routine focused on breathing and grounding",
+    "source": [
+      [
+        "9:26 am on 1 August, 2023",
+        "Deborah",
+        "One of my favorite yoga routines is a gentle flow that's all about breathing and grounding. It helps me find my chill. I'll send you a tutorial video with the poses. This is me in the process :)"
+      ]
+    ],
+    "answer": "mindful breathing",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 1178,
+    "question": "What kind of yoga routine does Deborah recommend to Jolene?",
+    "reference": "A gentle flow routine focused on breathing and grounding",
+    "source": [
+      [
+        "9:26 am on 1 August, 2023",
+        "Deborah",
+        "One of my favorite yoga routines is a gentle flow that's all about breathing and grounding. It helps me find my chill. I'll send you a tutorial video with the poses. This is me in the process :)"
+      ]
+    ],
+    "answer": "gentle flow",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1178,
+    "question": "What kind of yoga routine does Deborah recommend to Jolene?",
+    "reference": "A gentle flow routine focused on breathing and grounding",
+    "source": [
+      [
+        "9:26 am on 1 August, 2023",
+        "Deborah",
+        "One of my favorite yoga routines is a gentle flow that's all about breathing and grounding. It helps me find my chill. I'll send you a tutorial video with the poses. This is me in the process :)"
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 0,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 1214,
+    "question": "What does yoga on the beach provide for Deborah?",
+    "reference": "a peaceful atmosphere",
+    "source": [
+      [
+        "3:09 pm on 15 September, 2023",
+        "Deborah",
+        "Oh yeah! Doing this on the beach is so peaceful - the ocean, sand, and fresh air create a super relaxing atmosphere. The perfect way to take care of myself."
+      ]
+    ],
+    "answer": "love and comfort",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 1214,
+    "question": "What does yoga on the beach provide for Deborah?",
+    "reference": "a peaceful atmosphere",
+    "source": [
+      [
+        "3:09 pm on 15 September, 2023",
+        "Deborah",
+        "Oh yeah! Doing this on the beach is so peaceful - the ocean, sand, and fresh air create a super relaxing atmosphere. The perfect way to take care of myself."
+      ]
+    ],
+    "answer": "peace",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1214,
+    "question": "What does yoga on the beach provide for Deborah?",
+    "reference": "a peaceful atmosphere",
+    "source": [
+      [
+        "3:09 pm on 15 September, 2023",
+        "Deborah",
+        "Oh yeah! Doing this on the beach is so peaceful - the ocean, sand, and fresh air create a super relaxing atmosphere. The perfect way to take care of myself."
+      ]
+    ],
+    "answer": "peace, relaxation, self-care, reflection, balance, inner peace",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 0,
+      "Qwen/Qwen3.5-27B": 0
+    }
+  },
+  {
+    "i": 1217,
+    "question": "What was Deborah's mom passionate about?",
+    "reference": "Cooking",
+    "source": [
+      [
+        "1:24 pm on 17 September, 2023",
+        "Deborah",
+        "Thanks, Jolene! It was really special. My mom had a big passion for cooking. She would make amazing meals for us, each one full of love and warmth. I can still remember the smell of her special dish, it would fill the house and bring us all together."
+      ]
+    ],
+    "answer": "cooking",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1217,
+    "question": "What was Deborah's mom passionate about?",
+    "reference": "Cooking",
+    "source": [
+      [
+        "1:24 pm on 17 September, 2023",
+        "Deborah",
+        "Thanks, Jolene! It was really special. My mom had a big passion for cooking. She would make amazing meals for us, each one full of love and warmth. I can still remember the smell of her special dish, it would fill the house and bring us all together."
+      ]
+    ],
+    "answer": "flowers, art, cooking",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 1231,
+    "question": "What hobby did Evan start practicing a few years ago that he enjoys?",
+    "reference": "Watercolor painting",
+    "source": [
+      [
+        "1:47 pm on 18 May, 2023",
+        "Evan",
+        "Yep, it's a great stress-buster. I started doing this a few years back."
+      ],
+      [
+        "1:47 pm on 18 May, 2023",
+        "Evan",
+        "My friend got me into it and gave me some advice, and I was hooked right away!"
+      ],
+      [
+        "6:17 pm on 19 August, 2023",
+        "Sam",
+        "You're already good at drawing, why did you decide to join a class? And why did you start painting then years ago anyway?"
+      ],
+      [
+        "6:17 pm on 19 August, 2023",
+        "Evan",
+        "Thanks, Sam! It all started when a friend of mine gave me this painting one day, it inspired me a lot and that's when I started painting. And I joined the classes to find like-minded people and show them what I can do, you can always improve your skills."
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 1231,
+    "question": "What hobby did Evan start practicing a few years ago that he enjoys?",
+    "reference": "Watercolor painting",
+    "source": [
+      [
+        "1:47 pm on 18 May, 2023",
+        "Evan",
+        "Yep, it's a great stress-buster. I started doing this a few years back."
+      ],
+      [
+        "1:47 pm on 18 May, 2023",
+        "Evan",
+        "My friend got me into it and gave me some advice, and I was hooked right away!"
+      ],
+      [
+        "6:17 pm on 19 August, 2023",
+        "Sam",
+        "You're already good at drawing, why did you decide to join a class? And why did you start painting then years ago anyway?"
+      ],
+      [
+        "6:17 pm on 19 August, 2023",
+        "Evan",
+        "Thanks, Sam! It all started when a friend of mine gave me this painting one day, it inspired me a lot and that's when I started painting. And I joined the classes to find like-minded people and show them what I can do, you can always improve your skills."
+      ]
+    ],
+    "answer": "painting",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1305,
+    "question": "What is a stress reliever for Sam?",
+    "reference": "Unhealthy snacks, sweets, yoga, places with beautiful views",
+    "source": [
+      [
+        "9:28 am on 11 September, 2023",
+        "Sam",
+        "It's usually stress, boredom, or just wanting comfort. You know, those sugary treats are so tempting, right?"
+      ],
+      [
+        "4:07 pm on 14 October, 2023",
+        "Sam",
+        "Hey Evan! It's been a rough week - I gave in and bought some unhealthy snacks. I feel kinda guilty. How's it going for you? That painting is awesome! Did you paint it?"
+      ],
+      [
+        "4:07 pm on 14 October, 2023",
+        "Sam",
+        "Thanks, Evan! Yeah, I just couldn't resist them. Gotta do better. As for me, just dealing with work stress and trying to stay motivated."
+      ],
+      [
+        "9:13 pm on 9 November, 2023",
+        "Sam",
+        "Wow, that sunset is stunning! It's so soothing just to see it. Is that a special spot you go to watch sunsets?"
+      ],
+      [
+        "9:13 pm on 9 November, 2023",
+        "Sam",
+        "Absolutely, Evan! A trip there sounds like the perfect way to de-stress."
+      ],
+      [
+        "8:16 pm on 5 December, 2023",
+        "Sam",
+        "The meeting was really insightful, and that smoothie bowl was a hit! Yoga's a great choice, it's done wonders for my flexibility and stress levels. You should definitely try it."
+      ]
+    ],
+    "answer": "Yoga",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1307,
+    "question": "How did Evan get into watercolor painting?",
+    "reference": "friend's advice",
+    "source": [
+      [
+        "1:47 pm on 18 May, 2023",
+        "Evan",
+        "My friend got me into it and gave me some advice, and I was hooked right away!"
+      ]
+    ],
+    "answer": "inspired by a painting from a friend",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 1307,
+    "question": "How did Evan get into watercolor painting?",
+    "reference": "friend's advice",
+    "source": [
+      [
+        "1:47 pm on 18 May, 2023",
+        "Evan",
+        "My friend got me into it and gave me some advice, and I was hooked right away!"
+      ]
+    ],
+    "answer": "Evan's friend got him into it.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1307,
+    "question": "How did Evan get into watercolor painting?",
+    "reference": "friend's advice",
+    "source": [
+      [
+        "1:47 pm on 18 May, 2023",
+        "Evan",
+        "My friend got me into it and gave me some advice, and I was hooked right away!"
+      ]
+    ],
+    "answer": "My friend got me into it and gave me some advice, and I was hooked right away!",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1305,
+    "question": "What is a stress reliever for Sam?",
+    "reference": "Unhealthy snacks, sweets, yoga, places with beautiful views",
+    "source": [
+      [
+        "9:28 am on 11 September, 2023",
+        "Sam",
+        "It's usually stress, boredom, or just wanting comfort. You know, those sugary treats are so tempting, right?"
+      ],
+      [
+        "4:07 pm on 14 October, 2023",
+        "Sam",
+        "Hey Evan! It's been a rough week - I gave in and bought some unhealthy snacks. I feel kinda guilty. How's it going for you? That painting is awesome! Did you paint it?"
+      ],
+      [
+        "4:07 pm on 14 October, 2023",
+        "Sam",
+        "Thanks, Evan! Yeah, I just couldn't resist them. Gotta do better. As for me, just dealing with work stress and trying to stay motivated."
+      ],
+      [
+        "9:13 pm on 9 November, 2023",
+        "Sam",
+        "Wow, that sunset is stunning! It's so soothing just to see it. Is that a special spot you go to watch sunsets?"
+      ],
+      [
+        "9:13 pm on 9 November, 2023",
+        "Sam",
+        "Absolutely, Evan! A trip there sounds like the perfect way to de-stress."
+      ],
+      [
+        "8:16 pm on 5 December, 2023",
+        "Sam",
+        "The meeting was really insightful, and that smoothie bowl was a hit! Yoga's a great choice, it's done wonders for my flexibility and stress levels. You should definitely try it."
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 1314,
+    "question": "What did Sam agree to try instead of soda and candy?",
+    "reference": "flavored seltzer water and dark chocolate with high cocoa content",
+    "source": [
+      [
+        "3:55 pm on 6 June, 2023",
+        "Sam",
+        "Yeah, good idea! I'll give it a try."
+      ]
+    ],
+    "answer": "flavored seltzer water and dark chocolate with high cocoa content",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1314,
+    "question": "What did Sam agree to try instead of soda and candy?",
+    "reference": "flavored seltzer water and dark chocolate with high cocoa content",
+    "source": [
+      [
+        "3:55 pm on 6 June, 2023",
+        "Sam",
+        "Yeah, good idea! I'll give it a try."
+      ]
+    ],
+    "answer": "flavored seltzer water",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 1326,
+    "question": "What kind of recipe did Evan request from Sam on 19 August, 2023?",
+    "reference": "recipes with more vegetables",
+    "source": [
+      [
+        "4:20 pm on 15 August, 2023",
+        "Evan",
+        "That'd be great, Sam! I'm looking to add more vegetables to my meals. Do you have any recipes for that?"
+      ]
+    ],
+    "answer": "grilled chicken and veggie stir-fry",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 1326,
+    "question": "What kind of recipe did Evan request from Sam on 19 August, 2023?",
+    "reference": "recipes with more vegetables",
+    "source": [
+      [
+        "4:20 pm on 15 August, 2023",
+        "Evan",
+        "That'd be great, Sam! I'm looking to add more vegetables to my meals. Do you have any recipes for that?"
+      ]
+    ],
+    "answer": "roasted veg",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 1326,
+    "question": "What kind of recipe did Evan request from Sam on 19 August, 2023?",
+    "reference": "recipes with more vegetables",
+    "source": [
+      [
+        "4:20 pm on 15 August, 2023",
+        "Evan",
+        "That'd be great, Sam! I'm looking to add more vegetables to my meals. Do you have any recipes for that?"
+      ]
+    ],
+    "answer": "healthy",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 1343,
+    "question": "What advice did Evan give to Sam to avoid injuries while starting weightlifting?",
+    "reference": "Find a trainer",
+    "source": [
+      [
+        "3:09 pm on 8 October, 2023",
+        "Evan",
+        "Hey Sam, that's awesome! It's important to start out with good form and technique. Find a trainer who can help you avoid injuries while you build your strength. Start with something small, and as you get stronger, the intensity can increase. Stay consistent with your workout routine and let me know how it goes! Good luck!"
+      ]
+    ],
+    "answer": "Start with good form and technique, find a trainer, start small, increase intensity gradually, and stay consistent.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1343,
+    "question": "What advice did Evan give to Sam to avoid injuries while starting weightlifting?",
+    "reference": "Find a trainer",
+    "source": [
+      [
+        "3:09 pm on 8 October, 2023",
+        "Evan",
+        "Hey Sam, that's awesome! It's important to start out with good form and technique. Find a trainer who can help you avoid injuries while you build your strength. Start with something small, and as you get stronger, the intensity can increase. Stay consistent with your workout routine and let me know how it goes! Good luck!"
+      ]
+    ],
+    "answer": "Start with good form and technique, find a trainer, start small, increase intensity gradually, stay consistent.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1351,
+    "question": "How does Evan describe the island he grew up on?",
+    "reference": "A happy place",
+    "source": [
+      [
+        "7:30 pm on 21 November, 2023",
+        "Evan",
+        "This little island is where I grew up and it's my happy place."
+      ]
+    ],
+    "answer": "happy place",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1351,
+    "question": "How does Evan describe the island he grew up on?",
+    "reference": "A happy place",
+    "source": [
+      [
+        "7:30 pm on 21 November, 2023",
+        "Evan",
+        "This little island is where I grew up and it's my happy place."
+      ]
+    ],
+    "answer": "Evan describes the island as his happy place.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1351,
+    "question": "How does Evan describe the island he grew up on?",
+    "reference": "A happy place",
+    "source": [
+      [
+        "7:30 pm on 21 November, 2023",
+        "Evan",
+        "This little island is where I grew up and it's my happy place."
+      ]
+    ],
+    "answer": "a little slice of paradise, peaceful and serene",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 1353,
+    "question": "How did Sam suggest Evan view the setback with his broken Prius?",
+    "reference": "As a chance to explore other ways of staying active and traveling",
+    "source": [
+      [
+        "8:16 pm on 5 December, 2023",
+        "Evan",
+        "True, I'm trying to see it as a chance to explore other ways of staying active and traveling. Maybe it's an opportunity to try something different."
+      ]
+    ],
+    "answer": "Sam suggested Evan view the setback as a potential source of new opportunities.",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 1
+    }
+  },
+  {
+    "i": 1353,
+    "question": "How did Sam suggest Evan view the setback with his broken Prius?",
+    "reference": "As a chance to explore other ways of staying active and traveling",
+    "source": [
+      [
+        "8:16 pm on 5 December, 2023",
+        "Evan",
+        "True, I'm trying to see it as a chance to explore other ways of staying active and traveling. Maybe it's an opportunity to try something different."
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  },
+  {
+    "i": 1512,
+    "question": "When did Dave sell the car he restored last year?",
+    "reference": "Last year",
+    "source": [
+      [
+        "2:17 pm on 23 October, 2023",
+        "Dave",
+        "Thanks Calvin! It was a fun project. I restored a car last year, but I sold it to a collector. Now I'm working on something new, and it's quite a challenge! Take a look at this wonderful car!"
+      ]
+    ],
+    "answer": "2022",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 1,
+      "deepseek-ai/DeepSeek-V4-Flash": 0,
+      "Qwen/Qwen3.5-27B": 1
+    }
+  },
+  {
+    "i": 1512,
+    "question": "When did Dave sell the car he restored last year?",
+    "reference": "Last year",
+    "source": [
+      [
+        "2:17 pm on 23 October, 2023",
+        "Dave",
+        "Thanks Calvin! It was a fun project. I restored a car last year, but I sold it to a collector. Now I'm working on something new, and it's quite a challenge! Take a look at this wonderful car!"
+      ]
+    ],
+    "answer": "insufficient information",
+    "votes": {
+      "zai-org/GLM-4.5-Air": 0,
+      "deepseek-ai/DeepSeek-V4-Flash": 0
+    }
+  }
+]

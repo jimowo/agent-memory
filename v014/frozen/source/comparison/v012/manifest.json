@@ -1,0 +1,21 @@
+{
+  "comparison/v012/ARS.jsonl": "4dc8c55122d3be0845be093761c589fd775d9b9523ee8e046e3aa4fcea2ee28b",
+  "comparison/v012/AS.jsonl": "7480a98a8de6a5d1414914928adbe4135da86ec25915861abad36cad188bc71d",
+  "comparison/v012/disagreements.jsonl": "f9777867f5a87fd12426e6e687b9e0ddb2a533385dc1357129a5d3c74bd2f903",
+  "comparison/v012/extra.jsonl": "161023b0d35161d60395ea8fe34b0f489bb5da24bc2a18cc2e78844a8b4b5d92",
+  "comparison/v012/hybrid.jsonl": "a2844f977f5e9352ad33aa2ed90b86050415e2eb1d5a55f5a0bd1f483306beab",
+  "comparison/v012/paired500.jsonl": "72c05cf3547104010c20a878f91993f1fe1b7bbb0db97218333585d5981975b2",
+  "comparison/v012/sf.jsonl": "17c3f7d0e3ff41439112650fb8ccdd51b094d6811faf8760019f6d14d4c522de",
+  "comparison/v012/usage.jsonl": "1ac8a7427ca7e54eedb2a8b019d1041379b64340f508c840fc70af1bbd71fe79",
+  "comparison/v012/mem0/grades.jsonl": "f87b35f26d606bb9b847a4cbe5ca18ff4d58a9f116b07eb830b23c662a0473dc",
+  "comparison/v012/mem0/usage.jsonl": "4d463638317f9b3f510435d49bd7cfca07cbc06a2f11de4021b04abf67c46008",
+  "comparison/v012/REPORT.md": "877e5934098fb7988e14d06bf596491ab32203f375312bddaa3a7c3a706d0269",
+  "v012/candidates/sha256.json": "9158ce8b522cc6927c45c572c0bfde87144b33a3905da9b45829705161a2dba1",
+  ".cache/oss12/longmemeval_gpt5.json": "9b1e4994770e4ff1bbb527453b569478a6044733840f6ab7b5a3af20cdda9578",
+  ".cache/oss12/longmemeval_parasail_120b.json": "1e5839dbd5890e32f5f3ab189c76d6c6f66272d1f9deb5a9ac57b6d850f8998a",
+  ".cache/oss12/longmemeval_llama4_maverick.json": "f5f3700871e2265d2e80d930205f133e3136f150e8aaa9622333adfe86e66bc5",
+  ".cache/oss12/longmemeval_gemma4_31b.json": "11fc0ec380fb174f117b4d9dd357be06c5ed354544fc977d6457642b3d4f86b2",
+  "compare_v012.py": "23a56a9f1a2ea617fff8a54eb1747a714a338eddb1e639c708705b3875aaa85f",
+  "mem0_v012.py": "d337a813bd6c7c99592049433e967b9119f8a9b0e32a2892756520f6590c154c",
+  "compare_report_v012.py": "dff03646c8e9cb70b83fc2def27da921a9e4344f1c50e88d697ac5b469467684"
+}

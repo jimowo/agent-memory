@@ -1,0 +1,24 @@
+{
+  "completed": 4599,
+  "total": 4599,
+  "estimated_cny": 2.57755,
+  "failures": 0,
+  "Graph": {
+    "n": 1533,
+    "baseline": 742,
+    "correct": 797,
+    "refusals": 361
+  },
+  "GraphRerank": {
+    "n": 1533,
+    "baseline": 814,
+    "correct": 910,
+    "refusals": 259
+  },
+  "Rerank": {
+    "n": 1533,
+    "baseline": 811,
+    "correct": 926,
+    "refusals": 215
+  }
+}

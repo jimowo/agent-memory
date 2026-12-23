@@ -1,0 +1,14 @@
+{
+  "v013/blind.jsonl": "905ac44eac0575c2fbd978290f0db933d9f2aed44829950c5e744becc467303b",
+  "v013/cases.jsonl": "13b6bcc121e62df61440e0ed883c1b8f39ff5d9d65f791d3f21f85d3a835dc98",
+  "v013/individual.jsonl": "36ab0f28e83fddac4f726b1fff4cd139215ed19c91f1048cf51930afa657ca28",
+  "v013/trace.jsonl": "622eb30796cac73b02c816bf98f8146ff88a75ae98ee889b39640ce888f8d5ad",
+  "v013/usage.jsonl": "b5aea7a060d4041b77e1c48fe6bbf62a0a45043ff2f560f55d25b070f373889b",
+  "v013/REPORT.md": "e99586cd1d8ac4eff691ea4a9e749e7c54c54a5ab8a2afd8c5642080f68db9e9",
+  "v013/notes.txt": "b93ace633994b70f666e7a182db460eb55b06a706eda0808edbf1804790bd957",
+  "comparison/v012/manifest.json": "d3934f12f52fe1cb32c9b5e856de97c2b9e796e07bf607e5c0bbee623e31604c",
+  "blind_v013.py": "91b215e3e8ec95ac810b22c53c44c8ec6d520cec32e2db61486f4e2094aaeebb",
+  "report_v013.py": "d9dc0a5b4857b639d3a431f6bddd432e2f7907c7725b1f24b7ace98a5abb9633",
+  "review_v013.py": "34261da9249a453b32aaedf879f99544ee085a185e10025d4dd6af0226d955d3",
+  "single_v013.py": "3b38f8ad991ece325feb4d8c88b2a72c7e40cb34ed88366c8ccebc4ddaed82fb"
+}

@@ -1,0 +1,23 @@
+{
+  "liteFP.jsonl": "360f908bef0a21bc025f61715778e77c5364ff23bd74f13d7df769c6f680852b",
+  "liteFTP.jsonl": "0ddd349550388e76e9ba9e02935fe32314f9a6b7df74444d6fbc3b6efcfa25a3",
+  "source/beam_v014.py": "bf7ddb6f0aa8cd57f972319045c23321a66e6850dda7051173abe2edc56aef3c",
+  "source/eval_beam_v014.py": "cb967cbe24b3200e37d2628d5c31c5cf266972ae0287cc2a4ab9e776c61eddae",
+  "source/lock_v013.py": "854074185665b1174404a0b606ef2d561774fb7f4995df838d6bc5a9d78a359f",
+  "source/optimize_v014.py": "36a826342ee9151345c28cc6eb718932249a3c1b2d022205f3fb96a143894a73",
+  "source/report_v014.py": "391e17860fe7a65b23659f91d1fedbacc90b883a0f6ecfce0d0786561a94b2e7",
+  "source/test_v014.py": "ad45d759dae43b5293b85173492af1bb90d127adb95155196119293d6175aee4",
+  "source/verify_v014.py": "73c9f7a9b60914b1c4c3a7f6742ee66cd48df53b53540cb04d468956fe0aba05",
+  "source/v014/manifest.json": "c30339cf867acf4afa10c6944c915378b01ee02f93b7ce2a9c64ee696fd2663e",
+  "source/v014/paired.jsonl": "cc8a05ef7346fd79b257aefa1cfc3f9f5a6d481f1fd04faf79004bda3c364436",
+  "source/v014/REPORT.md": "b0099835f61b8dc272daca2e4d4689408cb6e3fd014c2e4820e7bccc689f14e3",
+  "source/v014/beam/graph.jsonl": "45c72d338123122f68575fbd21cc3dba0f44b974b55b9ef7ff8bb3cd6146b533",
+  "source/v014/beam/hybrid.jsonl": "a1c8871ddba58b2060451dfede2175722c008583d0a56482243cc4381b66dd32",
+  "source/v014/beam/ranks.jsonl": "07fb23bc088a61a8f09e0efb46a5adb48ceb1b332d7b28e566a82cd886c803e9",
+  "source/v014/beam/results.jsonl": "aca597642cd9396d23c4b5e1451de5bbc2f9d87bf9820767f25a50321ededdbb",
+  "source/v014/beam/sf.jsonl": "0322e42a6e945e9a4cc161236d6904509de012ba55c16928d40af32d063ce18b",
+  "source/v014/beam/usage.jsonl": "0f7ab67e10d29699735e330c5a45f25996aaa5d9cadb0b6f47dd037f5e96db77",
+  "source/v014/frozen/sha256.json": "29573e08d5850a97df676c7f4a2d621d17c7f0a361eab9c5fe3b3c08f9b10fe5",
+  "source/v014/long/results.jsonl": "2e44c98a2170c6d5a77ec6913c7045b0f71924064bb62009134bcaef26d19b11",
+  "source/v014/long/usage.jsonl": "86e97043571fa62e190c2adb631208515a2bce9e8a83e2350ba5322344c027c0"
+}

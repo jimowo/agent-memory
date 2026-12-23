@@ -1,0 +1,12 @@
+{
+  "freeze_v014.py": "552039d536df45da0a2e94bd6d907ef87e7f5c5d47ccb29520d484de0cb8e38c",
+  "audit_v015.py": "321f89b9ba969e38e685869a578509f06ebfc44f2ff89bed64b9704859089055",
+  "context_v015.py": "691e5095ce8beb0ff9d02a42bc22a7fff5ef6dae3fbafcc76ea4f0fefe696f48",
+  "review_v015.py": "49ab0ed40332cd8f768d3f11476640beeda6e8acada2abb15824bad9e52cec97",
+  "test_v015.py": "adb2efaadb24381e59e89c28e273aac6fad8dff3a40ff4bc1e40e05564042aed",
+  "v015/frozen/sha256.json": "ba5ca7b6088af9e6415af76b789fa20b31a118d2798ef8e8ea70a846014a79f7",
+  "v015/REPORT.md": "6d0d74441a98fc95ef979d5209af1838177ee273e0ede18754b84c1c0208e4bc",
+  "v015/audit.jsonl": "e30517bf59c4fe65c8b2052ff2517250fed21bd638d2cb1e4460ea4b061c68d8",
+  "v015/context.jsonl": "c25f2f700ffb7b1d580e6828c35cfcf6b8bde7dbac1705eff5261abd59c22a52",
+  "v015/review.jsonl": "4fe2a1739bb8ceb9e43f295cdf20c9e8c858211935d8e0aaa8f21b1914e086e0"
+}

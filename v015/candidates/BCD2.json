@@ -1,0 +1,14 @@
+{
+  "variant": "BCD2",
+  "version": "v0.15",
+  "status": "frozen research candidate",
+  "base": "v0.14 liteFTP",
+  "active_scan": false,
+  "protected_lane": 18,
+  "reader": "C",
+  "attribute_check": "D2",
+  "entrypoint": "predict_v015.answer",
+  "qa": "cannbot-qwen3.8-flash",
+  "judge": "deepseek-v4-flash",
+  "parent_manifest": "v015/frozen/sha256.json"
+}

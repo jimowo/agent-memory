@@ -1,0 +1,14 @@
+{
+  "v013/manifest.json": "f1902546c48534f8116bc0219c10ebda571a7b2e02fefe5cf41396451fa6feec",
+  "v013/ablation/REPORT.md": "3337b975bd2a1198eb494fba88b2f347f626c9edc5133eabeee5a41340f264e5",
+  "v013/ablation/manual.jsonl": "8472749f16b1e27e76641cd71ad22133d6bf9b8880f0a415abeae88624248287",
+  "v013/ablation/paired.jsonl": "5715b91075545ddf05dafe43c73efc3757236e80aed0a5015a1ce4c1b6cd976f",
+  "v013/ablation/plans.jsonl": "97c515215adb1610f943119f51c535f7b8429f6354ceed38ea6bc775445cccba",
+  "v013/ablation/results.jsonl": "b3262e5cce45d629f239f6cf45fb3838943f9880ac8e1b58e073187a4013fbea",
+  "v013/ablation/usage.jsonl": "616e9aed381a8cc90ef859e6d140f3c5fa4a8eda3491574f09b92d6331dc1859",
+  "v013/ablation/qa/usage.jsonl": "d5b7e5ff527ac4ada43d654782e86bb6c88ad0d4ac4021713496ea7e2f444576",
+  "recall_v013.py": "ada9cfdb9f356270051f1f1f47d96ddc7a26e20345fb7de3145bf8d775683faa",
+  "ablate_v013.py": "abaa046f2e163cf284c1384808c42e09f22177d6a2286ceb9f53498f4a11b0cd",
+  "ablation_report_v013.py": "9ba36de84569f753e51c2d9a7bba77d51f949824bb5caa95adbdcd86463ebbb7",
+  "test_v013.py": "1e34032c1ca008f56dc479c020fe8d5908b69b73bd3fc97b401213a05636627d"
+}
