@@ -57,29 +57,32 @@ python -m memo_field --db memo.sqlite --user demo --space project mcp
 
 ## LongMemEval-S 跑分对比
 
-### 相同 500 题与本地评分规则
+[35 个热门仓库与 19 组评测配置](docs/comparison.md) · [逐题差异](benchmarks/results/v016/systems.json) · [复算脚本](benchmarks/compare_systems.py)
 
-| 系统与配置 | 总准确率 | 可答题正确 | 无答案通过 |
-|---|---:|---:|---:|
-| **memo-field v0.14 RC1 · liteFTP** | **93.6%** | 439/470 | 29/30 |
-| memo-field v0.14 · liteFP | 93.0% | 436/470 | 29/30 |
-| Mem0 OSS · GPT-5 抽取 | 91.6% | 428/470 | 30/30 |
-| Mem0 OSS · GPT-OSS-120B 抽取 | 89.8% | 421/470 | 28/30 |
+### 同一批 500 题，使用本项目评分流程
 
-liteFTP 比 Mem0 GPT-5 公开输出重评多答对 **10/500**，无答案少通过 1 题。memo-field 使用 Qwen3.8 Flash 回答，Mem0 使用 GPT-5 回答。两者沿用项目 DeepSeek V4 Flash 评分流程和固定拒答规则。只重评了 [Mem0 公开答案](https://github.com/mem0ai/memory-benchmarks/tree/4b61c5d31b9c668a12b4f5e78064248a02c82d2b/results/oss)，没有重跑对方的建库与检索。题目和分歧分析曾用于调优，结果仅作回归参考。[本项目消融](benchmarks/results/v014/REPORT.md) · [重评记录](benchmarks/results/comparison/v012/REPORT.md)
+| 系统与抽取配置 | 准确率 | 跨会话 / 133 | 时间 / 133 | 更新 / 78 | 无答案通过 / 30 |
+|---|---:|---:|---:|---:|---:|
+| **memo-field 0.16 · ARS + liteFTP** | **93.6%** | **118** | **127** | 74 | 29 |
+| Mem0 OSS · GPT-5 | 91.6% | 111 | 126 | 71 | **30** |
+| Mem0 OSS · GPT-OSS-120B | 89.8% | 103 | 119 | **75** | 28 |
+| Mem0 OSS · Gemma 4 31B | 89.2% | 106 | 122 | 74 | 28 |
+| Mem0 OSS · Llama 4 Maverick | 88.4% | 111 | 119 | 73 | 28 |
 
-### 其他公开结果（不同模型与裁判）
+[空库回归](benchmarks/results/v016/REPORT.md)与 [Mem0 公开输出重评](benchmarks/results/comparison/v012/REPORT.md)按题号配对。相对 GPT-5 抽取版，memo-field 独对 26 题、对方独对 16 题，净增 10 题中 7 题来自跨会话。双侧配对检验 p≈0.164。双方回答模型不同，本项目曾使用这些题调优，结果不足以认定稳定领先。
 
-| 系统 | LongMemEval-S 准确率 | 测试来源 |
+### 其他公开结果
+
+| 系统 | LongMemEval-S 问答准确率 | 来源与配置 |
 |---|---:|---|
-| Hindsight v0.4.19 | 94.6% | [官方单查询，Gemini 回答和评分](https://hindsight.ai/articles/longmemeval-explained) |
-| EverOS | 80.4% | OmniMemEval 自托管复现 |
-| Graphiti / Zep | 79.8% | OmniMemEval 自托管复现 |
-| Hindsight | 72.2% | OmniMemEval 自托管复现 |
-| MemMachine | 63.6% | OmniMemEval 自托管复现 |
-| Cognee | 51.8% | OmniMemEval 自托管复现 |
+| ClickHouse Loom | 96.6% / 92.0% | [memory.ask / 固定 GPT-5 阅读器](https://github.com/ClickHouse/loom/blob/adacde2df5880f1ae036360a05b1e3432912a510/docs/benchmarks/results.md#longmemeval-s) |
+| Hindsight | 94.6% | [官方 Gemini 单查询](https://benchmarks.hindsight.ai/benchmarks) |
+| EverOS | 94.0% | [官方 500 题](https://github.com/EverMind-AI/EverOS/blob/main/benchmarks/README.md) |
+| Supermemory | 94.0% | [官方 Claude Sonnet 5.5](https://supermemory.ai/research/) |
+| Mastra OM | 93.6% | [按官方六类正确数复算](https://mastra.ai/research/observational-memory)，原页面另报 94.87% |
+| Honcho | 90.4% | [官方 LongMem S](https://honcho.dev/evals/) |
 
-[OmniMemEval 结果表](https://github.com/MemTensor/OmniMemEval/blob/main/docs/user_memory/benchmark_results/longmemeval.md)使用其[评测协议](https://github.com/MemTensor/OmniMemEval/blob/main/docs/user_memory/results.md)。同一系统在不同协议下得分可能相差很大，两表不能合并排名。以上均为问答准确率，不能用作默认 Graph 检索的召回率或独立二读模块的准确率。
+不同模型和裁判的成绩不能合并排名。按各自判分，Loom ask 和 Mem0 GPT-5 同时通过、memo-field 未通过的有 **14 题**。[完整对比](docs/comparison.md)列出题号，以及 Graphiti、Letta、MemOS、Cognee、MemMachine、Memori 等系统的分项成绩、部署方式与上下文用量。OpenViking、Claude-Mem、MemPalace、memU 等另列适用范围，检索命中率与回答准确率分开统计。
 
 ## v0.15 评测结果
 
