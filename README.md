@@ -4,9 +4,11 @@
 
 [快速上手](#快速上手) · [Python 与 MCP](docs/usage.md) · [开发路线与 RC 选型](ROADMAP.md) · [评测与复现](benchmarks/README.md)
 
+**main · 0.16.0.dev0**　[记忆问答](docs/usage.md#记忆问答) 已接入 Python、CLI 和 MCP。写入会话后，`Field.ask()` 自动完成 Graph 与向量检索、RRF 融合、重排、ARS 初答和 liteFTP 二读。LongMemEval-S [空库回归](benchmarks/results/v016/REPORT.md) **468/500（93.6%）**，复用了历史模型响应，逐题重算检索与问答流程。默认离线检索不变。
+
 **预发行版 · [v0.14.0-rc.1 · liteFTP](docs/rc014.md)**　[GitCode 下载](https://gitcode.com/qq_37917228/memo-field/releases) · [跑分对比](#longmemeval-s-跑分对比) · [核心能力与整合计划](docs/integration-plan.md)
 
-`main` 跟进最新开发，每个 RC 用独立 Git 标签固定。当前 Python 包提供可选的 `memo_field.liteftp.refine`，接收外部排名和初答，执行按需补检、Top 30 二读与偏好阅读。默认检索不联网。
+`main` 跟进最新开发，每个 RC 用独立 Git 标签固定。v0.14 RC 提供独立的 `memo_field.liteftp.refine`，接收外部排名和初答，执行按需补检、Top 30 二读与偏好阅读。默认检索不联网。
 
 **最新研究进展 · v0.15**　已冻结 [BCD2](benchmarks/results/v015/candidates/BCD2.json) 和 [ABCD2](benchmarks/results/v015/candidates/ABCD2.json) 两个问答候选。默认安装提供离线 Graph 检索。完整问答实验与候选复现放在 `benchmarks/`，运行快速示例无需密钥。
 
@@ -97,7 +99,7 @@ BEAM 取 100K 分片五类问题，后面三列均来自该子集。两套数据
 
 | 目录 | 内容 |
 |---|---|
-| [memo_field/](memo_field/) | 当前 Python 包，含存储、检索、图扩展、CLI 和 MCP |
+| [memo_field/](memo_field/) | 当前 Python 包，含存储、图与向量检索、重排、问答、CLI 和 MCP |
 | [examples/](examples/quickstart.py) | 可直接运行的记忆变更示例 |
 | [tests/](tests/) | 当前核心、适配器和 MCP 测试 |
 | [benchmarks/](benchmarks/README.md) | 数据集适配器、版本实验、历史回归测试、报告与快照 |

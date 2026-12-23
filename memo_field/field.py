@@ -42,6 +42,9 @@ CREATE INDEX IF NOT EXISTS history ON memories(owner,space,name,created);
 CREATE INDEX IF NOT EXISTS exact_body ON memories(owner,space,body,kind) WHERE name IS NULL;
 CREATE INDEX IF NOT EXISTS proposals ON memories(base,status);
 CREATE VIRTUAL TABLE IF NOT EXISTS idx USING fts5(scope,keywords,tokenize='unicode61');
+CREATE TABLE IF NOT EXISTS qa_vectors(
+ mid INTEGER PRIMARY KEY REFERENCES memories(id) ON DELETE CASCADE,
+ model TEXT NOT NULL, dimensions INTEGER NOT NULL, prefix_length INTEGER NOT NULL, vector BLOB NOT NULL);
 CREATE TABLE IF NOT EXISTS calls(
  id TEXT PRIMARY KEY, owner TEXT, space TEXT, created TEXT, at_time TEXT);
 CREATE TABLE IF NOT EXISTS hits(
@@ -53,7 +56,8 @@ CREATE INDEX IF NOT EXISTS by_memory ON hits(mid);
 
 
 class Field:
-    def __init__(self, path, user, space):
+    def __init__(self, path, user, space, *, model_post=None):
+        self.model_post = model_post
         if not user.strip() or not space.strip():
             raise ValueError("empty user or space")
         self.scope = (user, space)
@@ -281,6 +285,13 @@ class Field:
             db.executemany("INSERT INTO path_nodes VALUES(?,?,?)",
                            [(node,call,h["id"]) for h in hits for node in h.get("via_ids",[])])
         return {"call_id":call,"hits":hits}
+
+    def ask(self, question: str, question_date: str = "", as_of: str = "", kind: str = "",
+            max_requests: int = 64, debug: bool = False):
+        """Answer from visible memories via Graph, dense retrieval, ARS and liteFTP. May send full history to remote models when enabled."""
+        from .qa import ask
+        at = timestamp(as_of) if as_of else timestamp()
+        return ask(self, question, question_date or at[:10], at, kind, max_requests, debug)
 
     def explain(self, call_id: str):
         """Show saved ranking scores, sources and feedback for one recall."""

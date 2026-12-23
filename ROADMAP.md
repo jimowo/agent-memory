@@ -166,6 +166,10 @@ python -m benchmarks verify
 python -m benchmarks replay
 ~~~
 
+### 0.16.0.dev0　整合检索与问答
+
+`main` 新增 [Field.ask、CLI 和 MCP 问答](docs/usage.md#记忆问答)，默认 Graph 与旧模式保持兼容。安装包从 500 个空库重建全部记忆和排名，回放原始模型响应后 ARS 为 448/500，liteFTP 为 468/500，无答案误答 1/30。与 v0.14 完整实验的最终判分逐题一致。[回归报告](benchmarks/results/v016/REPORT.md)中单列了唯一一题二读退步。v0.15 BCD2、ABCD2 仍单独冻结。未移动旧标签，未选定新 RC。
+
 ## 后续计划，尚未验收
 
 - **下一轮问答评测**　先拆分事件识别、相对顺序和整题评分。固定候选预算再比较 A 与 B，优先查两路均漏召后仍未恢复的 42 项。独立再审 11 道残余负样本，加入未用于调优的题目。

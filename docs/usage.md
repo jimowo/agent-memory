@@ -46,6 +46,66 @@ db.db.close()
 
 规则增强只生成派生信息，回答时仍需核对原文。重建 profile 不保留派生信息的历史快照。`replace=True` 会直接更新，`forget` 删除同键全部版本及关联命中。建议先确认操作范围。
 
+## 记忆问答
+
+`main` 的 `Field.ask`、CLI `ask` 与 MCP 工具 `ask` 共用同一条问答流程。`recall` 仍只检索，不会自动调用问答模型。v0.14 RC 标签仅有独立二读模块。
+
+### 启用模型
+
+在仓库根目录安装 NumPy 扩展。下面的变量只在当前 PowerShell 进程及其子进程生效，路径替换成本地密钥文件。MCP 需要在服务启动环境中设置相同的变量。密钥不通过工具参数传入。
+
+```powershell
+python -m pip install ".[vector]"
+$env:MEMO_SILICONFLOW_KEY_FILE = "D:\secrets\siliconflow.txt"
+$env:MEMO_CLOSEROUTER_KEY_FILE = "D:\secrets\closerouter.txt"
+$env:MEMO_ENABLE_ASK = "1"
+```
+
+**启用后可能产生费用。** 首次问答会把可见发言的前 384 字符发送给硅基流动 Qwen3-Embedding-4B，并把候选的前 1,600 字符交给 Qwen3-Reranker-4B。CloseRouter 承担回答与核验，按需扫描可能包含所有可见用户发言的摘录。只在允许外发的库和受信任的客户端启用。默认回答与核验分别使用 `cannbot-qwen3.8-flash` 和 `deepseek-v4-flash`。可通过 `MEMO_QA_MODEL` 和 `MEMO_JUDGE_MODEL` 配置。
+
+### Python
+
+```python
+from memo_field import Field
+
+db = Field("memo.sqlite", "demo", "project")
+try:
+    db.remember("user: I moved the build cache to drive E.", key="s1.0",
+                session="s1", reference_date="2026-01-02", source="chat")
+    result = db.ask("Where did I move my build cache?", question_date="2026-01-05")
+    print(result["answer"], result["refused"], result["sources"])
+finally:
+    db.db.close()
+```
+
+对话按发言顺序写入，同一会话使用相同 `session`。用 `user: ` 和 `assistant: ` 标明角色。无前缀的旧记忆仍参与检索，用户偏好补检仅扫描明确标为用户的发言。当前规则和回归数据以英文为主。
+
+### CLI 与 MCP
+
+以下命令使用上面示例写入的同一数据库，真实调用模型。
+
+```powershell
+'{"question":"Where did I move my build cache?","question_date":"2026-01-05"}' | python -m memo_field --db memo.sqlite --user demo --space project ask -
+```
+
+MCP 客户端可在初始化后调用下列工具。服务启动参数需选中相同数据库、用户与空间。
+
+```json
+{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"ask","arguments":{"question":"Where did I move my build cache?","question_date":"2026-01-05"}}}
+```
+
+| 参数或返回值 | 含义 |
+|---|---|
+| `question`、`question_date` | 问题必填。问题日期用于相对时间推理，建议 YYYY-MM-DD，默认使用快照 UTC 日期 |
+| `as_of`、`kind` | 带时区的库快照时间和记忆类型，作用于图、向量、核验和补检。问题日期不改变库的可见范围 |
+| `max_requests` | 默认 64，每次模型请求均计入。超限、缺少依赖、网络错误和响应格式异常可报错，不能将调用失败计作拒答 |
+| `answer`、`refused`、`review_fallback` | 最终答案、是否固定拒答、二读输出无效时是否回退。空库直接拒答 |
+| `evidence`、`sources`、`citations` | 阅读候选 ID、来源与日期、已采纳改答的明确引用。保留初答时引用可能为空。候选未必逐条支持结论 |
+| `call_id`、`debug` | 调用 ID 指向 Graph 召回记录。`debug=True` 额外返回各路排名、首读、初答与局部证据 ID 对照，包含敏感信息 |
+| `usage` | 各模型请求数、已报告令牌和缺失用量的请求数。不是费用上限 |
+
+两路各取前 50，RRF 常数 60，保留前 30 并为独有向量、图证据分别预留最多 14、6 条，重排后自适应首读 10/15/20 条，必要时再读前 30 条并补检。向量按记忆版本保存至 `qa_vectors`，再次查询复用，删除时级联清理。新增表不改变既有记忆，备份时应按敏感数据处理。程序化测试可向 `Field` 构造函数提供 `model_post(path, data)` 替代外部请求。
+
 ## MCP 客户端
 
 将路径替换为本机绝对路径。使用源码兼容入口时，客户端可在任意工作目录启动。

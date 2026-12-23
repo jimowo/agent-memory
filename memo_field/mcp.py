@@ -7,7 +7,7 @@ import sys
 from ._version import __version__
 from .field import Field
 
-TOOLS = ("remember","recall","timeline","conflicts","resolve","explain","outcome","forget","episode","profile")
+TOOLS = ("remember","recall","timeline","conflicts","resolve","explain","outcome","forget","episode","profile","ask")
 
 
 def schema(name):

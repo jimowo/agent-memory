@@ -4,7 +4,7 @@
 
 ## 从哪开始
 
-从仓库根目录运行。以下四条命令均无需外部模型请求。
+从仓库根目录运行。以下命令均无需外部模型请求。
 
 | 命令 | 用途 | 需要的数据 |
 |---|---|---|
@@ -15,6 +15,18 @@
 | `python -m benchmarks replay` | 用原始缓存逐题重放 ABCD、ABCD2、BCD2 共 2,100 份输出 | 两套原始数据、DuckDB、检索及模型请求缓存 |
 
 **快照校验和模型回放是两种操作。** 新克隆可核对已提交的结果。请求缓存没有上传，只有原数据而没有缓存时，离线回放会报缺失，不会自动产生付费请求。
+
+### 0.16 空库问答回归
+
+[正式包路径回归结果](results/v016/REPORT.md)使用原始 LongMemEval-S 会话，按题从空库写入。除了 NumPy 及 `.cache/lme_s.json`，还需原始 `.cache/v011/` 模型响应和 `benchmarks/results/v010/longmem/closerouter/` 聊天响应。以下命令均不联网。
+
+```powershell
+python -m benchmarks.lme_vectors
+python -m benchmarks.lme_core --workers 10 --output .cache/core500.jsonl
+python -m benchmarks.lme_compare .cache/core500.jsonl --save .cache/core500-report
+```
+
+第一步把原始向量批次转换成按文本匹配的响应索引，约占 1 GB。第二步只通过安装包的公开问答入口推理，输出文件必须不存在。第三步才读取冻结报告做配对。独立验证 wheel 时将 `benchmarks/__init__.py`、`lme_core.py` 和 `lme_vectors.py` 复制到安装目录下的 `benchmarks/`，设置 `MEMO_BENCH_ROOT` 指向原仓库根目录，并在安装目录执行第二步。详细输出可能包含用户信息，仅在本地保留。
 
 ### 最新结果
 

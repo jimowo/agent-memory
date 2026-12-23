@@ -1,0 +1,133 @@
+{
+  "input_sha256": "b142fc40914e6eeec35ff7943680206bad5ec51d495931c60dab5f33a892988d",
+  "turns": 246778,
+  "calls": {
+    "Qwen/Qwen3-Embedding-4B": 4110,
+    "Qwen/Qwen3-Reranker-4B": 500,
+    "cannbot-qwen3.8-flash": 2787,
+    "deepseek-v4-flash": 473
+  },
+  "judge_calls": 460,
+  "review_fallbacks": 0,
+  "seconds_median": 0.86,
+  "seconds_p95": 1.035,
+  "matched": {
+    "graph": [
+      500,
+      500
+    ],
+    "dense": [
+      500,
+      500
+    ],
+    "pool": [
+      500,
+      500
+    ],
+    "initial": [
+      500,
+      500
+    ],
+    "prior": [
+      500,
+      500
+    ],
+    "answer": [
+      500,
+      500
+    ],
+    "score": [
+      500,
+      500
+    ],
+    "scan": [
+      500,
+      500
+    ],
+    "ranking": [
+      350,
+      350
+    ]
+  },
+  "all": {
+    "n": 500,
+    "correct": 468,
+    "refused": 40,
+    "scanned": 133,
+    "changed": 51,
+    "gains": 21,
+    "losses": 1
+  },
+  "answerable": {
+    "n": 470,
+    "correct": 439,
+    "refused": 12,
+    "scanned": 105,
+    "changed": 51,
+    "gains": 21,
+    "losses": 1
+  },
+  "absent": {
+    "n": 30,
+    "correct": 29,
+    "refused": 28,
+    "scanned": 28,
+    "changed": 0,
+    "gains": 0,
+    "losses": 0
+  },
+  "knowledge-update": {
+    "n": 78,
+    "correct": 74,
+    "refused": 6,
+    "scanned": 12,
+    "changed": 0,
+    "gains": 0,
+    "losses": 0
+  },
+  "multi-session": {
+    "n": 133,
+    "correct": 118,
+    "refused": 16,
+    "scanned": 22,
+    "changed": 10,
+    "gains": 8,
+    "losses": 1
+  },
+  "single-session-assistant": {
+    "n": 56,
+    "correct": 55,
+    "refused": 1,
+    "scanned": 1,
+    "changed": 0,
+    "gains": 0,
+    "losses": 0
+  },
+  "single-session-preference": {
+    "n": 30,
+    "correct": 29,
+    "refused": 0,
+    "scanned": 30,
+    "changed": 30,
+    "gains": 5,
+    "losses": 0
+  },
+  "single-session-user": {
+    "n": 70,
+    "correct": 65,
+    "refused": 9,
+    "scanned": 11,
+    "changed": 1,
+    "gains": 1,
+    "losses": 0
+  },
+  "temporal-reasoning": {
+    "n": 133,
+    "correct": 127,
+    "refused": 8,
+    "scanned": 57,
+    "changed": 10,
+    "gains": 7,
+    "losses": 0
+  }
+}
