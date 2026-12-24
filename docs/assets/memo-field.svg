@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 226" width="1080" height="226" role="img" aria-labelledby="title">
+  <title id="title">memo-field · 记忆场</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4">
+      <stop stop-color="#101b32"/><stop offset="1" stop-color="#123747"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="1.2" fill="#93dacf" opacity=".2"/>
+    </pattern>
+  </defs>
+  <rect width="1080" height="226" rx="18" fill="url(#bg)"/>
+  <rect x="540" width="520" height="226" fill="url(#grid)"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="56" y="106" font-size="72" font-weight="700" letter-spacing="-3" fill="#f5faff">memo<tspan fill="#61e6c0">-</tspan>field</text>
+    <text x="60" y="162" font-size="25" font-weight="600" letter-spacing="5" fill="#91eed8">记忆场</text>
+    <text x="196" y="161" font-size="17" letter-spacing="2.5" fill="#b5cddd">LOCAL AGENT MEMORY</text>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M590 174H678C744 174 730 56 808 56H1000" stroke="#70aaff" stroke-width="4"/>
+    <path d="M634 56H687C757 56 746 174 816 174H973" stroke="#ac9fff" stroke-width="4"/>
+    <path d="M566 115H1022" stroke="#61e6c0" stroke-width="5"/>
+  </g>
+  <g stroke="#133345" stroke-width="5">
+    <g fill="#70aaff"><circle cx="602" cy="174" r="9"/><circle cx="678" cy="174" r="11"/><circle cx="861" cy="56" r="10"/><circle cx="1000" cy="56" r="9"/></g>
+    <g fill="#ac9fff"><circle cx="653" cy="56" r="10"/><circle cx="822" cy="174" r="10"/><circle cx="932" cy="174" r="10"/></g>
+    <g fill="#61e6c0"><circle cx="595" cy="115" r="10"/><circle cx="744" cy="115" r="19"/><circle cx="910" cy="115" r="11"/><circle cx="1022" cy="115" r="9"/></g>
+  </g>
+  <circle cx="744" cy="115" r="30" stroke="#61e6c0" stroke-width="2" fill="none" opacity=".6"/>
+</svg>
