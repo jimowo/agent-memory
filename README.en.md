@@ -16,7 +16,7 @@
 
 ## What's new
 
-**[v0.20.0-rc.1 · Fact indexing and selective retrieval](docs/rc020.md)** answered **485/500 questions (97.0%)** on the LongMemEval-S development set. It recovered five answers over v0.19 RC with no new errors and 28 additional model calls.
+**[v0.21.0-rc.1 · Local retrieval experiments](docs/rc021.md)** adds optional SPLADE++ and BGE-M3 search. We compared recall, P95 latency and index size on 40 synthetic Chinese engineering queries. The existing v0.20 QA path retained **485/500 (97.0%)** on the LongMemEval-S development set.
 
 > This result uses optional model-based QA. We tuned the rules on this development set and have yet to validate them on a held-out dataset. Default retrieval runs locally.
 
@@ -59,6 +59,10 @@ finally:
 ```
 
 Replace `:memory:` with `memo.sqlite` to persist data between runs. The last two arguments scope records to a user and a space. Protect the database file with appropriate filesystem permissions.
+
+### Local neural retrieval
+
+Install `python -m pip install ".[neural]"` and supply local model files. Use `FieldIndex` for dense, sparse, hybrid or multi-vector search over visible memories. [Setup, measurements and limitations](docs/rc021.md)
 
 ### CLI & MCP
 

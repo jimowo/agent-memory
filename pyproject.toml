@@ -12,6 +12,7 @@ dependencies = []
 
 [project.optional-dependencies]
 vector = ["numpy"]
+neural = ["numpy", "onnxruntime>=1.20", "tokenizers>=0.20"]
 
 [project.scripts]
 memo-field = "memo_field.cli:main"
