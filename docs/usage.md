@@ -99,6 +99,7 @@ MCP 客户端可在初始化后调用下列工具。服务启动参数需选中�
 | `question`、`question_date` | 问题必填。问题日期用于相对时间推理，建议 YYYY-MM-DD，默认使用快照 UTC 日期 |
 | `as_of`、`kind` | 带时区的库快照时间和记忆类型，作用于图、向量、核验和补检。问题日期不改变库的可见范围 |
 | `max_requests` | 默认 64，每次模型请求均计入。超限、缺少依赖、网络错误和响应格式异常可报错，不能将调用失败计作拒答 |
+| `facts` | 默认 `off`。可选 `index`、`fill`、`selective`。复现 v0.20 RC 时同时开启 `recover=True`、`events="guarded"` 和 `facts="selective"`。选择性补检可将最多 30 条可见发言各前 1500 字符发至 CloseRouter，调试记录可能含原文。所有调用受总请求预算限制。详见[实验与成本](rc020.md) |
 | `events` | 默认 `off`。对英文计数、合计、日期及排序问题提供可选事件复核。`events`、`compute`、`timeline`、`cross` 为消融组，`guarded` 为保护组。启用后可能额外发送可见范围内最多 36 条用户发言，每条最多 1200 字符，模型请求计入 `max_requests`。调试输出 `trace.events` 可能含逐字引文。详见[复现与限制](rc019.md) |
 | `fusion` | 默认 `protected`（等权并保护单路证据）。`equal`、`static`、`dynamic` 分别为等权、向量权重 1.1 和按查询调整权重。后两种也可用 `protected_static`、`protected_dynamic` 开启单路保护 |
 | `diversify` | 默认 false。开启后，从重排前 30 条中选择首读证据，推迟同日同角色且数字一致的近重复片段。原始排名见调试输出 `trace.reranked`，实际阅读顺序见 `trace.ranking`。详见 [v0.18 复现记录](rc018.md) |

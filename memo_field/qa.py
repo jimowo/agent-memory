@@ -185,7 +185,11 @@ def visible(field, at, kind):
     )
 
 
-def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protected", diversify=False, events="off"):
+def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protected", diversify=False, events="off", facts="off"):
+    from .facts import MODES as FACT_MODES, review as fact_review
+    if facts not in FACT_MODES:
+        raise ValueError("invalid facts mode")
+    fact_trace = {}
     from .events import MODES, review
     if events not in MODES:
         raise ValueError("invalid events mode")
@@ -283,6 +287,15 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
                 final["answer"] = corrected
                 final["citations"] = citations
                 final["evidence"].extend(citations)
+        if facts != "off":
+            corrected, citations, fact_trace = fact_review(
+                question, stamp, history, order, final["answer"], facts,
+                lambda data, prompt: models.chat(0, data, prompt)[0],
+            )
+            if citations:
+                final["answer"] = corrected
+                final["citations"] = citations
+                final["evidence"].extend(citations)
     except (KeyError, IndexError, AttributeError, TypeError) as exc:
         raise ValueError("invalid model response or evidence") from exc
     if rows != visible(field, at, kind):
@@ -318,6 +331,7 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
             pool=pool,
             ranking=order,
             reranked=reranked,
+            facts=fact_trace,
             events=event_trace,
             fusion=fusion,
             diversify=diversify,

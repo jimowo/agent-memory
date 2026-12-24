@@ -38,8 +38,15 @@ class Replay:
             None, 0, ROOT / "benchmarks/results/v010/longmem/closerouter"
         )
         self.phase = ""
+        self.fact_usage = []
 
     def post(self, path, data):
+        result = self.cached_post(path, data)
+        if path == closerouter.PATH and data["messages"][0]["content"].startswith(("Audit one memory answer", "You read dated source records")):
+            self.fact_usage.append(result.get("usage") or {})
+        return result
+
+    def cached_post(self, path, data):
         try:
             return self.offline(path, data)
         except ValueError as exc:
@@ -47,7 +54,7 @@ class Replay:
                 raise
             from memo_field.qa import live_post
             digest = hashlib.sha256(json.dumps([path, data], sort_keys=True).encode()).hexdigest()
-            for version in ("v018", "v019"):
+            for version in ("v018", "v019", "v020"):
                 f = CACHE / version / digest
                 if f.exists():
                     return json.loads(f.read_bytes())
@@ -145,14 +152,17 @@ def run(x):
             x["question"],
             question_date=x["question_date"],
             debug=True,
+            facts=os.getenv("MEMO_BENCH_FACTS", "off"),
             events=os.getenv("MEMO_BENCH_EVENTS", "off"),
             fusion=os.getenv("MEMO_BENCH_FUSION", "protected"),
             diversify=os.getenv("MEMO_BENCH_DIVERSIFY") == "1",
             recover=os.getenv("MEMO_BENCH_RECOVER") == "1",
         )
         trace = answer.pop("trace")
+        result["fact_usage"] = replay.fact_usage
         result.update(
             answer,
+            facts=trace["facts"],
             events=trace["events"],
             prior=trace["prior"],
             scan=trace["scan"],

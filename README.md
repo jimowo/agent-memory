@@ -10,9 +10,9 @@
 |:---|:---|:---|
 | SQLite + FTS5，按用户与空间隔离 | 默认离线图检索，可选向量检索与模型问答 | Python 3.11+ · CLI · MCP |
 
-> **[v0.19.0-rc.1](docs/rc019.md) · 事件与时间线**
+> **[v0.20.0-rc.1](docs/rc020.md) · 原子事实索引与选择性补检**
 >
-> 开启事件保护后，LongMemEval-S 开发集答对 **480/500（96.0%）**。相对 v0.17 复查基线恢复 4 题，无新增失分。该配置尚未独立盲测，默认关闭。
+> 选择性补检在 LongMemEval-S 开发集答对 **485/500（97.0%）**。相对 v0.19 RC 恢复 5 题，无新增失分，额外调用模型 28 次。该配置尚未独立盲测，默认关闭。
 
 ## 快速上手
 
@@ -74,6 +74,7 @@ try:
         question_date="2026-01-17",
         recover=True,
         events="guarded",
+        facts="selective",
     )
     print(result["answer"], result["sources"])
 finally:
@@ -87,8 +88,9 @@ finally:
 | 常规问答 | `ask(question)` | [468/500 · 93.6%](benchmarks/results/v016/REPORT.md) |
 | 复查拒答和时间精度 | `ask(question, recover=True)` | [476/500 · 95.2%](docs/review017.md) |
 | 核对计数、日期与跨会话事件 | `ask(question, recover=True, events="guarded")` | [480/500 · 96.0%](docs/rc019.md) |
+| 选择性补检 | 在上一行基础上加 `facts="selective"` | [485/500 · 97.0%](docs/rc020.md) |
 
-这些分数来自各版本的空库回归，复用了相同请求的模型响应。事件保护规则在观察本集失分后调整。
+这些分数来自各版本的空库回归，复用了相同请求的模型响应。事件保护与补检规则在观察本集失分后调整。
 
 ## LongMemEval-S 跑分对比
 
@@ -96,8 +98,8 @@ finally:
 
 | 主流系统 | LongMemEval-S 问答准确率 | 配置与来源 |
 |---|---:|---|
+| **[memo-field v0.20 RC](docs/rc020.md)** | **97.0%** | **485/500**，开启复查、事件保护与选择性补检，开发集回放 |
 | [ClickHouse Loom](https://github.com/ClickHouse/loom/blob/adacde2df5880f1ae036360a05b1e3432912a510/docs/benchmarks/results.md#longmemeval-s) | 96.6% | 原生 memory.ask，固定 GPT-5 阅读器为 92.0% |
-| **[memo-field v0.19 RC](docs/rc019.md)** | **96.0%** | **480/500**，开启复查和事件保护，开发集回放 |
 | [Hindsight](https://benchmarks.hindsight.ai/benchmarks) | 94.6% | 官方 Gemini 单查询 |
 | [EverOS](https://github.com/EverMind-AI/EverOS/blob/main/benchmarks/README.md) | 94.0% | 官方 500 题 |
 | [Supermemory](https://supermemory.ai/research/) | 94.0% | 官方 Claude Sonnet 5.5 |
@@ -121,7 +123,7 @@ finally:
 |---|---|
 | API、命令行与客户端配置 | [使用指南](docs/usage.md) · [可运行示例](examples/quickstart.py) |
 | 核心实现与测试 | [Python 包](memo_field/) · [测试](tests/) |
-| 各版本尝试与 RC 选型 | [路线图](ROADMAP.md) · [v0.19 事件复核](docs/rc019.md) · [v0.18 融合与去重](docs/rc018.md) |
+| 各版本尝试与 RC 选型 | [路线图](ROADMAP.md) · [v0.20 事实补检](docs/rc020.md) · [v0.19 事件复核](docs/rc019.md) · [v0.18 融合与去重](docs/rc018.md) |
 | 数据集与历史回归 | [评测与复现](benchmarks/README.md) · [v0.15 BEAM 消融](benchmarks/results/v015/ablation/REPORT.md) · [冻结清单](benchmarks/results/v015/candidates/sha256.json) |
 
 ### 本地验证
