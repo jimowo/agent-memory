@@ -1,0 +1,114 @@
+{
+  "off": {
+    "correct": 476,
+    "negative_errors": 1,
+    "prev_gain": 0,
+    "prev_loss": 0,
+    "extra_calls": 0,
+    "changed": 0,
+    "gained": [],
+    "lost": []
+  },
+  "events": {
+    "correct": 473,
+    "negative_errors": 1,
+    "prev_gain": 0,
+    "prev_loss": 3,
+    "extra_calls": 141,
+    "changed": 5,
+    "unchanged": 27,
+    "rejected": 37,
+    "invalid": 29,
+    "accepted": 5,
+    "gained": [],
+    "lost": [
+      "3a704032",
+      "bf659f65",
+      "gpt4_194be4b3"
+    ]
+  },
+  "compute": {
+    "correct": 473,
+    "negative_errors": 1,
+    "prev_gain": 0,
+    "prev_loss": 0,
+    "extra_calls": 241,
+    "changed": 5,
+    "unchanged": 32,
+    "invalid": 54,
+    "rejected": 72,
+    "accepted": 5,
+    "gained": [],
+    "lost": [
+      "3a704032",
+      "bf659f65",
+      "gpt4_194be4b3"
+    ]
+  },
+  "timeline": {
+    "correct": 474,
+    "negative_errors": 1,
+    "prev_gain": 1,
+    "prev_loss": 0,
+    "extra_calls": 355,
+    "changed": 12,
+    "unchanged": 35,
+    "invalid": 85,
+    "rejected": 105,
+    "accepted": 12,
+    "gained": [
+      "gpt4_fa19884d"
+    ],
+    "lost": [
+      "3a704032",
+      "bf659f65",
+      "gpt4_194be4b3"
+    ]
+  },
+  "cross": {
+    "correct": 472,
+    "negative_errors": 1,
+    "prev_gain": 2,
+    "prev_loss": 4,
+    "extra_calls": 356,
+    "changed": 20,
+    "unchanged": 34,
+    "invalid": 88,
+    "rejected": 95,
+    "accepted": 20,
+    "gained": [
+      "eac54add",
+      "gpt4_7fce9456",
+      "gpt4_fa19884d"
+    ],
+    "lost": [
+      "1a8a66a6",
+      "3a704032",
+      "60159905",
+      "88432d0a",
+      "bf659f65",
+      "d851d5ba",
+      "gpt4_194be4b3"
+    ]
+  },
+  "guarded": {
+    "correct": 480,
+    "negative_errors": 1,
+    "prev_gain": 8,
+    "prev_loss": 0,
+    "extra_calls": 268,
+    "changed": 5,
+    "unchanged": 43,
+    "rejected": 54,
+    "invalid": 61,
+    "blocked": 10,
+    "accepted": 5,
+    "gained": [
+      "6e984301",
+      "eac54add",
+      "gpt4_7fce9456",
+      "gpt4_fa19884d"
+    ],
+    "lost": []
+  }
+}

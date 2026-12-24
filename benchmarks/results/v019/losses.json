@@ -1,0 +1,80 @@
+{
+  "ec81a493": {
+    "pool": 0,
+    "initial": 0,
+    "base_missing": 0,
+    "prior_changed": true
+  },
+  "a82c026e": {
+    "pool": 0,
+    "initial": 0,
+    "base_missing": 0,
+    "prior_changed": false
+  },
+  "gpt4_59c863d7": {
+    "pool": 2,
+    "initial": 2,
+    "base_missing": 1,
+    "prior_changed": false
+  },
+  "3a704032": {
+    "pool": 0,
+    "initial": 0,
+    "base_missing": 0,
+    "prior_changed": false
+  },
+  "dd2973ad": {
+    "pool": 0,
+    "initial": 0,
+    "base_missing": 0,
+    "prior_changed": true
+  },
+  "gpt4_15e38248": {
+    "pool": 0,
+    "initial": 0,
+    "base_missing": 0,
+    "prior_changed": false
+  },
+  "e3038f8c": {
+    "pool": 0,
+    "initial": 0,
+    "base_missing": 0,
+    "prior_changed": false
+  },
+  "bf659f65": {
+    "pool": 1,
+    "initial": 1,
+    "base_missing": 1,
+    "prior_changed": false
+  },
+  "75f70248": {
+    "pool": 0,
+    "initial": 0,
+    "base_missing": 0,
+    "prior_changed": true
+  },
+  "8e91e7d9": {
+    "pool": 2,
+    "initial": 2,
+    "base_missing": 2,
+    "prior_changed": false
+  },
+  "gpt4_d6585ce8": {
+    "pool": 0,
+    "initial": 2,
+    "base_missing": 2,
+    "prior_changed": false
+  },
+  "gpt4_f420262c": {
+    "pool": 0,
+    "initial": 1,
+    "base_missing": 1,
+    "prior_changed": false
+  },
+  "gpt4_59149c78": {
+    "pool": 0,
+    "initial": 0,
+    "base_missing": 0,
+    "prior_changed": true
+  }
+}

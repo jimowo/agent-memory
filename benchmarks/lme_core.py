@@ -46,13 +46,14 @@ class Replay:
             if str(exc) != "Cache miss during offline replay":
                 raise
             from memo_field.qa import live_post
-            folder = CACHE / "v018"
-            f = folder / hashlib.sha256(json.dumps([path,data],sort_keys=True).encode()).hexdigest()
-            if f.exists():
-                return json.loads(f.read_bytes())
+            digest = hashlib.sha256(json.dumps([path, data], sort_keys=True).encode()).hexdigest()
+            for version in ("v018", "v019"):
+                f = CACHE / version / digest
+                if f.exists():
+                    return json.loads(f.read_bytes())
             if os.getenv("MEMO_BENCH_EXECUTE") != "1":
                 raise
-            folder.mkdir(exist_ok=True)
+            f.parent.mkdir(exist_ok=True)
             result = live_post(path, data)
             tmp = f.with_suffix(f".{os.getpid()}.tmp")
             tmp.write_text(json.dumps(result), encoding="utf8")
@@ -144,6 +145,7 @@ def run(x):
             x["question"],
             question_date=x["question_date"],
             debug=True,
+            events=os.getenv("MEMO_BENCH_EVENTS", "off"),
             fusion=os.getenv("MEMO_BENCH_FUSION", "protected"),
             diversify=os.getenv("MEMO_BENCH_DIVERSIFY") == "1",
             recover=os.getenv("MEMO_BENCH_RECOVER") == "1",
@@ -151,6 +153,7 @@ def run(x):
         trace = answer.pop("trace")
         result.update(
             answer,
+            events=trace["events"],
             prior=trace["prior"],
             scan=trace["scan"],
             initial=trace["initial"],
