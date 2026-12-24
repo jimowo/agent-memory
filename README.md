@@ -4,13 +4,13 @@
 
 [快速上手](#快速上手) · [Python 与 MCP](docs/usage.md) · [开发路线与 RC 选型](ROADMAP.md) · [评测与复现](benchmarks/README.md)
 
-**main · 0.17.0.dev0**　[记忆问答](docs/usage.md#记忆问答) 已接入 Python、CLI 和 MCP。写入会话后，`Field.ask()` 自动完成 Graph 与向量检索、RRF 融合、重排、ARS 初答和 liteFTP 二读。LongMemEval-S [空库回归](benchmarks/results/v016/REPORT.md) **468/500（93.6%）**，复用了历史模型响应，逐题重算检索与问答流程。默认离线检索不变。可选 `ask(..., recover=True)` 在同一开发集上达到 [476/500（95.2%）](docs/review017.md)，尚未独立盲测。
+**main · 0.18.0rc1**　[记忆问答](docs/usage.md#记忆问答) 已接入 Python、CLI 和 MCP。写入会话后，`Field.ask()` 自动完成 Graph 与向量检索、RRF 融合、重排、ARS 初答和 liteFTP 二读。LongMemEval-S [空库回归](benchmarks/results/v016/REPORT.md) **468/500（93.6%）**，复用了历史模型响应，逐题重算检索与问答流程。默认离线检索不变。可选 `ask(..., recover=True)` 在同一开发集上达到 [476/500（95.2%）](docs/review017.md)，尚未独立盲测。
 
-**预发行版 · [v0.14.0-rc.1 · liteFTP](docs/rc014.md)**　[GitCode 下载](https://gitcode.com/qq_37917228/memo-field/releases) · [跑分对比](#longmemeval-s-跑分对比) · [核心能力与整合计划](docs/integration-plan.md)
+**预发行版 · [v0.18.0-rc.1 · 融合与证据选择](docs/rc018.md)**　[GitCode 下载](https://gitcode.com/qq_37917228/memo-field/releases) · [跑分对比](#longmemeval-s-跑分对比) · [核心能力与整合计划](docs/integration-plan.md)
 
-`main` 跟进最新开发，每个 RC 用独立 Git 标签固定。v0.14 RC 提供独立的 `memo_field.liteftp.refine`，接收外部排名和初答，执行按需补检、Top 30 二读与偏好阅读。默认检索不联网。
+`main` 跟进最新开发，每个 RC 用独立 Git 标签固定。v0.18 RC 可通过 `fusion` 和 `diversify` 分别试验加权融合与近重复证据替换，默认保留等权保护策略。[历史预发行版](docs/rc014.md)仍可复现。默认检索不联网。
 
-**最新研究进展 · v0.15**　已冻结 [BCD2](benchmarks/results/v015/candidates/BCD2.json) 和 [ABCD2](benchmarks/results/v015/candidates/ABCD2.json) 两个问答候选。默认安装提供离线 Graph 检索。完整问答实验与候选复现放在 `benchmarks/`，运行快速示例无需密钥。
+**历史候选 · v0.15**　已冻结 [BCD2](benchmarks/results/v015/candidates/BCD2.json) 和 [ABCD2](benchmarks/results/v015/candidates/ABCD2.json) 两个问答候选。默认安装提供离线 Graph 检索。完整问答实验与候选复现放在 `benchmarks/`，运行快速示例无需密钥。
 
 ## 快速上手
 

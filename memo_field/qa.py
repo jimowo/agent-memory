@@ -87,19 +87,9 @@ class Models:
 
 
 def protected(graph, dense):
-    scores = {}
-    for branch in (graph, dense):
-        for rank, key in enumerate(branch, 1):
-            scores[key] = scores.get(key, 0) + 1 / (60 + rank)
-    order = sorted(scores, key=scores.get, reverse=True)
-    keep = set(order[:30])
-    for branch, other, n in [(dense, graph, 14), (graph, dense, 6)]:
-        keep.update([k for k in branch if k not in other][:n])
-    for k in order:
-        if len(keep) >= 50:
-            break
-        keep.add(k)
-    return [k for k in order if k in keep]
+    from .fusion import fuse
+
+    return fuse(graph, dense, 1, True)
 
 
 def dense_search(models, question, history, field, ids, at, kind):
@@ -195,7 +185,12 @@ def visible(field, at, kind):
     )
 
 
-def ask(field, question, stamp, at, kind, limit, debug, recover):
+def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protected", diversify=False):
+    from .fusion import dense_weight, fuse, diversify as select
+    if not isinstance(fusion, str) or type(diversify) is not bool:
+        raise ValueError("invalid fusion or diversify type")
+    if fusion not in {"protected", "equal", "static", "dynamic", "protected_static", "protected_dynamic"}:
+        raise ValueError("unknown fusion strategy")
     from .field import terms
 
     if (
@@ -241,8 +236,11 @@ def ask(field, question, stamp, at, kind, limit, debug, recover):
     graph = [by_id[r["id"]] for r in recall["hits"] if r["id"] in by_id]
     try:
         dense = dense_search(models, question, history, field, ids, at, kind)
-        pool = protected(graph, dense)
-        order = rerank(models, question, history, pool)
+        strategy = fusion.removeprefix("protected_")
+        weight = dense_weight(question) if strategy == "dynamic" else (1.1 if strategy == "static" else 1)
+        pool = fuse(graph, dense, weight, fusion.startswith("protected"))
+        reranked = rerank(models, question, history, pool)
+        order = select(reranked, history, ars.depth(question)) if diversify else reranked
         refs = order[: ars.depth(question)]
         prior, trace = ars.initial_answer(
             question, stamp, history, refs, chat=models.chat
@@ -306,6 +304,9 @@ def ask(field, question, stamp, at, kind, limit, debug, recover):
             dense=dense,
             pool=pool,
             ranking=order,
+            reranked=reranked,
+            fusion=fusion,
+            diversify=diversify,
             initial=refs,
             prior=prior,
             ars=trace,

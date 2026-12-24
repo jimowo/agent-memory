@@ -1,4 +1,4 @@
-"""Offline, empty-database LongMemEval-S regression. Only model responses are reused."""
+"""Empty-database LongMemEval-S regression. Offline unless MEMO_BENCH_EXECUTE=1."""
 
 import argparse
 import hashlib
@@ -40,6 +40,26 @@ class Replay:
         self.phase = ""
 
     def post(self, path, data):
+        try:
+            return self.offline(path, data)
+        except ValueError as exc:
+            if str(exc) != "Cache miss during offline replay":
+                raise
+            from memo_field.qa import live_post
+            folder = CACHE / "v018"
+            f = folder / hashlib.sha256(json.dumps([path,data],sort_keys=True).encode()).hexdigest()
+            if f.exists():
+                return json.loads(f.read_bytes())
+            if os.getenv("MEMO_BENCH_EXECUTE") != "1":
+                raise
+            folder.mkdir(exist_ok=True)
+            result = live_post(path, data)
+            tmp = f.with_suffix(f".{os.getpid()}.tmp")
+            tmp.write_text(json.dumps(result), encoding="utf8")
+            tmp.replace(f)
+            return result
+
+    def offline(self, path, data):
         self.phase = path
         if path == EMBED_PATH:
             if data["model"] != EMBED or data["dimensions"] != 512:
@@ -124,6 +144,8 @@ def run(x):
             x["question"],
             question_date=x["question_date"],
             debug=True,
+            fusion=os.getenv("MEMO_BENCH_FUSION", "protected"),
+            diversify=os.getenv("MEMO_BENCH_DIVERSIFY") == "1",
             recover=os.getenv("MEMO_BENCH_RECOVER") == "1",
         )
         trace = answer.pop("trace")
@@ -136,6 +158,7 @@ def run(x):
             dense=trace["dense"],
             pool=trace["pool"],
             ranking=trace["ranking"],
+            reranked=trace["reranked"],
         )
         if (
             f.db.execute("SELECT count(*) FROM qa_vectors").fetchone()[0]
