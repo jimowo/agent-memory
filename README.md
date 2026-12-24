@@ -4,7 +4,7 @@
 
 [快速上手](#快速上手) · [Python 与 MCP](docs/usage.md) · [开发路线与 RC 选型](ROADMAP.md) · [评测与复现](benchmarks/README.md)
 
-**main · 0.16.0.dev0**　[记忆问答](docs/usage.md#记忆问答) 已接入 Python、CLI 和 MCP。写入会话后，`Field.ask()` 自动完成 Graph 与向量检索、RRF 融合、重排、ARS 初答和 liteFTP 二读。LongMemEval-S [空库回归](benchmarks/results/v016/REPORT.md) **468/500（93.6%）**，复用了历史模型响应，逐题重算检索与问答流程。默认离线检索不变。
+**main · 0.17.0.dev0**　[记忆问答](docs/usage.md#记忆问答) 已接入 Python、CLI 和 MCP。写入会话后，`Field.ask()` 自动完成 Graph 与向量检索、RRF 融合、重排、ARS 初答和 liteFTP 二读。LongMemEval-S [空库回归](benchmarks/results/v016/REPORT.md) **468/500（93.6%）**，复用了历史模型响应，逐题重算检索与问答流程。默认离线检索不变。可选 `ask(..., recover=True)` 在同一开发集上达到 [476/500（95.2%）](docs/review017.md)，尚未独立盲测。
 
 **预发行版 · [v0.14.0-rc.1 · liteFTP](docs/rc014.md)**　[GitCode 下载](https://gitcode.com/qq_37917228/memo-field/releases) · [跑分对比](#longmemeval-s-跑分对比) · [核心能力与整合计划](docs/integration-plan.md)
 
@@ -59,30 +59,25 @@ python -m memo_field --db memo.sqlite --user demo --space project mcp
 
 [35 个热门仓库与 19 组评测配置](docs/comparison.md) · [逐题差异](benchmarks/results/v016/systems.json) · [复算脚本](benchmarks/compare_systems.py)
 
-### 同一批 500 题，使用本项目评分流程
-
-| 系统与抽取配置 | 准确率 | 跨会话 / 133 | 时间 / 133 | 更新 / 78 | 无答案通过 / 30 |
-|---|---:|---:|---:|---:|---:|
-| **memo-field 0.16 · ARS + liteFTP** | **93.6%** | **118** | **127** | 74 | 29 |
-| Mem0 OSS · GPT-5 | 91.6% | 111 | 126 | 71 | **30** |
-| Mem0 OSS · GPT-OSS-120B | 89.8% | 103 | 119 | **75** | 28 |
-| Mem0 OSS · Gemma 4 31B | 89.2% | 106 | 122 | 74 | 28 |
-| Mem0 OSS · Llama 4 Maverick | 88.4% | 111 | 119 | 73 | 28 |
-
-[空库回归](benchmarks/results/v016/REPORT.md)与 [Mem0 公开输出重评](benchmarks/results/comparison/v012/REPORT.md)按题号配对。相对 GPT-5 抽取版，memo-field 独对 26 题、对方独对 16 题，净增 10 题中 7 题来自跨会话。双侧配对检验 p≈0.164。双方回答模型不同，本项目曾使用这些题调优，结果不足以认定稳定领先。
-
-### 其他公开结果
-
-| 系统 | LongMemEval-S 问答准确率 | 来源与配置 |
+| 主流系统 | LongMemEval-S 问答准确率 | 配置与来源 |
 |---|---:|---|
-| ClickHouse Loom | 96.6% / 92.0% | [memory.ask / 固定 GPT-5 阅读器](https://github.com/ClickHouse/loom/blob/adacde2df5880f1ae036360a05b1e3432912a510/docs/benchmarks/results.md#longmemeval-s) |
-| Hindsight | 94.6% | [官方 Gemini 单查询](https://benchmarks.hindsight.ai/benchmarks) |
-| EverOS | 94.0% | [官方 500 题](https://github.com/EverMind-AI/EverOS/blob/main/benchmarks/README.md) |
-| Supermemory | 94.0% | [官方 Claude Sonnet 5.5](https://supermemory.ai/research/) |
-| Mastra OM | 93.6% | [按官方六类正确数复算](https://mastra.ai/research/observational-memory)，原页面另报 94.87% |
-| Honcho | 90.4% | [官方 LongMem S](https://honcho.dev/evals/) |
+| [ClickHouse Loom](https://github.com/ClickHouse/loom/blob/adacde2df5880f1ae036360a05b1e3432912a510/docs/benchmarks/results.md#longmemeval-s) | 96.6% | 原生 memory.ask，固定 GPT-5 阅读器为 92.0% |
+| **[memo-field v0.17 实验](docs/review017.md)** | **95.2%** | 开启 recover，沿用开发集与缓存 |
+| [Hindsight](https://benchmarks.hindsight.ai/benchmarks) | 94.6% | 官方 Gemini 单查询 |
+| [EverOS](https://github.com/EverMind-AI/EverOS/blob/main/benchmarks/README.md) | 94.0% | 官方 500 题 |
+| [Supermemory](https://supermemory.ai/research/) | 94.0% | 官方 Claude Sonnet 5.5 |
+| **[memo-field v0.16](benchmarks/results/v016/REPORT.md)** | **93.6%** | **468/500，空库重建，模型响应回放** |
+| [Mastra OM](https://mastra.ai/research/observational-memory) | 93.6% | 按官方六类计数复算，页面另报 94.87% |
+| [Mem0 OSS GPT-5](benchmarks/results/comparison/v012/REPORT.md) | 91.6% | 公开答案按本项目规则重评 |
+| [Honcho](https://honcho.dev/evals/) | 90.4% | 官方 LongMem S |
+| MemOS Cloud | 89.2% | OmniMemEval 云端 |
+| Graphiti / Zep | 79.8% | OmniMemEval 自托管 |
+| mem9 | 78.0% | OmniMemEval 云端 |
+| Letta | 77.67% | OmniMemEval 云端 |
+| MemMachine | 63.6% | OmniMemEval 自托管 |
+| Cognee | 51.8% | OmniMemEval 自托管 |
 
-不同模型和裁判的成绩不能合并排名。按各自判分，Loom ask 和 Mem0 GPT-5 同时通过、memo-field 未通过的有 **14 题**。[完整对比](docs/comparison.md)列出题号，以及 Graphiti、Letta、MemOS、Cognee、MemMachine、Memori 等系统的分项成绩、部署方式与上下文用量。OpenViking、Claude-Mem、MemPalace、memU 等另列适用范围，检索命中率与回答准确率分开统计。
+最后六项来自 [OmniMemEval](https://github.com/MemTensor/OmniMemEval/blob/f3d8d35cfce8aead40e028eaea243f0fc25a162a/docs/user_memory/benchmark_results/longmemeval.md)。各组模型、裁判和预算不同，表格仅供参考。相同评分流程下，memo-field 相对 Mem0 GPT-5 独对 26 题、独错 16 题。两者与 Loom 的差异见 [14 题复核](docs/review017.md)。
 
 ## v0.15 评测结果
 

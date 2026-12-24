@@ -195,7 +195,7 @@ def visible(field, at, kind):
     )
 
 
-def ask(field, question, stamp, at, kind, limit, debug):
+def ask(field, question, stamp, at, kind, limit, debug, recover):
     from .field import terms
 
     if (
@@ -257,6 +257,21 @@ def ask(field, question, stamp, at, kind, limit, debug):
             trace=trace,
             chat=lambda payload, prompt: models.chat(0, payload, prompt)[0],
         )
+        if recover:
+            from .recovery import recover as recheck
+
+            corrected, citations = recheck(
+                question,
+                stamp,
+                history,
+                order,
+                final["answer"],
+                lambda data, prompt: models.chat(0, data, prompt)[0],
+            )
+            if citations:
+                final["answer"] = corrected
+                final["citations"] = citations
+                final["evidence"].extend(citations)
     except (KeyError, IndexError, AttributeError, TypeError) as exc:
         raise ValueError("invalid model response or evidence") from exc
     if rows != visible(field, at, kind):

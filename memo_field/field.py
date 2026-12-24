@@ -287,11 +287,11 @@ class Field:
         return {"call_id":call,"hits":hits}
 
     def ask(self, question: str, question_date: str = "", as_of: str = "", kind: str = "",
-            max_requests: int = 64, debug: bool = False):
-        """Answer from visible memories via Graph, dense retrieval, ARS and liteFTP. May send full history to remote models when enabled."""
+            max_requests: int = 64, debug: bool = False, recover: bool = False):
+        """Answer from visible memories via Graph, dense retrieval, ARS and liteFTP. Enable recover for a quoted evidence check. Remote models may read visible history."""
         from .qa import ask
         at = timestamp(as_of) if as_of else timestamp()
-        return ask(self, question, question_date or at[:10], at, kind, max_requests, debug)
+        return ask(self, question, question_date or at[:10], at, kind, max_requests, debug, recover)
 
     def explain(self, call_id: str):
         """Show saved ranking scores, sources and feedback for one recall."""

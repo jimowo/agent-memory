@@ -1,6 +1,8 @@
 """Offline, empty-database LongMemEval-S regression. Only model responses are reused."""
 
 import argparse
+import hashlib
+import os
 import json
 import sqlite3
 import time
@@ -59,6 +61,14 @@ class Replay:
         if path != closerouter.PATH:
             raise ValueError(path)
         self.phase = data["model"] + " " + data["messages"][0]["content"][:45]
+        if os.getenv("MEMO_BENCH_RECOVER") == "1":
+            f = (
+                CACHE
+                / "review017"
+                / hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest()
+            )
+            if f.is_file():
+                return json.loads(f.read_bytes())
         return self.chat.post(path, data)
 
 
@@ -110,7 +120,12 @@ def run(x):
                     reference_date=day,
                 )
         result["turns"] = f.db.execute("select count(*) from memories").fetchone()[0]
-        answer = f.ask(x["question"], question_date=x["question_date"], debug=True)
+        answer = f.ask(
+            x["question"],
+            question_date=x["question_date"],
+            debug=True,
+            recover=os.getenv("MEMO_BENCH_RECOVER") == "1",
+        )
         trace = answer.pop("trace")
         result.update(
             answer,
