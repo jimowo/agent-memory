@@ -145,6 +145,7 @@ def spread(field, seeds, query, at, kind, day, half_life):
     blocked = set(entities(query))
     visited = set()
     frontier = seeds[:5]
+    experiment = getattr(field, "_ablation", None)
     # Reject hubs rather than emitting arbitrary high-degree neighbours.
     for depth in (1,2):
         if not frontier:
@@ -153,6 +154,8 @@ def spread(field, seeds, query, at, kind, day, half_life):
         marks = ",".join("?" for _ in heads)
         keys = {}
         for link in field.rows(f"SELECT mid,entity FROM links WHERE mid IN ({marks}) ORDER BY mid,entity",*heads):
+            if experiment and experiment.cut(link["mid"]):
+                continue
             key = link["entity"]
             if key in blocked or key in visited:
                 continue

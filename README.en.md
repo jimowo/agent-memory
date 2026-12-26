@@ -16,7 +16,7 @@
 
 ## What's new
 
-**[v0.27.0-rc.1 · Memory tracing](docs/rc027.md)** Enable `Field.ask(..., track=True)` to inspect retrieval ranks, the memories sent in each model request and final citations by `call_id`. Cached LongMemEval-S replay matched v0.26 on all answers and model usage (**485/500** correct).
+**[v0.28.0-rc.1 · Counterfactual memory evaluation](docs/rc028.md)** We tested retrieval, reading and graph expansion separately on 36 questions citing dense-only hits. Default LongMemEval-S replay matched v0.27 on every answer (**485/500** correct).
 
 ## Use cases
 

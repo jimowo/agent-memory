@@ -54,6 +54,8 @@ class Models:
         return result
 
     def chat(self, stage, data, prompt=None):
+        if getattr(self, "ablation", None):
+            data = self.ablation.filter(data)
         messages = [
             dict(role="system", content=prompt or DEFAULT_PROMPT),
             dict(role="user", content=json.dumps(data, ensure_ascii=False)),
@@ -98,7 +100,7 @@ def protected(graph, dense):
     return fuse(graph, dense, 1, True)
 
 
-def dense_search(models, question, history, field, ids, at, kind):
+def dense_search(models, question, history, field, ids, at, kind, exclude=()):
     try:
         import numpy as np
     except ImportError as exc:
@@ -153,7 +155,10 @@ def dense_search(models, question, history, field, ids, at, kind):
     matrix = np.stack([cached[mid] for mid in ids.values()])
     scores = np.einsum("ij,j->i", matrix, query_vector)
     keys = list(history)
-    return [keys[i] for i in np.argsort(-scores, kind="stable")[:50]]
+    order = np.argsort(-scores, kind="stable")
+    if exclude:
+        order = [i for i in order if ids[keys[i]] not in exclude]
+    return [keys[i] for i in order[:50]]
 
 
 def rerank(models, question, history, pool):
@@ -255,13 +260,23 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
     by_id = {v: k for k, v in ids.items()}
     graph = [by_id[r["id"]] for r in recall["hits"] if r["id"] in by_id]
     try:
-        dense = dense_search(models, question, history, field, ids, at, kind)
+        experiment = getattr(field, "_ablation", None)
+        if experiment:
+            experiment.bind(ids, recall["hits"])
+        dense = [] if experiment and experiment.graph_only else dense_search(
+            models, question, history, field, ids, at, kind,
+            experiment.exclude if experiment else ())
+        if experiment and experiment.mask:
+            models.ablation = experiment
         strategy = fusion.removeprefix("protected_")
         weight = dense_weight(question) if strategy == "dynamic" else (1.1 if strategy == "static" else 1)
         pool = fuse(graph, dense, weight, fusion.startswith("protected"))
         reranked = rerank(models, question, history, pool)
         order = select(reranked, history, ars.depth(question)) if diversify else reranked
         refs = order[: ars.depth(question)]
+        if experiment and experiment.mask:
+            history = {k: (dict(v, text="") if k in experiment.mask else v)
+                       for k, v in history.items()}
         prior, trace = ars.initial_answer(
             question, stamp, history, refs, chat=models.chat
         )
@@ -321,6 +336,9 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
     if rows != visible(field, at, kind):
         raise ValueError("memory changed during ask, retry")
     evidence = list(dict.fromkeys(refs + trace["extra"] + final["evidence"]))
+    if experiment and experiment.mask:
+        evidence = [k for k in evidence if k not in experiment.mask]
+        final["citations"] = [k for k in final["citations"] if k not in experiment.mask]
     evidence_ids = {ids[k] for k in evidence}
     out.update(
         answer=final["answer"],

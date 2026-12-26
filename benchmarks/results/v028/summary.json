@@ -1,0 +1,197 @@
+{
+  "correct": 485,
+  "n": 36,
+  "targets": 62,
+  "active": 0,
+  "with_paths": 35,
+  "base": {
+    "n": 36,
+    "correct": 35,
+    "refused": 0,
+    "wrong": 1,
+    "lost": [],
+    "gained": [],
+    "calls": 631,
+    "judge": 36,
+    "tokens": 1857674,
+    "unknown": 289,
+    "injected": 36,
+    "graph_changed": 0,
+    "path_changed": 0
+  },
+  "graph": {
+    "n": 36,
+    "correct": 30,
+    "refused": 1,
+    "wrong": 5,
+    "lost": [
+      93,
+      110,
+      204,
+      322,
+      359
+    ],
+    "gained": [],
+    "calls": 343,
+    "judge": 35,
+    "tokens": 2261985,
+    "unknown": 0,
+    "injected": 34,
+    "graph_changed": 0,
+    "path_changed": 0
+  },
+  "recall": {
+    "n": 36,
+    "correct": 31,
+    "refused": 1,
+    "wrong": 4,
+    "lost": [
+      89,
+      93,
+      110,
+      214,
+      322
+    ],
+    "gained": [
+      256
+    ],
+    "calls": 612,
+    "judge": 35,
+    "tokens": 1803876,
+    "unknown": 289,
+    "injected": 34,
+    "graph_changed": 0,
+    "path_changed": 0
+  },
+  "read": {
+    "n": 36,
+    "correct": 25,
+    "refused": 3,
+    "wrong": 8,
+    "lost": [
+      93,
+      110,
+      138,
+      196,
+      204,
+      214,
+      265,
+      270,
+      300,
+      359
+    ],
+    "gained": [],
+    "calls": 622,
+    "judge": 33,
+    "tokens": 1805252,
+    "unknown": 289,
+    "injected": 0,
+    "graph_changed": 0,
+    "path_changed": 0
+  },
+  "bridge": {
+    "n": 36,
+    "correct": 35,
+    "refused": 0,
+    "wrong": 1,
+    "lost": [],
+    "gained": [],
+    "calls": 631,
+    "judge": 36,
+    "tokens": 1857674,
+    "unknown": 289,
+    "injected": 36,
+    "graph_changed": 0,
+    "path_changed": 0
+  },
+  "parent": {
+    "n": 35,
+    "correct": 30,
+    "refused": 0,
+    "wrong": 5,
+    "lost": [
+      76,
+      110,
+      141,
+      300,
+      359
+    ],
+    "gained": [],
+    "calls": 614,
+    "judge": 35,
+    "tokens": 1764360,
+    "unknown": 281,
+    "injected": 35,
+    "graph_changed": 35,
+    "path_changed": 35
+  },
+  "full": {
+    "n": 36,
+    "correct": 30,
+    "refused": 0,
+    "wrong": 6,
+    "calls": 36,
+    "judge": 36,
+    "tokens": 233486,
+    "unknown": 0
+  },
+  "minus": {
+    "n": 36,
+    "correct": 22,
+    "refused": 0,
+    "wrong": 14,
+    "lost": [
+      89,
+      146,
+      196,
+      204,
+      214,
+      265,
+      270,
+      359
+    ],
+    "gained": [],
+    "calls": 36,
+    "judge": 36,
+    "tokens": 228160,
+    "unknown": 0
+  },
+  "single": {
+    "lost": [
+      146,
+      152,
+      196,
+      196,
+      204,
+      214,
+      265,
+      265,
+      265,
+      270,
+      359
+    ],
+    "gained": [
+      110
+    ]
+  },
+  "live": {
+    "Qwen/Qwen3-Reranker-4B": {
+      "attempts": 96,
+      "tokens": 1220519,
+      "unknown": 0,
+      "p95": 4.851
+    },
+    "cannbot-qwen3.8-flash": {
+      "attempts": 899,
+      "tokens": 5074039,
+      "unknown": 1,
+      "p95": 17.966
+    },
+    "deepseek-v4-flash": {
+      "attempts": 304,
+      "tokens": 364370,
+      "unknown": 0,
+      "p95": 1.795
+    }
+  }
+}

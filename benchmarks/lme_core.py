@@ -127,10 +127,13 @@ def grade(x, p, chat):
     )
 
 
-def run(x):
+def run(x, experiment=None):
     start = time.monotonic()
     replay = Replay(x["question"])
     f = Field(":memory:", "eval", "longmemeval", model_post=replay.post)
+    if experiment:
+        f._ablation = experiment
+        f.model_post = experiment.wrap(replay.post)
     result = dict(id=x["question_id"], category=x["question_type"])
     try:
         for n, (session, stamp) in enumerate(
@@ -178,10 +181,10 @@ def run(x):
         )
         if (
             f.db.execute("SELECT count(*) FROM qa_vectors").fetchone()[0]
-            != result["turns"]
+            != (0 if experiment and experiment.graph_only else result["turns"])
         ):
             raise ValueError("incomplete cold index")
-        judge = Models(replay.post, 6)
+        judge = Models(f.model_post, 6)
         result["score"] = grade(x, answer["answer"], judge.chat)
         result["judge_calls"] = sum(judge.calls.values())
     except Exception as exc:
