@@ -1,0 +1,105 @@
+{
+  "different_context": 32,
+  "atomic": {
+    "all": 466,
+    "em": 338,
+    "semantic": 461,
+    "checked": 461,
+    "agree_correct": 457,
+    "length": 15,
+    "tokens": 502748,
+    "f1_percent": 81.787,
+    "strict_misses": {
+      "full_support": 19,
+      "equivalent": 124,
+      "empty": 15,
+      "missing_support": 4
+    },
+    "em_only": 1,
+    "type": {
+      "bridge": {
+        "n": 407,
+        "all": 375,
+        "em": 270,
+        "semantic": 372
+      },
+      "comparison": {
+        "n": 93,
+        "all": 91,
+        "em": 68,
+        "semantic": 89
+      }
+    }
+  },
+  "entity_alias": {
+    "all": 469,
+    "em": 337,
+    "semantic": 460,
+    "checked": 460,
+    "agree_correct": 456,
+    "length": 16,
+    "tokens": 502969,
+    "f1_percent": 81.587,
+    "strict_misses": {
+      "full_support": 20,
+      "equivalent": 124,
+      "empty": 16,
+      "missing_support": 3
+    },
+    "em_only": 1,
+    "type": {
+      "bridge": {
+        "n": 407,
+        "all": 377,
+        "em": 269,
+        "semantic": 371
+      },
+      "comparison": {
+        "n": 93,
+        "all": 92,
+        "em": 68,
+        "semantic": 89
+      }
+    }
+  },
+  "all": {
+    "gain": [
+      118,
+      196,
+      211,
+      320,
+      469
+    ],
+    "loss": [
+      204,
+      355
+    ]
+  },
+  "em": {
+    "gain": [
+      469
+    ],
+    "loss": [
+      204,
+      262
+    ]
+  },
+  "semantic": {
+    "gain": [
+      469
+    ],
+    "loss": [
+      204,
+      262
+    ]
+  },
+  "checked": {
+    "gain": [
+      469
+    ],
+    "loss": [
+      204,
+      262
+    ]
+  }
+}

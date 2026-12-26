@@ -1,0 +1,347 @@
+[
+  {
+    "id": "v0.14.0-rc.1_v0.18.0-rc.1",
+    "task": "git",
+    "expected": 13,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "v0.18.0-rc.1_v0.19.0-rc.1",
+    "task": "git",
+    "expected": 5,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "v0.19.0-rc.1_v0.20.0-rc.1",
+    "task": "git",
+    "expected": 5,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "v0.20.0-rc.1_v0.21.0-rc.1",
+    "task": "git",
+    "expected": 3,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "v0.21.0-rc.1_v0.22.0-rc.1",
+    "task": "git",
+    "expected": 4,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "v0.22.0-rc.1_v0.23.0-rc.1",
+    "task": "git",
+    "expected": 1,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "v0.23.0-rc.1_v0.24.0-rc.1",
+    "task": "git",
+    "expected": 7,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "v0.24.0-rc.1_v0.25.0-rc.1",
+    "task": "git",
+    "expected": 8,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "tests.test_ask",
+    "task": "tests",
+    "expected": 9,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "tests.test_closerouter",
+    "task": "tests",
+    "expected": 2,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "tests.test_engineering",
+    "task": "tests",
+    "expected": 2,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "tests.test_events",
+    "task": "tests",
+    "expected": 9,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "tests.test_facts",
+    "task": "tests",
+    "expected": 6,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "tests.test_field",
+    "task": "tests",
+    "expected": 22,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "tests.test_fusion",
+    "task": "tests",
+    "expected": 5,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "tests.test_fusion_bench",
+    "task": "tests",
+    "expected": 2,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "tests.test_liteftp",
+    "task": "tests",
+    "expected": 7,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "tests.test_neural",
+    "task": "tests",
+    "expected": 7,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "tests.test_pagerank",
+    "task": "tests",
+    "expected": 4,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "tests.test_recovery",
+    "task": "tests",
+    "expected": 4,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "tests.test_siliconflow",
+    "task": "tests",
+    "expected": 2,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "tests.test_transfer024",
+    "task": "tests",
+    "expected": 5,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  },
+  {
+    "id": "tests.test_transfer025",
+    "task": "tests",
+    "expected": 7,
+    "model": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    },
+    "local": {
+      "valid": 1,
+      "set": 1,
+      "win": 1
+    }
+  }
+]

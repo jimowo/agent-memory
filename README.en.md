@@ -16,9 +16,9 @@
 
 ## What's new
 
-**[v0.25.0-rc.1 · Deterministic lockfiles and entity resolution](docs/rc025.md)** Local rendering passed **34/34** lockfile tasks without model calls, recovering all six failures. Preserving unique aliases raised top-five support coverage on the same HotpotQA sample from 93% to **96%**. Exact match held at **72/100**.
+**[v0.26.0-rc.1 · 500 held-out questions](docs/rc026.md)** On fresh HotpotQA examples, Atomic and unique-alias retrieval achieved **93.2% / 93.8%** top-five support coverage, **67.6% / 67.4%** exact match and **92.2% / 92.0%** model-judged semantic accuracy. Better coverage did not improve answer accuracy.
 
-> These are development-set ablations. Broad answer review reduced exact match to 71/100, so review remains opt-in. Default Graph and full QA are unchanged.
+> Both approaches passed 8 release manifest and 15 test selection tasks on pre-extracted records. Local rendering avoided 23 model calls.
 
 ## Use cases
 

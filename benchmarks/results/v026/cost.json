@@ -1,0 +1,26 @@
+{
+  "reader": {
+    "responses": 532,
+    "prompt_tokens": 410077,
+    "completion_tokens": 126834,
+    "total_tokens": 536911
+  },
+  "judge": {
+    "responses": 98,
+    "prompt_tokens": 92532,
+    "completion_tokens": 2973,
+    "total_tokens": 95505
+  },
+  "check": {
+    "responses": 149,
+    "prompt_tokens": 46202,
+    "completion_tokens": 153,
+    "total_tokens": 46355
+  },
+  "agent": {
+    "responses": 23,
+    "prompt_tokens": 8892,
+    "completion_tokens": 11747,
+    "total_tokens": 20639
+  }
+}

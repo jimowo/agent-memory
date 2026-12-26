@@ -8,6 +8,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from http.client import HTTPException
 from pathlib import Path
+from threading import Lock
 
 from memo_field import closerouter
 from memo_field.field import terms
@@ -17,6 +18,7 @@ from .trials023 import QA
 
 WORK = Path(".cache/rc026")
 OUT = Path("benchmarks/results/v026")
+LOG_LOCK = Lock()
 MODES = ("atomic", "entity_alias")
 
 
@@ -89,7 +91,7 @@ def call(stage, prompt, user, live, model=MODEL, cap=1200):
         if not live:
             raise ValueError("uncached request; --live incurs costs")
         for attempt in range(5):
-            with (WORK / f"{stage}.log").open("a", encoding="ascii") as log:
+            with LOG_LOCK, (WORK / f"{stage}.log").open("a", encoding="ascii") as log:
                 print(key, file=log)
             try:
                 response = closerouter.complete(payload)
