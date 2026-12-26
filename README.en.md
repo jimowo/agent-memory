@@ -16,9 +16,9 @@
 
 ## What's new
 
-**[v0.22.0-rc.1 · Multi-hop retrieval](docs/rc022.md)** adds optional `typed` and `ppr` modes. On 24 synthetic engineering queries, the top five results contained all required facts for 8 queries with Graph, 16 with two steps and 24 with personalized PageRank. The unchanged QA path scored **485/500 (97.0%)** on the LongMemEval-S development set.
+**[v0.23.0-rc.1 · Transfer evaluation](docs/rc023.md)** Across 34 lockfile tasks from two installed Python environments, no memory, Graph, Typed and PPR succeeded on **0, 15, 19 and 18** tasks. Typed gained five tasks and lost one versus Graph. Graph remains the default given the small sample.
 
-> This result uses optional model-based QA. We tuned the rules on this development set and have yet to validate them on a held-out dataset. Default retrieval runs locally.
+> LongMemEval-S development replay scored 485/500 (97.0%). The frozen QA pipeline achieved 66/100 exact matches on a separate HotpotQA sample. These evaluations use different tasks and scoring rules.
 
 ## Use cases
 

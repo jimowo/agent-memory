@@ -4,6 +4,7 @@ import json
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
+from http.client import HTTPException
 from pathlib import Path
 
 from memo_field import Field
@@ -22,7 +23,8 @@ def read(path):
 
 def questions():
     rows = read(BASE / "qa.jsonl")
-    assert len(set(r["id"] for r in rows)) == len(rows) == 100
+    if len({r["id"] for r in rows}) != 100 or len(rows) != 100:
+        raise ValueError("expected 100 unique questions")
     for row in rows:
         ctx = row["context"]
         docs = [
@@ -42,13 +44,13 @@ def build(docs):
 
 
 def full(job):
-    uid, q, docs = job
+    _uid, q, docs = job
     f = build(docs)
     try:
         a = f.ask(
             q, question_date=STAMP, recover=True, events="guarded", facts="selective"
         )
-        return dict(answer=a["answer"], usage=a["usage"])
+        return {"answer": a["answer"], "usage": a["usage"]}
     finally:
         f.db.close()
 
@@ -64,16 +66,21 @@ def run(name, jobs, worker, workers=6):
         for attempt in range(3):
             try:
                 result = worker(job)
-                path.write_text(json.dumps(result), encoding="utf8")
+                tmp = path.with_suffix(".tmp")
+                tmp.write_text(json.dumps(result), encoding="utf8")
+                tmp.replace(path)
                 return
-            except Exception as e:
+            except (OSError, HTTPException, ValueError) as e:
                 if attempt == 2:
-                    print(job[0], type(e).__name__, str(e)[:100], flush=True)
+                    print(job[0], type(e).__name__, flush=True)
+                    return job[0]
                 else:
                     time.sleep(3 * (attempt + 1))
 
     with ThreadPoolExecutor(workers) as pool:
-        list(pool.map(task, jobs))
+        failed = list(filter(None, pool.map(task, jobs)))
+        if failed:
+            raise RuntimeError(f"{len(failed)} incomplete trials, rerun to resume")
 
 
 if __name__ == "__main__" and sys.argv[1:] == ["full", "--live"]:

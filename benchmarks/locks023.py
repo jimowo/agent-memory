@@ -36,6 +36,7 @@ def closure(packages, root):
 
 
 if __name__ == "__main__":
+    Path(".cache/rc023").mkdir(parents=True, exist_ok=True)
     for name, root in zip(
         ("base", "compare"), (sys.prefix, ".cache/compare"), strict=True
     ):

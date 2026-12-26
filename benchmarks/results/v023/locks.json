@@ -1,0 +1,163 @@
+{
+  "n": 34,
+  "totals": {
+    "none": {
+      "empty_plan": 0,
+      "empty_answer": 0,
+      "first": 0,
+      "all": 0,
+      "hits": 0,
+      "exact": 0,
+      "win": 0,
+      "missing": 266,
+      "extra": 0,
+      "won_with_all": 0
+    },
+    "graph": {
+      "empty_plan": 6,
+      "empty_answer": 2,
+      "first": 1,
+      "all": 15,
+      "hits": 169,
+      "exact": 15,
+      "win": 15,
+      "missing": 226,
+      "extra": 0,
+      "won_with_all": 15
+    },
+    "typed": {
+      "empty_plan": 4,
+      "empty_answer": 0,
+      "first": 17,
+      "all": 20,
+      "hits": 232,
+      "exact": 19,
+      "win": 19,
+      "missing": 207,
+      "extra": 0,
+      "won_with_all": 19
+    },
+    "ppr": {
+      "empty_plan": 4,
+      "empty_answer": 1,
+      "first": 17,
+      "all": 19,
+      "hits": 217,
+      "exact": 18,
+      "win": 18,
+      "missing": 205,
+      "extra": 0,
+      "won_with_all": 18
+    }
+  },
+  "paired": {
+    "none->graph": {
+      "gain": [
+        "base_cffi",
+        "base_oat-py",
+        "base_python-dateutil",
+        "base_python-discovery",
+        "compare_grpcio",
+        "compare_h2",
+        "compare_httpcore",
+        "compare_httpcore2",
+        "compare_jsonpatch",
+        "compare_langchain-protocol",
+        "compare_pydantic-core",
+        "compare_rank-bm25",
+        "compare_sqlalchemy",
+        "compare_tqdm",
+        "compare_typing-inspection"
+      ],
+      "loss": [],
+      "new_coverage": 15,
+      "converted": 15
+    },
+    "none->typed": {
+      "gain": [
+        "base_cffi",
+        "base_clr-loader",
+        "base_oat-py",
+        "base_python-dateutil",
+        "base_python-discovery",
+        "base_pythonnet",
+        "compare_anyio",
+        "compare_grpcio",
+        "compare_h2",
+        "compare_httpcore",
+        "compare_httpcore2",
+        "compare_httpx2",
+        "compare_jsonpatch",
+        "compare_langchain-protocol",
+        "compare_pydantic-core",
+        "compare_requests-toolbelt",
+        "compare_sqlalchemy",
+        "compare_tqdm",
+        "compare_typing-inspection"
+      ],
+      "loss": [],
+      "new_coverage": 20,
+      "converted": 19
+    },
+    "none->ppr": {
+      "gain": [
+        "base_cffi",
+        "base_clr-loader",
+        "base_oat-py",
+        "base_python-dateutil",
+        "base_python-discovery",
+        "base_pythonnet",
+        "compare_anyio",
+        "compare_grpcio",
+        "compare_h2",
+        "compare_httpcore",
+        "compare_httpcore2",
+        "compare_httpx2",
+        "compare_jsonpatch",
+        "compare_langchain-protocol",
+        "compare_pydantic-core",
+        "compare_sqlalchemy",
+        "compare_tqdm",
+        "compare_typing-inspection"
+      ],
+      "loss": [],
+      "new_coverage": 19,
+      "converted": 18
+    },
+    "graph->typed": {
+      "gain": [
+        "base_clr-loader",
+        "base_pythonnet",
+        "compare_anyio",
+        "compare_httpx2",
+        "compare_requests-toolbelt"
+      ],
+      "loss": [
+        "compare_rank-bm25"
+      ],
+      "new_coverage": 5,
+      "converted": 5
+    },
+    "graph->ppr": {
+      "gain": [
+        "base_clr-loader",
+        "base_pythonnet",
+        "compare_anyio",
+        "compare_httpx2"
+      ],
+      "loss": [
+        "compare_rank-bm25"
+      ],
+      "new_coverage": 4,
+      "converted": 4
+    },
+    "typed->ppr": {
+      "gain": [],
+      "loss": [
+        "compare_requests-toolbelt"
+      ],
+      "new_coverage": 0,
+      "converted": 0
+    }
+  }
+}

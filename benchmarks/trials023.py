@@ -15,26 +15,34 @@ LOCK = 'Write the requested lock file via the write_lock tool. Return ONLY a JSO
 
 
 def chat(prompt, q, records):
-    payload = dict(
-        model=MODEL,
-        temperature=0,
-        max_tokens=1200,
-        messages=[
-            dict(role="system", content=prompt),
-            dict(
-                role="user",
-                content=json.dumps(dict(task=q, records=records), ensure_ascii=False),
-            ),
+    payload = {
+        "model": MODEL,
+        "temperature": 0,
+        "max_tokens": 1200,
+        "messages": [
+            {"role": "system", "content": prompt},
+            {
+                "role": "user",
+                "content": json.dumps(
+                    {"task": q, "records": records}, ensure_ascii=False
+                ),
+            },
         ],
-    )
+    }
     key = hashlib.sha256(json.dumps(payload).encode()).hexdigest()
     path = BASE / "chat" / key
     if not path.exists():
         response = closerouter.complete(payload)
-        text = response["choices"][0]["message"]["content"].strip()
-        if not text:
+        choice = response["choices"][0]
+        text = (choice["message"].get("content") or "").strip()
+        if not text and choice.get("finish_reason") != "length":
             raise ValueError("empty response")
-        path.write_text(json.dumps([text, response.get("usage")]), encoding="utf8")
+        tmp = path.with_suffix(".tmp")
+        tmp.write_text(
+            json.dumps([text, response.get("usage"), choice.get("finish_reason")]),
+            encoding="utf8",
+        )
+        tmp.replace(path)
     return json.loads(path.read_text(encoding="utf8"))[0]
 
 
@@ -75,7 +83,7 @@ def trial(job):
         for mode in MODES:
             ids = []
 
-            def search(query):
+            def search(query, mode=mode, ids=ids):
                 if mode != "none" and terms(query, True):
                     for hit in f.recall(query, mode=mode, limit=5)["hits"]:
                         i = int(hit["source"])
@@ -85,13 +93,21 @@ def trial(job):
             search(q)
             first = ids.copy()
             follow = []
+            plan = None
             if agent:
-                follow = array(chat(PLAN, q, [docs[i] for i in ids]))[:2]
+                plan = chat(PLAN, q, [docs[i] for i in ids])
+                follow = array(plan)[:2]
                 for name in follow:
                     if name and len(name) <= 64 and len(terms(name, True)) <= 64:
                         search(name + " version dependencies")
             answer = chat(LOCK if agent else QA, q, [docs[i] for i in ids])
-            result[mode] = dict(first=first, ids=ids, follow=follow, answer=answer)
+            result[mode] = {
+                "first": first,
+                "ids": ids,
+                "follow": follow,
+                "empty_plan": plan == "",
+                "answer": answer,
+            }
         return result
     finally:
         f.db.close()
