@@ -238,10 +238,22 @@ class Field:
                 raise ValueError("unknown or invisible memory")
             return corpus.episodes(mid)
 
+    def dependencies(self, root: str, budget: int = 128, as_of: str = ""):
+        """Follow canonical package depends on / version is facts up to a fact budget."""
+        from .dependencies import resolve
+        with self.db:
+            self.db.execute("BEGIN")
+            return resolve(self,root,timestamp(as_of or None),budget)
+
+    def validate_lock(self, raw: str, repair: bool = True):
+        """Validate exact package pins and optionally unwrap a single JSON envelope."""
+        from .dependencies import validate_lock
+        return validate_lock(raw,repair)
+
     def recall(self, query: str, limit: int = 5, as_of: str = "", kind: str = "", mode: str = "graph",
                half_life_days: int = 0):
-        """Search graph (default), typed (two steps), ppr, enriched, field, vector, hybrid or classic."""
-        if mode not in ("classic","hybrid","graph","field","vector","enriched","typed","ppr") or half_life_days<0:
+        """Search graph (default), typed (two steps), ppr, atomic, enriched, field, vector, hybrid or classic."""
+        if mode not in ("classic","hybrid","graph","field","vector","enriched","typed","ppr","atomic") or half_life_days<0:
             raise ValueError("invalid mode or half life")
         tokens = terms(query, True)
         if not 1 <= limit <= 50 or not 1 <= len(tokens) <= 64:
@@ -259,7 +271,7 @@ class Field:
                 exact = self._rank("idx",focus,at,kind,size)
                 stem = self._rank("stems",expanded,at,kind,size) if expanded else []
                 hits = fuse(exact,stem,focus,lambda row:self._adjacent(row,at,kind))
-                if mode in ("graph","field","vector","enriched","typed","ppr"):
+                if mode in ("graph","field","vector","enriched","typed","ppr","atomic"):
                     related = graph.concepts(focus)
                     if related:
                         hits = graph.blend(hits,self._rank("stems",related,at,kind,size),focus)
@@ -281,6 +293,9 @@ class Field:
                     if mode in ("typed","ppr"):
                         from .pagerank import rank
                         hits = rank(self,hits,query,at,kind,mode)
+                    if mode=="atomic":
+                        from .atomic import rank
+                        hits = rank(self,hits,query,at,kind,limit)
                 hits = hits[:limit]
             db.execute("INSERT INTO calls VALUES(?,?,?,?,?)",(call,*self.scope,now,at))
             db.executemany("INSERT INTO hits(call,mid,score,via) VALUES(?,?,?,?)",

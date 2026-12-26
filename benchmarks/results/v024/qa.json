@@ -1,0 +1,43 @@
+{
+  "n": 100,
+  "totals": {
+    "baseline": {
+      "win": 67,
+      "f1": 79.3329,
+      "all": 76,
+      "empty": 3,
+      "changed": 0,
+      "prompt_tokens": 79680,
+      "completion_tokens": 29504,
+      "total_tokens": 109184,
+      "unknown": 0,
+      "won_with_all": 55
+    },
+    "atomic": {
+      "win": 72,
+      "f1": 83.60671,
+      "all": 93,
+      "empty": 2,
+      "changed": 43,
+      "prompt_tokens": 79458,
+      "completion_tokens": 26428,
+      "total_tokens": 105886,
+      "unknown": 0,
+      "won_with_all": 68
+    }
+  },
+  "paired": {
+    "baseline->atomic": {
+      "gain": [
+        "5ab56e32554299637185c594",
+        "5adddccd5542997dc7907069",
+        "5ae4a3265542995ad6573de5",
+        "5ab96ab755429970cfb8eacd",
+        "5a8e0a005542995085b373a1"
+      ],
+      "loss": [],
+      "new_coverage": 20,
+      "converted": 5
+    }
+  }
+}

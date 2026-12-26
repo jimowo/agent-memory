@@ -16,9 +16,9 @@
 
 ## What's new
 
-**[v0.23.0-rc.1 · Transfer evaluation](docs/rc023.md)** Across 34 lockfile tasks from two installed Python environments, no memory, Graph, Typed and PPR succeeded on **0, 15, 19 and 18** tasks. Typed gained five tasks and lost one versus Graph. Graph remains the default given the small sample.
+**[v0.24.0-rc.1 · Long passages and dependency retrieval](docs/rc024.md)** On the same samples as v0.23, HotpotQA top-five support coverage rose from 76% to **93%** and exact match from 67% to **72%**. Dependency retrieval and lockfile format repair raised successful tasks from 19 to **28 of 34**.
 
-> LongMemEval-S development replay scored 485/500 (97.0%). The frozen QA pipeline achieved 66/100 exact matches on a separate HotpotQA sample. These evaluations use different tasks and scoring rules.
+> This ablation reused the v0.23 set. The combined configuration raised the evidence cap from 15 to 128 records. Retrieval alone succeeded on 23 tasks at the original cap. Default Graph and full QA are unchanged.
 
 ## Use cases
 

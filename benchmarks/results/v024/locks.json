@@ -1,0 +1,213 @@
+{
+  "n": 34,
+  "totals": {
+    "baseline": {
+      "all": 20,
+      "hits": 232,
+      "read": 326,
+      "win": 19,
+      "exact": 19,
+      "empty": 0,
+      "missing": 207,
+      "extra": 0,
+      "changed": 0,
+      "prompt_tokens": 13907,
+      "completion_tokens": 32882,
+      "total_tokens": 46789,
+      "unknown": 0,
+      "won_with_all": 19
+    },
+    "fill15": {
+      "all": 25,
+      "hits": 280,
+      "read": 374,
+      "win": 23,
+      "exact": 23,
+      "empty": 1,
+      "missing": 189,
+      "extra": 0,
+      "changed": 11,
+      "prompt_tokens": 14438,
+      "completion_tokens": 33465,
+      "total_tokens": 47903,
+      "unknown": 0,
+      "won_with_all": 23
+    },
+    "fill128": {
+      "all": 34,
+      "hits": 590,
+      "read": 684,
+      "win": 27,
+      "exact": 27,
+      "empty": 5,
+      "missing": 146,
+      "extra": 0,
+      "changed": 14,
+      "prompt_tokens": 17736,
+      "completion_tokens": 38221,
+      "total_tokens": 55957,
+      "unknown": 0,
+      "won_with_all": 27
+    },
+    "repair": {
+      "all": 20,
+      "hits": 232,
+      "read": 326,
+      "win": 20,
+      "exact": 20,
+      "empty": 0,
+      "missing": 205,
+      "extra": 0,
+      "changed": 0,
+      "prompt_tokens": 13907,
+      "completion_tokens": 32882,
+      "total_tokens": 46789,
+      "unknown": 0,
+      "won_with_all": 20
+    },
+    "combined": {
+      "all": 34,
+      "hits": 590,
+      "read": 684,
+      "win": 28,
+      "exact": 28,
+      "empty": 5,
+      "missing": 144,
+      "extra": 0,
+      "changed": 14,
+      "prompt_tokens": 17736,
+      "completion_tokens": 38221,
+      "total_tokens": 55957,
+      "unknown": 0,
+      "won_with_all": 28
+    }
+  },
+  "paired": {
+    "baseline->fill15": {
+      "gain": [
+        "base_pandas",
+        "base_virtualenv",
+        "compare_httpx",
+        "compare_requests"
+      ],
+      "loss": [],
+      "new_coverage": 5,
+      "converted": 4
+    },
+    "baseline->fill128": {
+      "gain": [
+        "base_pandas",
+        "base_pre-commit",
+        "base_pywebview",
+        "base_virtualenv",
+        "compare_httpx",
+        "compare_posthog",
+        "compare_qdrant-client",
+        "compare_requests"
+      ],
+      "loss": [],
+      "new_coverage": 14,
+      "converted": 8
+    },
+    "baseline->repair": {
+      "gain": [
+        "compare_rank-bm25"
+      ],
+      "loss": [],
+      "new_coverage": 0,
+      "converted": 0
+    },
+    "baseline->combined": {
+      "gain": [
+        "base_pandas",
+        "base_pre-commit",
+        "base_pywebview",
+        "base_virtualenv",
+        "compare_httpx",
+        "compare_posthog",
+        "compare_qdrant-client",
+        "compare_rank-bm25",
+        "compare_requests"
+      ],
+      "loss": [],
+      "new_coverage": 14,
+      "converted": 8
+    },
+    "fill15->fill128": {
+      "gain": [
+        "base_pre-commit",
+        "base_pywebview",
+        "compare_posthog",
+        "compare_qdrant-client"
+      ],
+      "loss": [],
+      "new_coverage": 9,
+      "converted": 4
+    },
+    "fill15->repair": {
+      "gain": [
+        "compare_rank-bm25"
+      ],
+      "loss": [
+        "base_pandas",
+        "base_virtualenv",
+        "compare_httpx",
+        "compare_requests"
+      ],
+      "new_coverage": 0,
+      "converted": 0
+    },
+    "fill15->combined": {
+      "gain": [
+        "base_pre-commit",
+        "base_pywebview",
+        "compare_posthog",
+        "compare_qdrant-client",
+        "compare_rank-bm25"
+      ],
+      "loss": [],
+      "new_coverage": 9,
+      "converted": 4
+    },
+    "fill128->repair": {
+      "gain": [
+        "compare_rank-bm25"
+      ],
+      "loss": [
+        "base_pandas",
+        "base_pre-commit",
+        "base_pywebview",
+        "base_virtualenv",
+        "compare_httpx",
+        "compare_posthog",
+        "compare_qdrant-client",
+        "compare_requests"
+      ],
+      "new_coverage": 0,
+      "converted": 0
+    },
+    "fill128->combined": {
+      "gain": [
+        "compare_rank-bm25"
+      ],
+      "loss": [],
+      "new_coverage": 0,
+      "converted": 0
+    },
+    "repair->combined": {
+      "gain": [
+        "base_pandas",
+        "base_pre-commit",
+        "base_pywebview",
+        "base_virtualenv",
+        "compare_httpx",
+        "compare_posthog",
+        "compare_qdrant-client",
+        "compare_requests"
+      ],
+      "loss": [],
+      "new_coverage": 14,
+      "converted": 8
+    }
+  }
+}
