@@ -1,0 +1,170 @@
+{
+  "status": "failed",
+  "selected": "base",
+  "winner": null,
+  "reason": "retry limit",
+  "protocol": "# v0.31 调度验收\n\n冻结 v0.30.0-rc.1（e05e726）。读取实验库中 append_if_missing、preserve_confirmed_constraints 的提案及反例。先检查 v0.29 的 500 道 LongMemEval-S、120 道 BEAM 冻结排名。在线开发集每个数据集取跨会话和时间各 10 题、偏好 20 题。优先纳入全部 11 道失分和 6 道恢复题，其余按题号摘要排序填满。先调度反例，后调度其余样本。无新增盲测，不自动上线。\n\n原始初读按冻结排名及深度截取，每段最多 1,200 字符。单变量 A 检测问题词项或日期线索缺口，末尾最多追加一条用户证据。单变量 B 仅在建议类问题压缩最多两条长助手记录，保留用户、确认上下文与约束句。三个方案共享固定单轮阅读提示、CloseRouter cannbot-qwen3.8-flash（最多 2,048 输出 token）及 deepseek-v4-flash 语义裁判（最多 32 输出 token）。同题相同请求只发一次，不变样本沿用同次实测值，轮换组别次序。截断或空答计错，拒答单列。语义误答率按明确错误数除以全部题数计算。P95 为阅读请求端到端墙钟耗时第 ceil(0.95N) 项，不含排队、评分或缓存读取。\n\n总预算 380 次、2,000,000 token、3,600 秒。发起前按消息 UTF-8 字节数加模板余量和最大输出预留，成功用实际用量结算，未知保留预留额。每请求最多两次尝试，含裁判和失败。暂停、未结算、缺题或失败时回退原方案。先确认 17 题通过调度流程，再跑剩余 63 题，保留全部失败与恢复记录。\n\n候选不得新增失分、明确误答或错误拒答，阅读 token 总量和调用数增幅分别不超过 5%。固定索引增量 0。合格集合按最大化正确数、最小化明确误答、阅读 token、P95、索引增量做 Pareto 筛选。优先正确数、误答、token、P95、索引增量，平局保留基线。入围仅可进入独立验证。\n",
+  "attempts": [
+    {
+      "id": 1,
+      "kind": "reader",
+      "state": "done",
+      "elapsed": 12602.116,
+      "charge": 3765
+    },
+    {
+      "id": 2,
+      "kind": "reader",
+      "state": "done",
+      "elapsed": 17371.448,
+      "charge": 4029
+    },
+    {
+      "id": 3,
+      "kind": "reader",
+      "state": "failed",
+      "elapsed": 26155.359,
+      "charge": 4027
+    },
+    {
+      "id": 4,
+      "kind": "reader",
+      "state": "failed",
+      "elapsed": 18761.204,
+      "charge": 4927
+    },
+    {
+      "id": 5,
+      "kind": "reader",
+      "state": "done",
+      "elapsed": 12592.205,
+      "charge": 3389
+    },
+    {
+      "id": 6,
+      "kind": "reader",
+      "state": "failed",
+      "elapsed": 19464.75,
+      "charge": 4774
+    },
+    {
+      "id": 7,
+      "kind": "reader",
+      "state": "failed",
+      "elapsed": 20492.722,
+      "charge": 6460
+    },
+    {
+      "id": 8,
+      "kind": "reader",
+      "state": "failed",
+      "elapsed": 19769.28,
+      "charge": 6310
+    },
+    {
+      "id": 9,
+      "kind": "judge",
+      "state": "done",
+      "elapsed": 6007.745,
+      "charge": 116
+    },
+    {
+      "id": 10,
+      "kind": "judge",
+      "state": "done",
+      "elapsed": 5987.172,
+      "charge": 151
+    },
+    {
+      "id": 11,
+      "kind": "judge",
+      "state": "done",
+      "elapsed": 1241.935,
+      "charge": 214
+    },
+    {
+      "id": 12,
+      "kind": "reader",
+      "state": "failed",
+      "elapsed": 20338.51,
+      "charge": 4950
+    },
+    {
+      "id": 13,
+      "kind": "reader",
+      "state": "done",
+      "elapsed": 15133.637,
+      "charge": 3888
+    },
+    {
+      "id": 14,
+      "kind": "reader",
+      "state": "done",
+      "elapsed": 11394.815,
+      "charge": 3445
+    },
+    {
+      "id": 15,
+      "kind": "reader",
+      "state": "failed",
+      "elapsed": 18506.363,
+      "charge": 4927
+    },
+    {
+      "id": 16,
+      "kind": "reader",
+      "state": "failed",
+      "elapsed": 19548.238,
+      "charge": 4774
+    },
+    {
+      "id": 17,
+      "kind": "reader",
+      "state": "failed",
+      "elapsed": 18863.668,
+      "charge": 6310
+    },
+    {
+      "id": 18,
+      "kind": "reader",
+      "state": "failed",
+      "elapsed": 21279.479,
+      "charge": 6460
+    },
+    {
+      "id": 19,
+      "kind": "reader",
+      "state": "failed",
+      "elapsed": 26314.796,
+      "charge": 4027
+    },
+    {
+      "id": 20,
+      "kind": "judge",
+      "state": "done",
+      "elapsed": 911.74,
+      "charge": 182
+    },
+    {
+      "id": 21,
+      "kind": "reader",
+      "state": "failed",
+      "elapsed": 22189.819,
+      "charge": 4526
+    },
+    {
+      "id": 22,
+      "kind": "judge",
+      "state": "done",
+      "elapsed": 1173.115,
+      "charge": 138
+    },
+    {
+      "id": 23,
+      "kind": "reader",
+      "state": "failed",
+      "elapsed": 21428.793,
+      "charge": 5481
+    }
+  ]
+}

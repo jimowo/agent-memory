@@ -175,7 +175,7 @@ class Journal:
         require(
             decision in ("reject", "hold", "validate") and HEX.fullmatch(source_hash)
         )
-        require(source in ("v026", "v029") and all(NAME.fullmatch(f) for f in failures))
+        require(source in ("v026", "v029", "v031") and all(NAME.fullmatch(f) for f in failures))
         require(all(CASE.fullmatch(case) for case in [*losses, *gains]))
         require(
             not set(losses) & set(gains)

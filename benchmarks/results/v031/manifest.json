@@ -1,0 +1,37 @@
+{
+  "parent": "d71a3f5f0fe1fc714c2c61a71752817eea02c95fd493c8ceef0a82ca490e840c",
+  "proposals": [
+    {
+      "id": "ee7748b2a2e9890a8f9257c974fa87bcfb2681e7569ecf7967154c1701f3e04a",
+      "action": "append_if_missing",
+      "decision": "proposed"
+    },
+    {
+      "id": "4eff07aac8f9f02a9cba9adb3e22ef207647b634c96a39e79a0c62a0dccff9cc",
+      "action": "preserve_confirmed_constraints",
+      "decision": "proposed"
+    }
+  ],
+  "sample": "5123247967a5d6360ff622a50811117482bdbcc02b63f938bfce0c2021a6078c",
+  "structural": {
+    "base": 0,
+    "append_if_missing": 309,
+    "preserve_confirmed_constraints": 52
+  },
+  "protocol": "84a976abe9839f9cbfcc72ac094f833fd163ad7a3be27f71a176b8591592ad7d",
+  "models": [
+    "cannbot-qwen3.8-flash",
+    "deepseek-v4-flash"
+  ],
+  "code": {
+    "scheduler031.py": "597274626da2a1b73c8cd4ab63a42aa66dbf7d0bd3313fe57549f51552b78d88",
+    "trials031.py": "4c65199e02b3df71b3d2044cdfddf9ddf86a75f5faa7def46f3079fb4b36b09b",
+    "run031.py": "0f1bdea688459d4aa270e70b5b5f41b1c4541fa421ebf62a4552ee2222b99c1d"
+  },
+  "budget": {
+    "calls": 357,
+    "tokens": 1912730,
+    "seconds": 3000,
+    "attempts": 2
+  }
+}

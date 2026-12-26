@@ -16,7 +16,7 @@
 
 ## What's new
 
-**[v0.30.0-rc.1 · Cross-run experiment memory](docs/rc030.md)** The isolated RSI journal links proposals to prior reports. Replay blocked four rejected strategies and retained 11 regressions and six recoveries for follow-up. Default QA is unchanged.
+**[v0.31.0-rc.1 · Budgeted RSI experiments](docs/rc031.md)** The scheduler supports checkpoints, failure recovery and Pareto selection. In an 80-question single-pass comparison, both candidates introduced four new wrong answers each. Default QA is unchanged.
 
 ## Use cases
 

@@ -1,0 +1,90 @@
+{
+  "status": "complete",
+  "metrics": {
+    "base": {
+      "n": 80,
+      "correct": 57,
+      "wrong": 22,
+      "refused": 1,
+      "tokens": 264181,
+      "invalid": 0,
+      "p95_ms": 17883.264,
+      "index_delta": 0,
+      "changed": 0,
+      "lost": [],
+      "gained": [],
+      "new_wrong": [],
+      "new_refused": [],
+      "violations": []
+    },
+    "append_if_missing": {
+      "n": 80,
+      "correct": 55,
+      "wrong": 24,
+      "refused": 1,
+      "tokens": 266029,
+      "invalid": 0,
+      "p95_ms": 17883.264,
+      "index_delta": 0,
+      "changed": 28,
+      "lost": [
+        "beam:9-multi_session_reasoning-0",
+        "beam:3-multi_session_reasoning-1",
+        "beam:20-temporal_reasoning-1",
+        "beam:4-temporal_reasoning-1"
+      ],
+      "gained": [
+        "lme:132",
+        "beam:7-temporal_reasoning-1"
+      ],
+      "new_wrong": [
+        "beam:9-multi_session_reasoning-0",
+        "beam:3-multi_session_reasoning-1",
+        "beam:20-temporal_reasoning-1",
+        "beam:4-temporal_reasoning-1"
+      ],
+      "new_refused": [],
+      "violations": [
+        "lost",
+        "new_wrong"
+      ]
+    },
+    "preserve_confirmed_constraints": {
+      "n": 80,
+      "correct": 54,
+      "wrong": 25,
+      "refused": 1,
+      "tokens": 254634,
+      "invalid": 0,
+      "p95_ms": 18912.972,
+      "index_delta": 0,
+      "changed": 29,
+      "lost": [
+        "beam:6-preference_following-1",
+        "beam:13-preference_following-1",
+        "lme:161",
+        "beam:14-preference_following-1"
+      ],
+      "gained": [
+        "lme:144"
+      ],
+      "new_wrong": [
+        "beam:6-preference_following-1",
+        "beam:13-preference_following-1",
+        "lme:161",
+        "beam:14-preference_following-1"
+      ],
+      "new_refused": [],
+      "violations": [
+        "lost",
+        "new_wrong"
+      ]
+    }
+  },
+  "front": [
+    "base"
+  ],
+  "winner": "base",
+  "selected": "base",
+  "promotion": false
+}

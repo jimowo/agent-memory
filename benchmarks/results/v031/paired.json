@@ -1,0 +1,2562 @@
+[
+  {
+    "id": "lme:119",
+    "cat": "multi",
+    "risk": true,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3551,
+      "ms": 7757.11
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3551,
+      "ms": 7757.11
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3352,
+      "ms": 4993.302
+    }
+  },
+  {
+    "id": "lme:110",
+    "cat": "multi",
+    "risk": true,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2986,
+      "ms": 5920.64
+    },
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2986,
+      "ms": 5920.64
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3295,
+      "ms": 8231.4
+    }
+  },
+  {
+    "id": "lme:76",
+    "cat": "multi",
+    "risk": true,
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2616,
+      "ms": 5620.631
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2718,
+      "ms": 8272.494
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2718,
+      "ms": 8272.494
+    }
+  },
+  {
+    "id": "beam:9-multi_session_reasoning-0",
+    "cat": "multi",
+    "risk": true,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3997,
+      "ms": 9215.969
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3997,
+      "ms": 9215.969
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4111,
+      "ms": 9683.763
+    }
+  },
+  {
+    "id": "beam:11-multi_session_reasoning-0",
+    "cat": "multi",
+    "risk": true,
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2894,
+      "ms": 5206.774
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2910,
+      "ms": 6644.522
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2910,
+      "ms": 6644.522
+    }
+  },
+  {
+    "id": "beam:4-multi_session_reasoning-0",
+    "cat": "multi",
+    "risk": true,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5402,
+      "ms": 11432.504
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5402,
+      "ms": 11432.504
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5402,
+      "ms": 11432.504
+    }
+  },
+  {
+    "id": "beam:6-multi_session_reasoning-1",
+    "cat": "multi",
+    "risk": true,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4867,
+      "ms": 17421.856
+    },
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4867,
+      "ms": 17421.856
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4293,
+      "ms": 12399.886
+    }
+  },
+  {
+    "id": "beam:3-multi_session_reasoning-1",
+    "cat": "multi",
+    "risk": true,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5438,
+      "ms": 10935.275
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5438,
+      "ms": 10935.275
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5950,
+      "ms": 15837.195
+    }
+  },
+  {
+    "id": "beam:20-temporal_reasoning-1",
+    "cat": "time",
+    "risk": true,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3786,
+      "ms": 12661.482
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3786,
+      "ms": 12661.482
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5686,
+      "ms": 27845.889
+    }
+  },
+  {
+    "id": "beam:14-temporal_reasoning-0",
+    "cat": "time",
+    "risk": true,
+    "append_if_missing": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4240,
+      "ms": 7656.151
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4603,
+      "ms": 12351.679
+    },
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4603,
+      "ms": 12351.679
+    }
+  },
+  {
+    "id": "beam:13-temporal_reasoning-1",
+    "cat": "time",
+    "risk": true,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5393,
+      "ms": 12579.51
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5393,
+      "ms": 12579.51
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4938,
+      "ms": 8917.947
+    }
+  },
+  {
+    "id": "beam:6-preference_following-1",
+    "cat": "preference",
+    "risk": true,
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1948,
+      "ms": 5051.326
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2467,
+      "ms": 5627.586
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2467,
+      "ms": 5627.586
+    }
+  },
+  {
+    "id": "beam:20-preference_following-1",
+    "cat": "preference",
+    "risk": true,
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3459,
+      "ms": 7842.709
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4013,
+      "ms": 10799.395
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4013,
+      "ms": 10799.395
+    }
+  },
+  {
+    "id": "beam:6-preference_following-0",
+    "cat": "preference",
+    "risk": true,
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2420,
+      "ms": 9063.896
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2785,
+      "ms": 6897.678
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2785,
+      "ms": 6897.678
+    }
+  },
+  {
+    "id": "beam:13-preference_following-1",
+    "cat": "preference",
+    "risk": true,
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3996,
+      "ms": 18912.972
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4325,
+      "ms": 19746.083
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4325,
+      "ms": 19746.083
+    }
+  },
+  {
+    "id": "beam:12-preference_following-0",
+    "cat": "preference",
+    "risk": true,
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2857,
+      "ms": 10310.073
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2857,
+      "ms": 10310.073
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2499,
+      "ms": 10566.433
+    }
+  },
+  {
+    "id": "beam:14-preference_following-0",
+    "cat": "preference",
+    "risk": true,
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2341,
+      "ms": 12093.411
+    },
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2866,
+      "ms": 14432.957
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2866,
+      "ms": 14432.957
+    }
+  },
+  {
+    "id": "lme:167",
+    "cat": "multi",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4236,
+      "ms": 5724.783
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4236,
+      "ms": 5724.783
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4131,
+      "ms": 3700.468
+    }
+  },
+  {
+    "id": "lme:190",
+    "cat": "multi",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": false,
+      "refused": true,
+      "invalid": false,
+      "tokens": 2341,
+      "ms": 2834.728
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 0,
+      "wrong": false,
+      "refused": true,
+      "invalid": false,
+      "tokens": 2341,
+      "ms": 2834.728
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": false,
+      "refused": true,
+      "invalid": false,
+      "tokens": 2341,
+      "ms": 2834.728
+    }
+  },
+  {
+    "id": "lme:221",
+    "cat": "multi",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3711,
+      "ms": 2959.367
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3720,
+      "ms": 2895.827
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3711,
+      "ms": 2959.367
+    }
+  },
+  {
+    "id": "lme:128",
+    "cat": "multi",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3387,
+      "ms": 6554.045
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3387,
+      "ms": 6554.045
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3387,
+      "ms": 6554.045
+    }
+  },
+  {
+    "id": "lme:172",
+    "cat": "multi",
+    "risk": false,
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3295,
+      "ms": 3858.948
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3295,
+      "ms": 3858.948
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3295,
+      "ms": 3858.948
+    }
+  },
+  {
+    "id": "lme:132",
+    "cat": "multi",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2574,
+      "ms": 11429.5
+    },
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2574,
+      "ms": 11429.5
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2269,
+      "ms": 7645.644
+    }
+  },
+  {
+    "id": "lme:103",
+    "cat": "multi",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3193,
+      "ms": 3758.862
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3193,
+      "ms": 3758.862
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3933,
+      "ms": 4942.752
+    }
+  },
+  {
+    "id": "lme:271",
+    "cat": "time",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2905,
+      "ms": 4602.72
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2905,
+      "ms": 4602.72
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2912,
+      "ms": 2862.237
+    }
+  },
+  {
+    "id": "lme:280",
+    "cat": "time",
+    "risk": false,
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2427,
+      "ms": 2274.955
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2367,
+      "ms": 2575.242
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2367,
+      "ms": 2575.242
+    }
+  },
+  {
+    "id": "lme:334",
+    "cat": "time",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2698,
+      "ms": 2685.966
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3065,
+      "ms": 3700.738
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2698,
+      "ms": 2685.966
+    }
+  },
+  {
+    "id": "lme:234",
+    "cat": "time",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2927,
+      "ms": 3380.751
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3021,
+      "ms": 3753.945
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2927,
+      "ms": 3380.751
+    }
+  },
+  {
+    "id": "lme:257",
+    "cat": "time",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2499,
+      "ms": 2636.692
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2499,
+      "ms": 2636.692
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2499,
+      "ms": 2636.692
+    }
+  },
+  {
+    "id": "lme:319",
+    "cat": "time",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3255,
+      "ms": 3396.348
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3255,
+      "ms": 3396.348
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3360,
+      "ms": 3018.456
+    }
+  },
+  {
+    "id": "lme:366",
+    "cat": "time",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1329,
+      "ms": 2406.426
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1329,
+      "ms": 2406.426
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1329,
+      "ms": 2406.426
+    }
+  },
+  {
+    "id": "lme:351",
+    "cat": "time",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3844,
+      "ms": 4334.867
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3844,
+      "ms": 4334.867
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3879,
+      "ms": 4624.875
+    }
+  },
+  {
+    "id": "lme:336",
+    "cat": "time",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4282,
+      "ms": 17883.264
+    },
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4282,
+      "ms": 17883.264
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4282,
+      "ms": 17883.264
+    }
+  },
+  {
+    "id": "lme:238",
+    "cat": "time",
+    "risk": false,
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3081,
+      "ms": 3155.3
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2893,
+      "ms": 3617.204
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2893,
+      "ms": 3617.204
+    }
+  },
+  {
+    "id": "lme:139",
+    "cat": "preference",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1755,
+      "ms": 5494.454
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1755,
+      "ms": 5494.454
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1670,
+      "ms": 7458.343
+    }
+  },
+  {
+    "id": "lme:135",
+    "cat": "preference",
+    "risk": false,
+    "append_if_missing": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2088,
+      "ms": 8008.254
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1918,
+      "ms": 6161.216
+    },
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2088,
+      "ms": 8008.254
+    }
+  },
+  {
+    "id": "lme:133",
+    "cat": "preference",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1862,
+      "ms": 8821.502
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1862,
+      "ms": 8821.502
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1862,
+      "ms": 8821.502
+    }
+  },
+  {
+    "id": "lme:150",
+    "cat": "preference",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2090,
+      "ms": 6425.448
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2090,
+      "ms": 6425.448
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1755,
+      "ms": 5814.728
+    }
+  },
+  {
+    "id": "lme:144",
+    "cat": "preference",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1783,
+      "ms": 7494.836
+    },
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2136,
+      "ms": 12156.888
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2136,
+      "ms": 12156.888
+    }
+  },
+  {
+    "id": "lme:138",
+    "cat": "preference",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1683,
+      "ms": 6586.742
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1683,
+      "ms": 6586.742
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1683,
+      "ms": 6586.742
+    }
+  },
+  {
+    "id": "lme:147",
+    "cat": "preference",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1149,
+      "ms": 4993.748
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1547,
+      "ms": 6037.683
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1547,
+      "ms": 6037.683
+    }
+  },
+  {
+    "id": "lme:140",
+    "cat": "preference",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2258,
+      "ms": 9025.74
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2258,
+      "ms": 9025.74
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1669,
+      "ms": 6389.678
+    }
+  },
+  {
+    "id": "lme:162",
+    "cat": "preference",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2184,
+      "ms": 8660.017
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2184,
+      "ms": 8660.017
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1875,
+      "ms": 6812.323
+    }
+  },
+  {
+    "id": "lme:153",
+    "cat": "preference",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1677,
+      "ms": 7081.387
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1677,
+      "ms": 7081.387
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1533,
+      "ms": 7481.55
+    }
+  },
+  {
+    "id": "lme:137",
+    "cat": "preference",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2248,
+      "ms": 7687.89
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2248,
+      "ms": 7687.89
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1831,
+      "ms": 7614.569
+    }
+  },
+  {
+    "id": "lme:136",
+    "cat": "preference",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1418,
+      "ms": 4999.855
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1418,
+      "ms": 4999.855
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1418,
+      "ms": 4999.855
+    }
+  },
+  {
+    "id": "lme:134",
+    "cat": "preference",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2081,
+      "ms": 5996.005
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2081,
+      "ms": 5996.005
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2044,
+      "ms": 6933.897
+    }
+  },
+  {
+    "id": "lme:143",
+    "cat": "preference",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1511,
+      "ms": 5678.886
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2047,
+      "ms": 8274.693
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2047,
+      "ms": 8274.693
+    }
+  },
+  {
+    "id": "lme:155",
+    "cat": "preference",
+    "risk": false,
+    "append_if_missing": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1706,
+      "ms": 5508.034
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1706,
+      "ms": 5508.034
+    },
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1706,
+      "ms": 5508.034
+    }
+  },
+  {
+    "id": "lme:149",
+    "cat": "preference",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1804,
+      "ms": 7459.121
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1804,
+      "ms": 7459.121
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1788,
+      "ms": 11100.778
+    }
+  },
+  {
+    "id": "lme:156",
+    "cat": "preference",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2387,
+      "ms": 9909.922
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2387,
+      "ms": 9909.922
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1782,
+      "ms": 7001.081
+    }
+  },
+  {
+    "id": "lme:161",
+    "cat": "preference",
+    "risk": false,
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2604,
+      "ms": 7774.66
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2523,
+      "ms": 8498.07
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2604,
+      "ms": 7774.66
+    }
+  },
+  {
+    "id": "lme:142",
+    "cat": "preference",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2334,
+      "ms": 4847.77
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2334,
+      "ms": 4847.77
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1818,
+      "ms": 5159.235
+    }
+  },
+  {
+    "id": "lme:148",
+    "cat": "preference",
+    "risk": false,
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2414,
+      "ms": 6663.889
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2011,
+      "ms": 7912.1
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2414,
+      "ms": 6663.889
+    }
+  },
+  {
+    "id": "beam:7-multi_session_reasoning-0",
+    "cat": "multi",
+    "risk": false,
+    "append_if_missing": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3185,
+      "ms": 9183.177
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3185,
+      "ms": 9183.177
+    },
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3185,
+      "ms": 9183.177
+    }
+  },
+  {
+    "id": "beam:13-multi_session_reasoning-0",
+    "cat": "multi",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5046,
+      "ms": 22171.893
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5046,
+      "ms": 22171.893
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5046,
+      "ms": 22171.893
+    }
+  },
+  {
+    "id": "beam:1-multi_session_reasoning-0",
+    "cat": "multi",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 6289,
+      "ms": 6787.909
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 6289,
+      "ms": 6787.909
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 6289,
+      "ms": 6787.909
+    }
+  },
+  {
+    "id": "beam:16-multi_session_reasoning-1",
+    "cat": "multi",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3823,
+      "ms": 8838.913
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4346,
+      "ms": 16586.499
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3823,
+      "ms": 8838.913
+    }
+  },
+  {
+    "id": "beam:12-multi_session_reasoning-0",
+    "cat": "multi",
+    "risk": false,
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5121,
+      "ms": 11649.35
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5121,
+      "ms": 11649.35
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5121,
+      "ms": 11649.35
+    }
+  },
+  {
+    "id": "beam:12-temporal_reasoning-0",
+    "cat": "time",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3082,
+      "ms": 4449.162
+    },
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3082,
+      "ms": 4449.162
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3255,
+      "ms": 4234.086
+    }
+  },
+  {
+    "id": "beam:5-temporal_reasoning-0",
+    "cat": "time",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3541,
+      "ms": 2965.616
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3541,
+      "ms": 2965.616
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3541,
+      "ms": 2965.616
+    }
+  },
+  {
+    "id": "beam:4-temporal_reasoning-1",
+    "cat": "time",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 6097,
+      "ms": 7446.159
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 6696,
+      "ms": 10263.116
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 6097,
+      "ms": 7446.159
+    }
+  },
+  {
+    "id": "beam:14-temporal_reasoning-1",
+    "cat": "time",
+    "risk": false,
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 6512,
+      "ms": 23672.844
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 6512,
+      "ms": 23672.844
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 6512,
+      "ms": 23672.844
+    }
+  },
+  {
+    "id": "beam:5-temporal_reasoning-1",
+    "cat": "time",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4621,
+      "ms": 5018.854
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5057,
+      "ms": 5227.238
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4621,
+      "ms": 5018.854
+    }
+  },
+  {
+    "id": "beam:7-temporal_reasoning-1",
+    "cat": "time",
+    "risk": false,
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3392,
+      "ms": 5938.826
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5640,
+      "ms": 21335.649
+    },
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5640,
+      "ms": 21335.649
+    }
+  },
+  {
+    "id": "beam:17-temporal_reasoning-0",
+    "cat": "time",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3744,
+      "ms": 5462.563
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3744,
+      "ms": 5462.563
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3744,
+      "ms": 5462.563
+    }
+  },
+  {
+    "id": "beam:1-preference_following-1",
+    "cat": "preference",
+    "risk": false,
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2985,
+      "ms": 8866.169
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2732,
+      "ms": 9861.54
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2985,
+      "ms": 8866.169
+    }
+  },
+  {
+    "id": "beam:10-preference_following-0",
+    "cat": "preference",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2276,
+      "ms": 8049.644
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2424,
+      "ms": 8394.397
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2424,
+      "ms": 8394.397
+    }
+  },
+  {
+    "id": "beam:3-preference_following-0",
+    "cat": "preference",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 7517,
+      "ms": 17510.255
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 7517,
+      "ms": 17510.255
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 7455,
+      "ms": 16349.12
+    }
+  },
+  {
+    "id": "beam:17-preference_following-0",
+    "cat": "preference",
+    "risk": false,
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2583,
+      "ms": 8257.857
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2583,
+      "ms": 8257.857
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2583,
+      "ms": 8257.857
+    }
+  },
+  {
+    "id": "beam:12-preference_following-1",
+    "cat": "preference",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2354,
+      "ms": 7845.302
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2507,
+      "ms": 8857.212
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2507,
+      "ms": 8857.212
+    }
+  },
+  {
+    "id": "beam:2-preference_following-1",
+    "cat": "preference",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4934,
+      "ms": 4286.145
+    },
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4934,
+      "ms": 4286.145
+    },
+    "append_if_missing": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 5040,
+      "ms": 6139.896
+    }
+  },
+  {
+    "id": "beam:11-preference_following-1",
+    "cat": "preference",
+    "risk": false,
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3929,
+      "ms": 11239.161
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3530,
+      "ms": 8437.464
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3929,
+      "ms": 11239.161
+    }
+  },
+  {
+    "id": "beam:4-preference_following-0",
+    "cat": "preference",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 6317,
+      "ms": 17656.065
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 6317,
+      "ms": 17656.065
+    },
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 6317,
+      "ms": 17656.065
+    }
+  },
+  {
+    "id": "beam:14-preference_following-1",
+    "cat": "preference",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2095,
+      "ms": 6354.64
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2302,
+      "ms": 8314.052
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2302,
+      "ms": 8314.052
+    }
+  },
+  {
+    "id": "beam:5-preference_following-1",
+    "cat": "preference",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4751,
+      "ms": 7189.151
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4751,
+      "ms": 7189.151
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 4751,
+      "ms": 7189.151
+    }
+  },
+  {
+    "id": "beam:10-preference_following-1",
+    "cat": "preference",
+    "risk": false,
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3804,
+      "ms": 6808.552
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3804,
+      "ms": 6808.552
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 3517,
+      "ms": 41344.126
+    }
+  },
+  {
+    "id": "beam:16-preference_following-1",
+    "cat": "preference",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2346,
+      "ms": 8681.21
+    },
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2346,
+      "ms": 8681.21
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2346,
+      "ms": 8681.21
+    }
+  },
+  {
+    "id": "beam:8-preference_following-1",
+    "cat": "preference",
+    "risk": false,
+    "append_if_missing": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2201,
+      "ms": 4936.594
+    },
+    "preserve_confirmed_constraints": {
+      "changed": true,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1745,
+      "ms": 6762.49
+    },
+    "base": {
+      "changed": false,
+      "score": 0,
+      "wrong": true,
+      "refused": false,
+      "invalid": false,
+      "tokens": 2201,
+      "ms": 4936.594
+    }
+  },
+  {
+    "id": "beam:15-preference_following-0",
+    "cat": "preference",
+    "risk": false,
+    "preserve_confirmed_constraints": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1857,
+      "ms": 11407.863
+    },
+    "base": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1857,
+      "ms": 11407.863
+    },
+    "append_if_missing": {
+      "changed": false,
+      "score": 1,
+      "wrong": false,
+      "refused": false,
+      "invalid": false,
+      "tokens": 1857,
+      "ms": 11407.863
+    }
+  }
+]

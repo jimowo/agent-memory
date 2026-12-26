@@ -144,7 +144,18 @@ def plan(folder=ROOT, reports=rsi.OUTPUT):
                 params,
                 **{k: old[k] for k in ("code", "inputs", "protocol", "evidence")},
             )
-            trials.append(store.propose(spec, root["id"]))
+            # This is the frozen v0.30 plan, not a fresh authorization to run it.
+            existing = next(
+                (
+                    item
+                    for item in store.history(strategy=spec["strategy"])
+                    if item["parent"] == root["id"]
+                    and item["spec"] == spec
+                    and item["decision"] == "proposed"
+                ),
+                None,
+            )
+            trials.append(existing or store.propose(spec, root["id"]))
         return {
             "frozen": "d0b4933d229589596a618ee72053de705c8faaa6",
             "parent": root["id"],

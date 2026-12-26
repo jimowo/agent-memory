@@ -1,0 +1,1913 @@
+[
+  {
+    "id": 1,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3551,
+    "elapsed": 7757.11
+  },
+  {
+    "id": 2,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2986,
+    "elapsed": 5920.64
+  },
+  {
+    "id": 3,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2616,
+    "elapsed": 5620.631
+  },
+  {
+    "id": 4,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3997,
+    "elapsed": 9215.969
+  },
+  {
+    "id": 5,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2894,
+    "elapsed": 5206.774
+  },
+  {
+    "id": 6,
+    "kind": "reader",
+    "state": "done",
+    "charge": 5402,
+    "elapsed": 11432.504
+  },
+  {
+    "id": 7,
+    "kind": "reader",
+    "state": "done",
+    "charge": 4867,
+    "elapsed": 17421.856
+  },
+  {
+    "id": 8,
+    "kind": "reader",
+    "state": "done",
+    "charge": 5438,
+    "elapsed": 10935.275
+  },
+  {
+    "id": 9,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3786,
+    "elapsed": 12661.482
+  },
+  {
+    "id": 10,
+    "kind": "reader",
+    "state": "done",
+    "charge": 4240,
+    "elapsed": 7656.151
+  },
+  {
+    "id": 11,
+    "kind": "reader",
+    "state": "done",
+    "charge": 5393,
+    "elapsed": 12579.51
+  },
+  {
+    "id": 12,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1948,
+    "elapsed": 5051.326
+  },
+  {
+    "id": 13,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3459,
+    "elapsed": 7842.709
+  },
+  {
+    "id": 14,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2420,
+    "elapsed": 9063.896
+  },
+  {
+    "id": 15,
+    "kind": "judge",
+    "state": "done",
+    "charge": 401,
+    "elapsed": 747.994
+  },
+  {
+    "id": 16,
+    "kind": "judge",
+    "state": "done",
+    "charge": 285,
+    "elapsed": 1057.544
+  },
+  {
+    "id": 17,
+    "kind": "judge",
+    "state": "done",
+    "charge": 197,
+    "elapsed": 669.811
+  },
+  {
+    "id": 18,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2467,
+    "elapsed": 5627.586
+  },
+  {
+    "id": 19,
+    "kind": "judge",
+    "state": "done",
+    "charge": 275,
+    "elapsed": 680.935
+  },
+  {
+    "id": 20,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2718,
+    "elapsed": 8272.494
+  },
+  {
+    "id": 21,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2910,
+    "elapsed": 6644.522
+  },
+  {
+    "id": 22,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3295,
+    "elapsed": 8231.4
+  },
+  {
+    "id": 23,
+    "kind": "judge",
+    "state": "done",
+    "charge": 272,
+    "elapsed": 751.297
+  },
+  {
+    "id": 24,
+    "kind": "judge",
+    "state": "done",
+    "charge": 194,
+    "elapsed": 748.035
+  },
+  {
+    "id": 25,
+    "kind": "judge",
+    "state": "done",
+    "charge": 521,
+    "elapsed": 1009.609
+  },
+  {
+    "id": 26,
+    "kind": "reader",
+    "state": "done",
+    "charge": 4603,
+    "elapsed": 12351.679
+  },
+  {
+    "id": 27,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3352,
+    "elapsed": 4993.302
+  },
+  {
+    "id": 28,
+    "kind": "reader",
+    "state": "done",
+    "charge": 4013,
+    "elapsed": 10799.395
+  },
+  {
+    "id": 29,
+    "kind": "judge",
+    "state": "done",
+    "charge": 500,
+    "elapsed": 593.808
+  },
+  {
+    "id": 30,
+    "kind": "judge",
+    "state": "done",
+    "charge": 591,
+    "elapsed": 605.765
+  },
+  {
+    "id": 31,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2785,
+    "elapsed": 6897.678
+  },
+  {
+    "id": 32,
+    "kind": "reader",
+    "state": "done",
+    "charge": 4111,
+    "elapsed": 9683.763
+  },
+  {
+    "id": 33,
+    "kind": "judge",
+    "state": "done",
+    "charge": 774,
+    "elapsed": 1128.97
+  },
+  {
+    "id": 34,
+    "kind": "judge",
+    "state": "done",
+    "charge": 273,
+    "elapsed": 678.457
+  },
+  {
+    "id": 35,
+    "kind": "judge",
+    "state": "done",
+    "charge": 416,
+    "elapsed": 721.705
+  },
+  {
+    "id": 36,
+    "kind": "reader",
+    "state": "done",
+    "charge": 5950,
+    "elapsed": 15837.195
+  },
+  {
+    "id": 37,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3996,
+    "elapsed": 18912.972
+  },
+  {
+    "id": 38,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2857,
+    "elapsed": 10310.073
+  },
+  {
+    "id": 39,
+    "kind": "judge",
+    "state": "done",
+    "charge": 228,
+    "elapsed": 605.693
+  },
+  {
+    "id": 40,
+    "kind": "judge",
+    "state": "done",
+    "charge": 224,
+    "elapsed": 704.432
+  },
+  {
+    "id": 41,
+    "kind": "judge",
+    "state": "done",
+    "charge": 291,
+    "elapsed": 637.97
+  },
+  {
+    "id": 42,
+    "kind": "reader",
+    "state": "done",
+    "charge": 4938,
+    "elapsed": 8917.947
+  },
+  {
+    "id": 43,
+    "kind": "reader",
+    "state": "done",
+    "charge": 5686,
+    "elapsed": 27845.889
+  },
+  {
+    "id": 44,
+    "kind": "judge",
+    "state": "done",
+    "charge": 196,
+    "elapsed": 612.052
+  },
+  {
+    "id": 45,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2341,
+    "elapsed": 12093.411
+  },
+  {
+    "id": 46,
+    "kind": "judge",
+    "state": "done",
+    "charge": 237,
+    "elapsed": 692.754
+  },
+  {
+    "id": 47,
+    "kind": "judge",
+    "state": "done",
+    "charge": 353,
+    "elapsed": 705.647
+  },
+  {
+    "id": 48,
+    "kind": "judge",
+    "state": "done",
+    "charge": 452,
+    "elapsed": 800.62
+  },
+  {
+    "id": 49,
+    "kind": "judge",
+    "state": "done",
+    "charge": 1276,
+    "elapsed": 816.097
+  },
+  {
+    "id": 50,
+    "kind": "reader",
+    "state": "done",
+    "charge": 4293,
+    "elapsed": 12399.886
+  },
+  {
+    "id": 51,
+    "kind": "judge",
+    "state": "done",
+    "charge": 520,
+    "elapsed": 617.454
+  },
+  {
+    "id": 52,
+    "kind": "judge",
+    "state": "done",
+    "charge": 593,
+    "elapsed": 813.967
+  },
+  {
+    "id": 53,
+    "kind": "judge",
+    "state": "done",
+    "charge": 326,
+    "elapsed": 744.582
+  },
+  {
+    "id": 54,
+    "kind": "judge",
+    "state": "done",
+    "charge": 242,
+    "elapsed": 971.081
+  },
+  {
+    "id": 55,
+    "kind": "judge",
+    "state": "done",
+    "charge": 528,
+    "elapsed": 831.189
+  },
+  {
+    "id": 56,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2499,
+    "elapsed": 10566.433
+  },
+  {
+    "id": 57,
+    "kind": "judge",
+    "state": "done",
+    "charge": 609,
+    "elapsed": 553.745
+  },
+  {
+    "id": 58,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2866,
+    "elapsed": 14432.957
+  },
+  {
+    "id": 59,
+    "kind": "judge",
+    "state": "done",
+    "charge": 796,
+    "elapsed": 608.485
+  },
+  {
+    "id": 60,
+    "kind": "judge",
+    "state": "done",
+    "charge": 1095,
+    "elapsed": 1451.373
+  },
+  {
+    "id": 61,
+    "kind": "judge",
+    "state": "done",
+    "charge": 951,
+    "elapsed": 583.634
+  },
+  {
+    "id": 62,
+    "kind": "reader",
+    "state": "done",
+    "charge": 4325,
+    "elapsed": 19746.083
+  },
+  {
+    "id": 63,
+    "kind": "judge",
+    "state": "done",
+    "charge": 525,
+    "elapsed": 1008.067
+  },
+  {
+    "id": 64,
+    "kind": "judge",
+    "state": "done",
+    "charge": 578,
+    "elapsed": 1295.745
+  },
+  {
+    "id": 65,
+    "kind": "judge",
+    "state": "done",
+    "charge": 274,
+    "elapsed": 1639.208
+  },
+  {
+    "id": 66,
+    "kind": "judge",
+    "state": "done",
+    "charge": 806,
+    "elapsed": 547.423
+  },
+  {
+    "id": 67,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2341,
+    "elapsed": 2834.728
+  },
+  {
+    "id": 68,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2574,
+    "elapsed": 11429.5
+  },
+  {
+    "id": 69,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2427,
+    "elapsed": 2274.955
+  },
+  {
+    "id": 70,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2927,
+    "elapsed": 3380.751
+  },
+  {
+    "id": 71,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2499,
+    "elapsed": 2636.692
+  },
+  {
+    "id": 72,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3711,
+    "elapsed": 2959.367
+  },
+  {
+    "id": 73,
+    "kind": "reader",
+    "state": "done",
+    "charge": 4236,
+    "elapsed": 5724.783
+  },
+  {
+    "id": 74,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3387,
+    "elapsed": 6554.045
+  },
+  {
+    "id": 75,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3193,
+    "elapsed": 3758.862
+  },
+  {
+    "id": 76,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2698,
+    "elapsed": 2685.966
+  },
+  {
+    "id": 77,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1329,
+    "elapsed": 2406.426
+  },
+  {
+    "id": 78,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3255,
+    "elapsed": 3396.348
+  },
+  {
+    "id": 79,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2905,
+    "elapsed": 4602.72
+  },
+  {
+    "id": 80,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3295,
+    "elapsed": 3858.948
+  },
+  {
+    "id": 81,
+    "kind": "judge",
+    "state": "done",
+    "charge": 136,
+    "elapsed": 599.323
+  },
+  {
+    "id": 82,
+    "kind": "judge",
+    "state": "done",
+    "charge": 175,
+    "elapsed": 548.824
+  },
+  {
+    "id": 83,
+    "kind": "judge",
+    "state": "done",
+    "charge": 201,
+    "elapsed": 860.865
+  },
+  {
+    "id": 84,
+    "kind": "judge",
+    "state": "done",
+    "charge": 188,
+    "elapsed": 604.298
+  },
+  {
+    "id": 85,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3844,
+    "elapsed": 4334.867
+  },
+  {
+    "id": 86,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2367,
+    "elapsed": 2575.242
+  },
+  {
+    "id": 87,
+    "kind": "judge",
+    "state": "done",
+    "charge": 170,
+    "elapsed": 574.587
+  },
+  {
+    "id": 88,
+    "kind": "reader",
+    "state": "done",
+    "charge": 4282,
+    "elapsed": 17883.264
+  },
+  {
+    "id": 89,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3065,
+    "elapsed": 3700.738
+  },
+  {
+    "id": 90,
+    "kind": "judge",
+    "state": "done",
+    "charge": 236,
+    "elapsed": 918.309
+  },
+  {
+    "id": 91,
+    "kind": "judge",
+    "state": "done",
+    "charge": 146,
+    "elapsed": 751.069
+  },
+  {
+    "id": 92,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3081,
+    "elapsed": 3155.3
+  },
+  {
+    "id": 93,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3720,
+    "elapsed": 2895.827
+  },
+  {
+    "id": 94,
+    "kind": "judge",
+    "state": "done",
+    "charge": 199,
+    "elapsed": 1853.373
+  },
+  {
+    "id": 95,
+    "kind": "judge",
+    "state": "done",
+    "charge": 125,
+    "elapsed": 906.793
+  },
+  {
+    "id": 96,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3360,
+    "elapsed": 3018.456
+  },
+  {
+    "id": 97,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3021,
+    "elapsed": 3753.945
+  },
+  {
+    "id": 98,
+    "kind": "judge",
+    "state": "done",
+    "charge": 244,
+    "elapsed": 858.371
+  },
+  {
+    "id": 99,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1755,
+    "elapsed": 5494.454
+  },
+  {
+    "id": 100,
+    "kind": "judge",
+    "state": "done",
+    "charge": 167,
+    "elapsed": 693.267
+  },
+  {
+    "id": 101,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2912,
+    "elapsed": 2862.237
+  },
+  {
+    "id": 102,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3933,
+    "elapsed": 4942.752
+  },
+  {
+    "id": 103,
+    "kind": "judge",
+    "state": "done",
+    "charge": 230,
+    "elapsed": 619.304
+  },
+  {
+    "id": 104,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2088,
+    "elapsed": 8008.254
+  },
+  {
+    "id": 105,
+    "kind": "reader",
+    "state": "done",
+    "charge": 4131,
+    "elapsed": 3700.468
+  },
+  {
+    "id": 106,
+    "kind": "judge",
+    "state": "done",
+    "charge": 147,
+    "elapsed": 1081.611
+  },
+  {
+    "id": 107,
+    "kind": "judge",
+    "state": "done",
+    "charge": 171,
+    "elapsed": 729.888
+  },
+  {
+    "id": 108,
+    "kind": "judge",
+    "state": "done",
+    "charge": 208,
+    "elapsed": 655.205
+  },
+  {
+    "id": 109,
+    "kind": "judge",
+    "state": "done",
+    "charge": 189,
+    "elapsed": 821.024
+  },
+  {
+    "id": 110,
+    "kind": "judge",
+    "state": "done",
+    "charge": 174,
+    "elapsed": 611.674
+  },
+  {
+    "id": 111,
+    "kind": "judge",
+    "state": "done",
+    "charge": 177,
+    "elapsed": 625.605
+  },
+  {
+    "id": 112,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1862,
+    "elapsed": 8821.502
+  },
+  {
+    "id": 113,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2893,
+    "elapsed": 3617.204
+  },
+  {
+    "id": 114,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2090,
+    "elapsed": 6425.448
+  },
+  {
+    "id": 115,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3879,
+    "elapsed": 4624.875
+  },
+  {
+    "id": 116,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1683,
+    "elapsed": 6586.742
+  },
+  {
+    "id": 117,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1783,
+    "elapsed": 7494.836
+  },
+  {
+    "id": 118,
+    "kind": "judge",
+    "state": "done",
+    "charge": 234,
+    "elapsed": 676.88
+  },
+  {
+    "id": 119,
+    "kind": "judge",
+    "state": "done",
+    "charge": 193,
+    "elapsed": 650.107
+  },
+  {
+    "id": 120,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1149,
+    "elapsed": 4993.748
+  },
+  {
+    "id": 121,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2258,
+    "elapsed": 9025.74
+  },
+  {
+    "id": 122,
+    "kind": "judge",
+    "state": "done",
+    "charge": 181,
+    "elapsed": 692.054
+  },
+  {
+    "id": 123,
+    "kind": "judge",
+    "state": "done",
+    "charge": 398,
+    "elapsed": 853.177
+  },
+  {
+    "id": 124,
+    "kind": "judge",
+    "state": "done",
+    "charge": 206,
+    "elapsed": 751.186
+  },
+  {
+    "id": 125,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2184,
+    "elapsed": 8660.017
+  },
+  {
+    "id": 126,
+    "kind": "judge",
+    "state": "done",
+    "charge": 185,
+    "elapsed": 574.194
+  },
+  {
+    "id": 127,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1670,
+    "elapsed": 7458.343
+  },
+  {
+    "id": 128,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1677,
+    "elapsed": 7081.387
+  },
+  {
+    "id": 129,
+    "kind": "judge",
+    "state": "done",
+    "charge": 319,
+    "elapsed": 841.595
+  },
+  {
+    "id": 130,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2248,
+    "elapsed": 7687.89
+  },
+  {
+    "id": 131,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2269,
+    "elapsed": 7645.644
+  },
+  {
+    "id": 132,
+    "kind": "judge",
+    "state": "done",
+    "charge": 179,
+    "elapsed": 538.525
+  },
+  {
+    "id": 133,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1418,
+    "elapsed": 4999.855
+  },
+  {
+    "id": 134,
+    "kind": "judge",
+    "state": "done",
+    "charge": 326,
+    "elapsed": 624.745
+  },
+  {
+    "id": 135,
+    "kind": "judge",
+    "state": "done",
+    "charge": 514,
+    "elapsed": 604.325
+  },
+  {
+    "id": 136,
+    "kind": "judge",
+    "state": "done",
+    "charge": 482,
+    "elapsed": 690.276
+  },
+  {
+    "id": 137,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1547,
+    "elapsed": 6037.683
+  },
+  {
+    "id": 138,
+    "kind": "judge",
+    "state": "done",
+    "charge": 357,
+    "elapsed": 799.157
+  },
+  {
+    "id": 139,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1755,
+    "elapsed": 5814.728
+  },
+  {
+    "id": 140,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1918,
+    "elapsed": 6161.216
+  },
+  {
+    "id": 141,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2081,
+    "elapsed": 5996.005
+  },
+  {
+    "id": 142,
+    "kind": "judge",
+    "state": "done",
+    "charge": 602,
+    "elapsed": 861.612
+  },
+  {
+    "id": 143,
+    "kind": "judge",
+    "state": "done",
+    "charge": 490,
+    "elapsed": 606.308
+  },
+  {
+    "id": 144,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2136,
+    "elapsed": 12156.888
+  },
+  {
+    "id": 145,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1511,
+    "elapsed": 5678.886
+  },
+  {
+    "id": 146,
+    "kind": "judge",
+    "state": "done",
+    "charge": 194,
+    "elapsed": 686.886
+  },
+  {
+    "id": 147,
+    "kind": "judge",
+    "state": "done",
+    "charge": 559,
+    "elapsed": 657.705
+  },
+  {
+    "id": 148,
+    "kind": "judge",
+    "state": "done",
+    "charge": 449,
+    "elapsed": 1502.813
+  },
+  {
+    "id": 149,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1706,
+    "elapsed": 5508.034
+  },
+  {
+    "id": 150,
+    "kind": "judge",
+    "state": "done",
+    "charge": 408,
+    "elapsed": 675.557
+  },
+  {
+    "id": 151,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1669,
+    "elapsed": 6389.678
+  },
+  {
+    "id": 152,
+    "kind": "judge",
+    "state": "done",
+    "charge": 544,
+    "elapsed": 723.281
+  },
+  {
+    "id": 153,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1804,
+    "elapsed": 7459.121
+  },
+  {
+    "id": 154,
+    "kind": "judge",
+    "state": "done",
+    "charge": 487,
+    "elapsed": 706.8
+  },
+  {
+    "id": 155,
+    "kind": "judge",
+    "state": "done",
+    "charge": 296,
+    "elapsed": 763.392
+  },
+  {
+    "id": 156,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1831,
+    "elapsed": 7614.569
+  },
+  {
+    "id": 157,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1533,
+    "elapsed": 7481.55
+  },
+  {
+    "id": 158,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1875,
+    "elapsed": 6812.323
+  },
+  {
+    "id": 159,
+    "kind": "judge",
+    "state": "done",
+    "charge": 512,
+    "elapsed": 653.476
+  },
+  {
+    "id": 160,
+    "kind": "judge",
+    "state": "done",
+    "charge": 370,
+    "elapsed": 917.237
+  },
+  {
+    "id": 161,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2387,
+    "elapsed": 9909.922
+  },
+  {
+    "id": 162,
+    "kind": "judge",
+    "state": "done",
+    "charge": 262,
+    "elapsed": 1059.023
+  },
+  {
+    "id": 163,
+    "kind": "judge",
+    "state": "done",
+    "charge": 455,
+    "elapsed": 546.226
+  },
+  {
+    "id": 164,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2604,
+    "elapsed": 7774.66
+  },
+  {
+    "id": 165,
+    "kind": "judge",
+    "state": "done",
+    "charge": 437,
+    "elapsed": 604.464
+  },
+  {
+    "id": 166,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2334,
+    "elapsed": 4847.77
+  },
+  {
+    "id": 167,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2414,
+    "elapsed": 6663.889
+  },
+  {
+    "id": 168,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2044,
+    "elapsed": 6933.897
+  },
+  {
+    "id": 169,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3185,
+    "elapsed": 9183.177
+  },
+  {
+    "id": 170,
+    "kind": "judge",
+    "state": "done",
+    "charge": 404,
+    "elapsed": 614.975
+  },
+  {
+    "id": 171,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2047,
+    "elapsed": 8274.693
+  },
+  {
+    "id": 172,
+    "kind": "judge",
+    "state": "done",
+    "charge": 489,
+    "elapsed": 1830.824
+  },
+  {
+    "id": 173,
+    "kind": "judge",
+    "state": "done",
+    "charge": 472,
+    "elapsed": 704.86
+  },
+  {
+    "id": 174,
+    "kind": "reader",
+    "state": "done",
+    "charge": 5046,
+    "elapsed": 22171.893
+  },
+  {
+    "id": 175,
+    "kind": "reader",
+    "state": "done",
+    "charge": 6289,
+    "elapsed": 6787.909
+  },
+  {
+    "id": 176,
+    "kind": "judge",
+    "state": "done",
+    "charge": 447,
+    "elapsed": 829.952
+  },
+  {
+    "id": 177,
+    "kind": "judge",
+    "state": "done",
+    "charge": 488,
+    "elapsed": 628.483
+  },
+  {
+    "id": 178,
+    "kind": "judge",
+    "state": "done",
+    "charge": 470,
+    "elapsed": 675.393
+  },
+  {
+    "id": 179,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1818,
+    "elapsed": 5159.235
+  },
+  {
+    "id": 180,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1788,
+    "elapsed": 11100.778
+  },
+  {
+    "id": 181,
+    "kind": "judge",
+    "state": "done",
+    "charge": 448,
+    "elapsed": 739.341
+  },
+  {
+    "id": 182,
+    "kind": "judge",
+    "state": "done",
+    "charge": 479,
+    "elapsed": 725.875
+  },
+  {
+    "id": 183,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3823,
+    "elapsed": 8838.913
+  },
+  {
+    "id": 184,
+    "kind": "reader",
+    "state": "done",
+    "charge": 5121,
+    "elapsed": 11649.35
+  },
+  {
+    "id": 185,
+    "kind": "judge",
+    "state": "done",
+    "charge": 447,
+    "elapsed": 792.917
+  },
+  {
+    "id": 186,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3082,
+    "elapsed": 4449.162
+  },
+  {
+    "id": 187,
+    "kind": "judge",
+    "state": "done",
+    "charge": 651,
+    "elapsed": 885.159
+  },
+  {
+    "id": 188,
+    "kind": "judge",
+    "state": "done",
+    "charge": 485,
+    "elapsed": 890.003
+  },
+  {
+    "id": 189,
+    "kind": "judge",
+    "state": "done",
+    "charge": 469,
+    "elapsed": 762.927
+  },
+  {
+    "id": 190,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2011,
+    "elapsed": 7912.1
+  },
+  {
+    "id": 191,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3541,
+    "elapsed": 2965.616
+  },
+  {
+    "id": 192,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2523,
+    "elapsed": 8498.07
+  },
+  {
+    "id": 193,
+    "kind": "reader",
+    "state": "done",
+    "charge": 6097,
+    "elapsed": 7446.159
+  },
+  {
+    "id": 194,
+    "kind": "judge",
+    "state": "done",
+    "charge": 545,
+    "elapsed": 866.378
+  },
+  {
+    "id": 195,
+    "kind": "judge",
+    "state": "done",
+    "charge": 753,
+    "elapsed": 968.824
+  },
+  {
+    "id": 196,
+    "kind": "judge",
+    "state": "done",
+    "charge": 434,
+    "elapsed": 1185.516
+  },
+  {
+    "id": 197,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1782,
+    "elapsed": 7001.081
+  },
+  {
+    "id": 198,
+    "kind": "reader",
+    "state": "done",
+    "charge": 6512,
+    "elapsed": 23672.844
+  },
+  {
+    "id": 199,
+    "kind": "judge",
+    "state": "done",
+    "charge": 451,
+    "elapsed": 1016.566
+  },
+  {
+    "id": 200,
+    "kind": "judge",
+    "state": "done",
+    "charge": 137,
+    "elapsed": 935.792
+  },
+  {
+    "id": 201,
+    "kind": "reader",
+    "state": "done",
+    "charge": 4621,
+    "elapsed": 5018.854
+  },
+  {
+    "id": 202,
+    "kind": "judge",
+    "state": "done",
+    "charge": 225,
+    "elapsed": 909.257
+  },
+  {
+    "id": 203,
+    "kind": "judge",
+    "state": "done",
+    "charge": 202,
+    "elapsed": 890.207
+  },
+  {
+    "id": 204,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3392,
+    "elapsed": 5938.826
+  },
+  {
+    "id": 205,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3744,
+    "elapsed": 5462.563
+  },
+  {
+    "id": 206,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3255,
+    "elapsed": 4234.086
+  },
+  {
+    "id": 207,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2985,
+    "elapsed": 8866.169
+  },
+  {
+    "id": 208,
+    "kind": "judge",
+    "state": "done",
+    "charge": 525,
+    "elapsed": 746.583
+  },
+  {
+    "id": 209,
+    "kind": "judge",
+    "state": "done",
+    "charge": 414,
+    "elapsed": 816.561
+  },
+  {
+    "id": 210,
+    "kind": "judge",
+    "state": "done",
+    "charge": 233,
+    "elapsed": 616.058
+  },
+  {
+    "id": 211,
+    "kind": "reader",
+    "state": "done",
+    "charge": 4346,
+    "elapsed": 16586.499
+  },
+  {
+    "id": 212,
+    "kind": "judge",
+    "state": "done",
+    "charge": 289,
+    "elapsed": 708.033
+  },
+  {
+    "id": 213,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2276,
+    "elapsed": 8049.644
+  },
+  {
+    "id": 214,
+    "kind": "reader",
+    "state": "done",
+    "charge": 6696,
+    "elapsed": 10263.116
+  },
+  {
+    "id": 215,
+    "kind": "judge",
+    "state": "done",
+    "charge": 230,
+    "elapsed": 731.301
+  },
+  {
+    "id": 216,
+    "kind": "judge",
+    "state": "done",
+    "charge": 504,
+    "elapsed": 780.608
+  },
+  {
+    "id": 217,
+    "kind": "reader",
+    "state": "done",
+    "charge": 5057,
+    "elapsed": 5227.238
+  },
+  {
+    "id": 218,
+    "kind": "judge",
+    "state": "done",
+    "charge": 471,
+    "elapsed": 1811.817
+  },
+  {
+    "id": 219,
+    "kind": "judge",
+    "state": "done",
+    "charge": 514,
+    "elapsed": 764.494
+  },
+  {
+    "id": 220,
+    "kind": "reader",
+    "state": "done",
+    "charge": 7517,
+    "elapsed": 17510.255
+  },
+  {
+    "id": 221,
+    "kind": "judge",
+    "state": "done",
+    "charge": 248,
+    "elapsed": 1047.062
+  },
+  {
+    "id": 222,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2583,
+    "elapsed": 8257.857
+  },
+  {
+    "id": 223,
+    "kind": "judge",
+    "state": "done",
+    "charge": 225,
+    "elapsed": 662.922
+  },
+  {
+    "id": 224,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2354,
+    "elapsed": 7845.302
+  },
+  {
+    "id": 225,
+    "kind": "reader",
+    "state": "done",
+    "charge": 4934,
+    "elapsed": 4286.145
+  },
+  {
+    "id": 226,
+    "kind": "reader",
+    "state": "done",
+    "charge": 5640,
+    "elapsed": 21335.649
+  },
+  {
+    "id": 227,
+    "kind": "judge",
+    "state": "done",
+    "charge": 569,
+    "elapsed": 808.467
+  },
+  {
+    "id": 228,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3929,
+    "elapsed": 11239.161
+  },
+  {
+    "id": 229,
+    "kind": "reader",
+    "state": "done",
+    "charge": 6317,
+    "elapsed": 17656.065
+  },
+  {
+    "id": 230,
+    "kind": "judge",
+    "state": "done",
+    "charge": 633,
+    "elapsed": 818.645
+  },
+  {
+    "id": 231,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2732,
+    "elapsed": 9861.54
+  },
+  {
+    "id": 232,
+    "kind": "judge",
+    "state": "done",
+    "charge": 256,
+    "elapsed": 883.017
+  },
+  {
+    "id": 233,
+    "kind": "judge",
+    "state": "done",
+    "charge": 421,
+    "elapsed": 648.937
+  },
+  {
+    "id": 234,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2095,
+    "elapsed": 6354.64
+  },
+  {
+    "id": 235,
+    "kind": "reader",
+    "state": "done",
+    "charge": 5040,
+    "elapsed": 6139.896
+  },
+  {
+    "id": 236,
+    "kind": "judge",
+    "state": "done",
+    "charge": 480,
+    "elapsed": 647.822
+  },
+  {
+    "id": 237,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2424,
+    "elapsed": 8394.397
+  },
+  {
+    "id": 238,
+    "kind": "judge",
+    "state": "done",
+    "charge": 549,
+    "elapsed": 1799.359
+  },
+  {
+    "id": 239,
+    "kind": "judge",
+    "state": "done",
+    "charge": 616,
+    "elapsed": 767.547
+  },
+  {
+    "id": 240,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2507,
+    "elapsed": 8857.212
+  },
+  {
+    "id": 241,
+    "kind": "judge",
+    "state": "done",
+    "charge": 459,
+    "elapsed": 1211.216
+  },
+  {
+    "id": 242,
+    "kind": "judge",
+    "state": "done",
+    "charge": 238,
+    "elapsed": 715.374
+  },
+  {
+    "id": 243,
+    "kind": "reader",
+    "state": "done",
+    "charge": 4751,
+    "elapsed": 7189.151
+  },
+  {
+    "id": 244,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3804,
+    "elapsed": 6808.552
+  },
+  {
+    "id": 245,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2346,
+    "elapsed": 8681.21
+  },
+  {
+    "id": 246,
+    "kind": "judge",
+    "state": "done",
+    "charge": 424,
+    "elapsed": 783.716
+  },
+  {
+    "id": 247,
+    "kind": "judge",
+    "state": "done",
+    "charge": 447,
+    "elapsed": 864.385
+  },
+  {
+    "id": 248,
+    "kind": "judge",
+    "state": "done",
+    "charge": 567,
+    "elapsed": 878.353
+  },
+  {
+    "id": 249,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2302,
+    "elapsed": 8314.052
+  },
+  {
+    "id": 250,
+    "kind": "reader",
+    "state": "done",
+    "charge": 2201,
+    "elapsed": 4936.594
+  },
+  {
+    "id": 251,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3530,
+    "elapsed": 8437.464
+  },
+  {
+    "id": 252,
+    "kind": "judge",
+    "state": "done",
+    "charge": 569,
+    "elapsed": 801.8
+  },
+  {
+    "id": 253,
+    "kind": "judge",
+    "state": "done",
+    "charge": 656,
+    "elapsed": 773.594
+  },
+  {
+    "id": 254,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1857,
+    "elapsed": 11407.863
+  },
+  {
+    "id": 255,
+    "kind": "judge",
+    "state": "done",
+    "charge": 443,
+    "elapsed": 644.09
+  },
+  {
+    "id": 256,
+    "kind": "judge",
+    "state": "done",
+    "charge": 534,
+    "elapsed": 1193.482
+  },
+  {
+    "id": 257,
+    "kind": "judge",
+    "state": "done",
+    "charge": 264,
+    "elapsed": 837.935
+  },
+  {
+    "id": 258,
+    "kind": "judge",
+    "state": "done",
+    "charge": 498,
+    "elapsed": 659.131
+  },
+  {
+    "id": 259,
+    "kind": "judge",
+    "state": "done",
+    "charge": 2042,
+    "elapsed": 807.928
+  },
+  {
+    "id": 260,
+    "kind": "judge",
+    "state": "done",
+    "charge": 393,
+    "elapsed": 894.87
+  },
+  {
+    "id": 261,
+    "kind": "judge",
+    "state": "done",
+    "charge": 439,
+    "elapsed": 1817.11
+  },
+  {
+    "id": 262,
+    "kind": "reader",
+    "state": "done",
+    "charge": 3517,
+    "elapsed": 41344.126
+  },
+  {
+    "id": 263,
+    "kind": "reader",
+    "state": "done",
+    "charge": 7455,
+    "elapsed": 16349.12
+  },
+  {
+    "id": 264,
+    "kind": "reader",
+    "state": "done",
+    "charge": 1745,
+    "elapsed": 6762.49
+  },
+  {
+    "id": 265,
+    "kind": "judge",
+    "state": "done",
+    "charge": 426,
+    "elapsed": 1264.452
+  },
+  {
+    "id": 266,
+    "kind": "judge",
+    "state": "done",
+    "charge": 811,
+    "elapsed": 870.301
+  },
+  {
+    "id": 267,
+    "kind": "judge",
+    "state": "done",
+    "charge": 469,
+    "elapsed": 1889.008
+  },
+  {
+    "id": 268,
+    "kind": "judge",
+    "state": "done",
+    "charge": 535,
+    "elapsed": 2114.674
+  },
+  {
+    "id": 269,
+    "kind": "judge",
+    "state": "done",
+    "charge": 278,
+    "elapsed": 2231.157
+  },
+  {
+    "id": 270,
+    "kind": "judge",
+    "state": "done",
+    "charge": 401,
+    "elapsed": 907.011
+  },
+  {
+    "id": 271,
+    "kind": "judge",
+    "state": "done",
+    "charge": 451,
+    "elapsed": 1586.878
+  },
+  {
+    "id": 272,
+    "kind": "judge",
+    "state": "done",
+    "charge": 1443,
+    "elapsed": 2958.129
+  },
+  {
+    "id": 273,
+    "kind": "judge",
+    "state": "done",
+    "charge": 529,
+    "elapsed": 1402.712
+  }
+]
