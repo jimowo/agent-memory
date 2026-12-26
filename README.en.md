@@ -16,7 +16,7 @@
 
 ## What's new
 
-**[v0.33.0-rc.1 · Event consistency](docs/rc033.md)** The event filter recovered four prior losses but lost three gains. Only one addition survived across 620 cases. Default QA remains unchanged.
+**[v0.34.0-rc.1 · Evidence roles](docs/rc034.md)** The candidate kept two of three prior gains and recovered all four losses. It scored 506/620 but introduced one wrong answer and one invalid output. Default QA is unchanged.
 
 ## Use cases
 

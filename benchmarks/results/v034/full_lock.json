@@ -1,0 +1,55 @@
+{
+  "parent": "0ceb82df4e54151ca08874c9cb0c48056f6fa68b",
+  "locked": {
+    "benchmarks/trials031.py": "4c65199e02b3df71b3d2044cdfddf9ddf86a75f5faa7def46f3079fb4b36b09b",
+    "benchmarks/run031.py": "0f1bdea688459d4aa270e70b5b5f41b1c4541fa421ebf62a4552ee2222b99c1d",
+    "benchmarks/scheduler031.py": "597274626da2a1b73c8cd4ab63a42aa66dbf7d0bd3313fe57549f51552b78d88",
+    "benchmarks/protocol031.md": "84a976abe9839f9cbfcc72ac094f833fd163ad7a3be27f71a176b8591592ad7d",
+    "memo_field/liteftp.py": "aa3064dff9a0aebb6841c6d78da323e4b32d3ba9ee37f4edb591fb4a8a152b92",
+    "memo_field/ars.py": "c5e8c9113a5f62caa291b7604a245ce78c21575104dfb959b0a61042ac9e1979",
+    "memo_field/closerouter.py": "b86a70460c36abc1119150048ad68be763ab8a261bdddf87e4e68de6f9ed59fc",
+    "benchmarks/results/v033/full.json": "0aec56cb361414a489fde17c35ac40983763cea02bdf0a4e479e4f76610b4b06",
+    "benchmarks/run033.py": "7200fdf009628f27c1e3591a218f33082650266ce1eae20caefd5ab758a8a786",
+    "benchmarks/event033.py": "20356a520a2fd89527e7aa1c8d8227e578c2e11abdec5bef499ae7b693a463e6",
+    "benchmarks/worktree032.py": "369791d0763f59bb65a37db336be916845422bfd078eff03fcdef0f6fc611da4",
+    "benchmarks/run032.py": "706d9e0c994a080043aef9d3f7c65d1ffe5e53a5e17366753a72227f25a2a291",
+    "benchmarks/results/v032/freeze.json": "36d6496bc368aaaff19b67b6dfa0c4117011f25e9d5c560cd9215e8e0c2dacf4",
+    "benchmarks/results/v032/full.json": "9a27b52fc10d62d9d3dde6fdd8ee35482f379a21c91274f826bceb9e9baeed8b",
+    "benchmarks/results/v032/candidate.patch": "89dea4b86bd135ec6447619390a79628dfa736045b2a6019a4ac69aa9320dbc9"
+  },
+  "issues": [
+    {
+      "id": "beam:20-temporal_reasoning-1",
+      "side": "lost"
+    },
+    {
+      "id": "beam:3-multi_session_reasoning-1",
+      "side": "lost"
+    },
+    {
+      "id": "beam:4-temporal_reasoning-1",
+      "side": "lost"
+    },
+    {
+      "id": "beam:9-multi_session_reasoning-0",
+      "side": "lost"
+    },
+    {
+      "id": "lme:500",
+      "side": "gained"
+    },
+    {
+      "id": "beam:2-multi_session_reasoning-1",
+      "side": "gained"
+    },
+    {
+      "id": "beam:9-temporal_reasoning-0",
+      "side": "gained"
+    }
+  ],
+  "patch": "326f1da09e988e54029b55bb0174cab2cd62fc37d4d87c451c4ae7818bdd6c09",
+  "protocol": "916ed64d187e6359595471d1973517c4bf77279f5c22a0d63c657f2d66cc159e",
+  "adapter": "3ad89164532c54a3d904a200465093b31a55d87995562b25c24f2c18192b9f74",
+  "runner": "b2d53ffc1c8b9ebfc91c171980503d87fa6b9298f82b1606fe4410331cb5064b",
+  "sample": "9cf3a136542f4c4e4ce8e1b36925458a2f34c0e1a28b0225bace8bbec6c60fdf"
+}
