@@ -55,6 +55,26 @@ def resolve(field, root, at, budget):
     return {"hits": hits, "packages": sorted(seen), "unresolved": sorted(issues)}
 
 
+def render(snapshot):
+    """Use one consistent snapshot. Never emit partial pins."""
+    if snapshot["unresolved"]:
+        raise ValueError(
+            "unresolved dependencies: " + ", ".join(snapshot["unresolved"])
+        )
+    versions = {}
+    for row in snapshot["hits"]:
+        name, _, value = row["body"].partition(" ")
+        if value.startswith("version is "):
+            versions[canonical(name)] = value.removeprefix("version is ")
+    if sorted(versions) != snapshot["packages"]:
+        raise ValueError("incomplete version coverage")
+    pins = [f"{k}=={versions[k]}" for k in sorted(versions)]
+    return {
+        "pins": validate_lock(json.dumps(pins), False),
+        "evidence": [r["id"] for r in snapshot["hits"]],
+    }
+
+
 def unique(pairs):
     if len(dict(pairs)) != len(pairs):
         raise ValueError("duplicate JSON key")

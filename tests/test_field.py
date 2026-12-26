@@ -302,5 +302,5 @@ class Tests(unittest.TestCase):
         out = subprocess.check_output([sys.executable,str(Path(__file__).resolve().parents[1] / "memo_field.py"),
                                       "--db",":memory:","mcp"],input=payload,encoding="utf8")
         rows = [json.loads(x)["result"] for x in out.splitlines()]
-        self.assertEqual(len(rows[1]["tools"]),13)
+        self.assertEqual(len(rows[1]["tools"]),15)
         self.assertEqual(json.loads(rows[-1]["content"][0]["text"])["hits"][0]["body"],"昇腾")

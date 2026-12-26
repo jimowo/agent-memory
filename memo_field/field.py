@@ -245,6 +245,20 @@ class Field:
             self.db.execute("BEGIN")
             return resolve(self,root,timestamp(as_of or None),budget)
 
+    def render_lock(self, root: str, budget: int = 128, as_of: str = ""):
+        """Render sorted exact pins from recorded dependencies, rejecting unresolved packages."""
+        from .dependencies import render
+        return render(self.dependencies(root,budget,as_of))
+
+    def review_answer(self, question: str, draft: str, mode: str = "entity_alias", missing_only: bool = True,
+                      as_of: str = "", kind: str = ""):
+        """Check a short draft against five hits. A triggered check sends them to the QA model."""
+        from .review import check_answer
+        if mode not in ("graph","atomic","entity","entity_alias") or len(draft)>4000 or len(question)>16000:
+            raise ValueError("invalid mode or input length")
+        hits = self.recall(question,mode=mode,as_of=as_of,kind=kind)["hits"]
+        return check_answer(self,question,draft,hits,missing_only)
+
     def validate_lock(self, raw: str, repair: bool = True):
         """Validate exact package pins and optionally unwrap a single JSON envelope."""
         from .dependencies import validate_lock
@@ -252,8 +266,8 @@ class Field:
 
     def recall(self, query: str, limit: int = 5, as_of: str = "", kind: str = "", mode: str = "graph",
                half_life_days: int = 0):
-        """Search graph (default), typed (two steps), ppr, atomic, enriched, field, vector, hybrid or classic."""
-        if mode not in ("classic","hybrid","graph","field","vector","enriched","typed","ppr","atomic") or half_life_days<0:
+        """Search graph (default), typed (two steps), ppr, atomic, entity, entity_alias, enriched, field, vector, hybrid or classic."""
+        if mode not in ("classic","hybrid","graph","field","vector","enriched","typed","ppr","atomic","entity","entity_alias") or half_life_days<0:
             raise ValueError("invalid mode or half life")
         tokens = terms(query, True)
         if not 1 <= limit <= 50 or not 1 <= len(tokens) <= 64:
@@ -271,7 +285,7 @@ class Field:
                 exact = self._rank("idx",focus,at,kind,size)
                 stem = self._rank("stems",expanded,at,kind,size) if expanded else []
                 hits = fuse(exact,stem,focus,lambda row:self._adjacent(row,at,kind))
-                if mode in ("graph","field","vector","enriched","typed","ppr","atomic"):
+                if mode in ("graph","field","vector","enriched","typed","ppr","atomic","entity","entity_alias"):
                     related = graph.concepts(focus)
                     if related:
                         hits = graph.blend(hits,self._rank("stems",related,at,kind,size),focus)
@@ -293,9 +307,9 @@ class Field:
                     if mode in ("typed","ppr"):
                         from .pagerank import rank
                         hits = rank(self,hits,query,at,kind,mode)
-                    if mode=="atomic":
+                    if mode in ("atomic","entity","entity_alias"):
                         from .atomic import rank
-                        hits = rank(self,hits,query,at,kind,limit)
+                        hits = rank(self,hits,query,at,kind,limit,mode!="atomic",mode=="entity_alias")
                 hits = hits[:limit]
             db.execute("INSERT INTO calls VALUES(?,?,?,?,?)",(call,*self.scope,now,at))
             db.executemany("INSERT INTO hits(call,mid,score,via) VALUES(?,?,?,?)",

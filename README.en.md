@@ -16,9 +16,9 @@
 
 ## What's new
 
-**[v0.24.0-rc.1 · Long passages and dependency retrieval](docs/rc024.md)** On the same samples as v0.23, HotpotQA top-five support coverage rose from 76% to **93%** and exact match from 67% to **72%**. Dependency retrieval and lockfile format repair raised successful tasks from 19 to **28 of 34**.
+**[v0.25.0-rc.1 · Deterministic lockfiles and entity resolution](docs/rc025.md)** Local rendering passed **34/34** lockfile tasks without model calls, recovering all six failures. Preserving unique aliases raised top-five support coverage on the same HotpotQA sample from 93% to **96%**. Exact match held at **72/100**.
 
-> This ablation reused the v0.23 set. The combined configuration raised the evidence cap from 15 to 128 records. Retrieval alone succeeded on 23 tasks at the original cap. Default Graph and full QA are unchanged.
+> These are development-set ablations. Broad answer review reduced exact match to 71/100, so review remains opt-in. Default Graph and full QA are unchanged.
 
 ## Use cases
 

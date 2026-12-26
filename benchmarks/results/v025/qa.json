@@ -1,0 +1,241 @@
+{
+  "n": 100,
+  "totals": {
+    "baseline": {
+      "win": 72,
+      "f1": 83.60671,
+      "all": 93,
+      "calls": 100,
+      "changed": 0,
+      "retrieval_changed": 0,
+      "empty": 2,
+      "prompt_tokens": 79458,
+      "completion_tokens": 26428,
+      "total_tokens": 105886,
+      "unknown": 0,
+      "won_with_all": 68
+    },
+    "review": {
+      "win": 71,
+      "f1": 83.54005,
+      "all": 93,
+      "calls": 162,
+      "changed": 3,
+      "retrieval_changed": 0,
+      "empty": 2,
+      "prompt_tokens": 135469,
+      "completion_tokens": 65795,
+      "total_tokens": 201264,
+      "unknown": 0,
+      "won_with_all": 67
+    },
+    "entity": {
+      "win": 70,
+      "f1": 82.10671,
+      "all": 93,
+      "calls": 100,
+      "changed": 0,
+      "retrieval_changed": 14,
+      "empty": 2,
+      "prompt_tokens": 80020,
+      "completion_tokens": 26536,
+      "total_tokens": 106556,
+      "unknown": 0,
+      "won_with_all": 68
+    },
+    "combined": {
+      "win": 69,
+      "f1": 82.04005,
+      "all": 93,
+      "calls": 163,
+      "changed": 3,
+      "retrieval_changed": 14,
+      "empty": 2,
+      "prompt_tokens": 137442,
+      "completion_tokens": 65963,
+      "total_tokens": 203405,
+      "unknown": 0,
+      "won_with_all": 67
+    },
+    "alias": {
+      "win": 72,
+      "f1": 83.60671,
+      "all": 96,
+      "calls": 100,
+      "changed": 0,
+      "retrieval_changed": 9,
+      "empty": 2,
+      "prompt_tokens": 79914,
+      "completion_tokens": 26059,
+      "total_tokens": 105973,
+      "unknown": 0,
+      "won_with_all": 71
+    },
+    "guarded": {
+      "win": 72,
+      "f1": 83.60671,
+      "all": 96,
+      "calls": 103,
+      "changed": 0,
+      "retrieval_changed": 9,
+      "empty": 2,
+      "prompt_tokens": 82341,
+      "completion_tokens": 27953,
+      "total_tokens": 110294,
+      "unknown": 0,
+      "won_with_all": 71
+    }
+  },
+  "paired": {
+    "baseline->review": {
+      "gain": [
+        "5ae33c4d5542992f92d82262"
+      ],
+      "loss": [
+        "5a828c8355429966c78a6a50",
+        "5ac3165c5542995ef918c10a"
+      ],
+      "new_coverage": 0,
+      "converted": 0
+    },
+    "baseline->entity": {
+      "gain": [],
+      "loss": [
+        "5adddccd5542997dc7907069",
+        "5ab96ab755429970cfb8eacd"
+      ],
+      "new_coverage": 3,
+      "converted": 0
+    },
+    "baseline->combined": {
+      "gain": [
+        "5ae33c4d5542992f92d82262"
+      ],
+      "loss": [
+        "5adddccd5542997dc7907069",
+        "5a828c8355429966c78a6a50",
+        "5ab96ab755429970cfb8eacd",
+        "5ac3165c5542995ef918c10a"
+      ],
+      "new_coverage": 3,
+      "converted": 0
+    },
+    "baseline->alias": {
+      "gain": [],
+      "loss": [],
+      "new_coverage": 3,
+      "converted": 0
+    },
+    "baseline->guarded": {
+      "gain": [],
+      "loss": [],
+      "new_coverage": 3,
+      "converted": 0
+    },
+    "review->entity": {
+      "gain": [
+        "5a828c8355429966c78a6a50",
+        "5ac3165c5542995ef918c10a"
+      ],
+      "loss": [
+        "5adddccd5542997dc7907069",
+        "5ab96ab755429970cfb8eacd",
+        "5ae33c4d5542992f92d82262"
+      ],
+      "new_coverage": 3,
+      "converted": 0
+    },
+    "review->combined": {
+      "gain": [],
+      "loss": [
+        "5adddccd5542997dc7907069",
+        "5ab96ab755429970cfb8eacd"
+      ],
+      "new_coverage": 3,
+      "converted": 0
+    },
+    "review->alias": {
+      "gain": [
+        "5a828c8355429966c78a6a50",
+        "5ac3165c5542995ef918c10a"
+      ],
+      "loss": [
+        "5ae33c4d5542992f92d82262"
+      ],
+      "new_coverage": 3,
+      "converted": 0
+    },
+    "review->guarded": {
+      "gain": [
+        "5a828c8355429966c78a6a50",
+        "5ac3165c5542995ef918c10a"
+      ],
+      "loss": [
+        "5ae33c4d5542992f92d82262"
+      ],
+      "new_coverage": 3,
+      "converted": 0
+    },
+    "entity->combined": {
+      "gain": [
+        "5ae33c4d5542992f92d82262"
+      ],
+      "loss": [
+        "5a828c8355429966c78a6a50",
+        "5ac3165c5542995ef918c10a"
+      ],
+      "new_coverage": 0,
+      "converted": 0
+    },
+    "entity->alias": {
+      "gain": [
+        "5adddccd5542997dc7907069",
+        "5ab96ab755429970cfb8eacd"
+      ],
+      "loss": [],
+      "new_coverage": 3,
+      "converted": 2
+    },
+    "entity->guarded": {
+      "gain": [
+        "5adddccd5542997dc7907069",
+        "5ab96ab755429970cfb8eacd"
+      ],
+      "loss": [],
+      "new_coverage": 3,
+      "converted": 2
+    },
+    "combined->alias": {
+      "gain": [
+        "5adddccd5542997dc7907069",
+        "5a828c8355429966c78a6a50",
+        "5ab96ab755429970cfb8eacd",
+        "5ac3165c5542995ef918c10a"
+      ],
+      "loss": [
+        "5ae33c4d5542992f92d82262"
+      ],
+      "new_coverage": 3,
+      "converted": 2
+    },
+    "combined->guarded": {
+      "gain": [
+        "5adddccd5542997dc7907069",
+        "5a828c8355429966c78a6a50",
+        "5ab96ab755429970cfb8eacd",
+        "5ac3165c5542995ef918c10a"
+      ],
+      "loss": [
+        "5ae33c4d5542992f92d82262"
+      ],
+      "new_coverage": 3,
+      "converted": 2
+    },
+    "alias->guarded": {
+      "gain": [],
+      "loss": [],
+      "new_coverage": 0,
+      "converted": 0
+    }
+  }
+}

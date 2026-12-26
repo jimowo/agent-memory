@@ -1,0 +1,40 @@
+{
+  "n": 34,
+  "totals": {
+    "baseline": {
+      "all": 34,
+      "win": 28,
+      "exact": 28,
+      "total_tokens": 55957,
+      "prompt_tokens": 17736,
+      "completion_tokens": 38221,
+      "calls": 68,
+      "won_with_all": 28
+    },
+    "render": {
+      "all": 34,
+      "win": 34,
+      "exact": 34,
+      "calls": 0,
+      "total_tokens": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "won_with_all": 34
+    }
+  },
+  "paired": {
+    "baseline->render": {
+      "gain": [
+        "compare_langchain-core",
+        "compare_langgraph-checkpoint",
+        "compare_langsmith",
+        "compare_mem0ai",
+        "compare_openai",
+        "compare_pydantic"
+      ],
+      "loss": [],
+      "new_coverage": 0,
+      "converted": 0
+    }
+  }
+}
