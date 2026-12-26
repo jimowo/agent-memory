@@ -16,7 +16,14 @@
 
 ## What's new
 
-**[v0.35.0-rc.1 · Contradiction detection](docs/rc035.md)** The candidate recovered two replay cases but lost one held-out case. Default QA remains unchanged.
+**[v1.0.0-rc.1 · Local memory release candidate](docs/rc100.md)** Explicit offline mode, whole-database snapshots and verified restore. The upgrade checks cover v0.14 and v0.35 fixtures and preserve the 16 MCP tool schemas from v0.35. All 24 controlled bilingual engineering tasks passed. Remote QA and RSI experiments are reported separately.
+
+```bash
+python -m memo_field --offline --db project.sqlite mcp
+python -m memo_field.snapshot backup project.sqlite project-backup.sqlite
+```
+
+Snapshots contain all users and spaces. Save the printed SHA-256 digest separately. Restore to a new file with `python -m memo_field.snapshot restore project-backup.sqlite restored.sqlite --sha256 DIGEST`. Offline mode blocks model QA and uses Graph for enriched retrieval.
 
 ## Use cases
 

@@ -143,7 +143,9 @@ def offline(text, previous, tokenize):
     return dict(facts=facts,keys=keys,summary=summary[:320])
 
 
-def prepare(text, prev, day, method, tokenize):
+def prepare(text, prev, day, method, tokenize, *, local_only=False):
+    if local_only and method == "llm":
+        raise ValueError("offline mode: use rules enrichment")
     if method=="rules":
         data = offline(text,prev,tokenize)
     elif method=="llm":
@@ -156,7 +158,7 @@ def prepare(text, prev, day, method, tokenize):
     data["method"] = method
     if method=="llm":
         data["writer"] = model_name("WRITE")
-    vector = embed(text+"\n"+expanded) if model_name("EMBED") else None
+    vector = embed(text+"\n"+expanded) if not local_only and model_name("EMBED") else None
     return json.dumps(data,ensure_ascii=False), " ".join(tokenize(expanded)), json.dumps(vector) if vector else None
 
 

@@ -12,6 +12,7 @@ def main():
     sys.stdin.reconfigure(encoding="utf-8")
     sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description="memo-field · 记忆场")
+    parser.add_argument("--offline",action="store_true",help="disable remote model calls")
     parser.add_argument("--db",default="memo.sqlite")
     parser.add_argument("--user",default="local")
     parser.add_argument("--space",default="default")
@@ -21,7 +22,7 @@ def main():
     if opts.command == "tools":
         print(json.dumps([schema(n) for n in TOOLS],indent=2))
         sys.exit()
-    field = Field(opts.db,opts.user,opts.space)
+    field = Field(opts.db,opts.user,opts.space,offline=opts.offline)
     try:
         if opts.command == "mcp":
             serve(field)

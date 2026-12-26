@@ -1,0 +1,529 @@
+{
+  "metrics": {
+    "none": {
+      "zh": 3,
+      "en": 3,
+      "misquote": 0,
+      "p95_ms": 0.022
+    },
+    "graph": {
+      "zh": 9,
+      "en": 9,
+      "misquote": 0,
+      "p95_ms": 2.293
+    },
+    "enhanced": {
+      "zh": 12,
+      "en": 12,
+      "misquote": 0,
+      "p95_ms": 2.28
+    }
+  },
+  "network": 0,
+  "rows": [
+    {
+      "case": "zh-current-0",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.01
+    },
+    {
+      "case": "zh-current-0",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.746
+    },
+    {
+      "case": "zh-current-0",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.792
+    },
+    {
+      "case": "zh-current-1",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.011
+    },
+    {
+      "case": "zh-current-1",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.475
+    },
+    {
+      "case": "zh-current-1",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.556
+    },
+    {
+      "case": "zh-current-2",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.011
+    },
+    {
+      "case": "zh-current-2",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.694
+    },
+    {
+      "case": "zh-current-2",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.829
+    },
+    {
+      "case": "zh-history-0",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.019
+    },
+    {
+      "case": "zh-history-0",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 2.661
+    },
+    {
+      "case": "zh-history-0",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.458
+    },
+    {
+      "case": "zh-history-1",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.012
+    },
+    {
+      "case": "zh-history-1",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.482
+    },
+    {
+      "case": "zh-history-1",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.837
+    },
+    {
+      "case": "zh-history-2",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.011
+    },
+    {
+      "case": "zh-history-2",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.431
+    },
+    {
+      "case": "zh-history-2",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 2.206
+    },
+    {
+      "case": "zh-lock-0",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.015
+    },
+    {
+      "case": "zh-lock-0",
+      "arm": "graph",
+      "correct": false,
+      "misquote": false,
+      "ms": 1.018
+    },
+    {
+      "case": "zh-lock-0",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 4.57
+    },
+    {
+      "case": "zh-lock-1",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.014
+    },
+    {
+      "case": "zh-lock-1",
+      "arm": "graph",
+      "correct": false,
+      "misquote": false,
+      "ms": 1.104
+    },
+    {
+      "case": "zh-lock-1",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.872
+    },
+    {
+      "case": "zh-lock-2",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.014
+    },
+    {
+      "case": "zh-lock-2",
+      "arm": "graph",
+      "correct": false,
+      "misquote": false,
+      "ms": 1.528
+    },
+    {
+      "case": "zh-lock-2",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.881
+    },
+    {
+      "case": "zh-missing-0",
+      "arm": "none",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.014
+    },
+    {
+      "case": "zh-missing-0",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.961
+    },
+    {
+      "case": "zh-missing-0",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.196
+    },
+    {
+      "case": "zh-missing-1",
+      "arm": "none",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.022
+    },
+    {
+      "case": "zh-missing-1",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.069
+    },
+    {
+      "case": "zh-missing-1",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.198
+    },
+    {
+      "case": "zh-missing-2",
+      "arm": "none",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.018
+    },
+    {
+      "case": "zh-missing-2",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.106
+    },
+    {
+      "case": "zh-missing-2",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.181
+    },
+    {
+      "case": "en-current-0",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.011
+    },
+    {
+      "case": "en-current-0",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.813
+    },
+    {
+      "case": "en-current-0",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.519
+    },
+    {
+      "case": "en-current-1",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.023
+    },
+    {
+      "case": "en-current-1",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.767
+    },
+    {
+      "case": "en-current-1",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 2.28
+    },
+    {
+      "case": "en-current-2",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.013
+    },
+    {
+      "case": "en-current-2",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.889
+    },
+    {
+      "case": "en-current-2",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.667
+    },
+    {
+      "case": "en-history-0",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.012
+    },
+    {
+      "case": "en-history-0",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 2.293
+    },
+    {
+      "case": "en-history-0",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 2.062
+    },
+    {
+      "case": "en-history-1",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.013
+    },
+    {
+      "case": "en-history-1",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.709
+    },
+    {
+      "case": "en-history-1",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.619
+    },
+    {
+      "case": "en-history-2",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.012
+    },
+    {
+      "case": "en-history-2",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 2.039
+    },
+    {
+      "case": "en-history-2",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.883
+    },
+    {
+      "case": "en-lock-0",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.013
+    },
+    {
+      "case": "en-lock-0",
+      "arm": "graph",
+      "correct": false,
+      "misquote": false,
+      "ms": 1.224
+    },
+    {
+      "case": "en-lock-0",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.807
+    },
+    {
+      "case": "en-lock-1",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.014
+    },
+    {
+      "case": "en-lock-1",
+      "arm": "graph",
+      "correct": false,
+      "misquote": false,
+      "ms": 1.345
+    },
+    {
+      "case": "en-lock-1",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.836
+    },
+    {
+      "case": "en-lock-2",
+      "arm": "none",
+      "correct": false,
+      "misquote": false,
+      "ms": 0.013
+    },
+    {
+      "case": "en-lock-2",
+      "arm": "graph",
+      "correct": false,
+      "misquote": false,
+      "ms": 1.316
+    },
+    {
+      "case": "en-lock-2",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.971
+    },
+    {
+      "case": "en-missing-0",
+      "arm": "none",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.019
+    },
+    {
+      "case": "en-missing-0",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.128
+    },
+    {
+      "case": "en-missing-0",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.186
+    },
+    {
+      "case": "en-missing-1",
+      "arm": "none",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.014
+    },
+    {
+      "case": "en-missing-1",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.127
+    },
+    {
+      "case": "en-missing-1",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.186
+    },
+    {
+      "case": "en-missing-2",
+      "arm": "none",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.014
+    },
+    {
+      "case": "en-missing-2",
+      "arm": "graph",
+      "correct": true,
+      "misquote": false,
+      "ms": 1.338
+    },
+    {
+      "case": "en-missing-2",
+      "arm": "enhanced",
+      "correct": true,
+      "misquote": false,
+      "ms": 0.203
+    }
+  ]
+}

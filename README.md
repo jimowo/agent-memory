@@ -16,7 +16,14 @@
 
 ## 最新进展
 
-**[v0.35.0-rc.1 · 冲突事实检测](docs/rc035.md)**　反例回放多答对 2 题，留出题丢失 1 题，双向补检未晋级。
+**[v1.0.0-rc.1 · 本地记忆服务发布候选](docs/rc100.md)**　新增显式离线模式、整库备份和校验恢复。支持从 v0.14 与 v0.35 样例库迁移，保留 16 个 MCP 工具定义。中英文工程集成验收通过 24/24。远程问答与 RSI 实验结果单独报告。
+
+```bash
+python -m memo_field --offline --db project.sqlite mcp
+python -m memo_field.snapshot backup project.sqlite project-backup.sqlite
+```
+
+备份包含所有用户及空间。保存输出中的 SHA-256，按[恢复与回滚说明](docs/rc100.md#restore)恢复到新文件。
 
 ## 适用场景
 

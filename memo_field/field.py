@@ -57,7 +57,10 @@ CREATE INDEX IF NOT EXISTS by_memory ON hits(mid);
 
 
 class Field:
-    def __init__(self, path, user, space, *, model_post=None, rank_policy=None, apply_ranking=False):
+    def __init__(self, path, user, space, *, model_post=None, rank_policy=None, apply_ranking=False, offline=False):
+        if type(offline) is not bool:
+            raise ValueError("offline must be boolean")
+        self.offline = offline
         if type(apply_ranking) is not bool or (apply_ranking and rank_policy is None):
             raise ValueError("apply_ranking requires a policy")
         self.rank_policy = rank_policy
@@ -121,7 +124,7 @@ class Field:
         reference = date.fromisoformat(reference_date or timestamp()[:10]).isoformat()
         if enrich:
             context,prev = self._previous(session,kind,key=key)
-            prepared = enrichment.prepare(text,prev,reference,enrich,terms)
+            prepared = enrichment.prepare(text,prev,reference,enrich,terms,local_only=self.offline)
         with self.db as db:
             db.execute("BEGIN IMMEDIATE")
             now = timestamp()
@@ -181,7 +184,7 @@ class Field:
         if rebuild:
             day = self.db.execute("SELECT reference FROM events WHERE mid=?",(mid,)).fetchone()[0]
             context,prev = self._previous(m["session"],m["kind"],mid)
-            data = enrichment.prepare(m["body"],prev,day,rebuild,terms)
+            data = enrichment.prepare(m["body"],prev,day,rebuild,terms,local_only=self.offline)
             with self.db as db:
                 db.execute("BEGIN IMMEDIATE")
                 if self._get(mid)["status"]!="active" or self._previous(m["session"],m["kind"],mid)[0]!=context:
@@ -267,6 +270,8 @@ class Field:
     def review_answer(self, question: str, draft: str, mode: str = "entity_alias", missing_only: bool = True,
                       as_of: str = "", kind: str = ""):
         """Check a short draft against five hits. A triggered check sends them to the QA model."""
+        if self.offline:
+            raise ValueError("offline mode: use recall instead of review_answer")
         from .review import check_answer
         if mode not in ("graph","atomic","entity","entity_alias") or len(draft)>4000 or len(question)>16000:
             raise ValueError("invalid mode or input length")
@@ -283,6 +288,9 @@ class Field:
         """Search graph (default), typed (two steps), ppr, atomic, entity, entity_alias, enriched, field, vector, hybrid or classic."""
         if mode not in ("classic","hybrid","graph","field","vector","enriched","typed","ppr","atomic","entity","entity_alias") or half_life_days<0:
             raise ValueError("invalid mode or half life")
+        fallback = self.offline and mode == "enriched"
+        if fallback:
+            mode = "graph"
         tokens = terms(query, True)
         if not 1 <= limit <= 50 or not 1 <= len(tokens) <= 64:
             raise ValueError("require 1-64 query terms and limit 1-50")
@@ -330,11 +338,15 @@ class Field:
                            [(call,h["id"],h["score"],json.dumps(h.get("via",[]))) for h in hits])
             db.executemany("INSERT INTO path_nodes VALUES(?,?,?)",
                            [(node,call,h["id"]) for h in hits for node in h.get("via_ids",[])])
+        if fallback:
+            return {"call_id":call,"hits":hits,"fallback":"graph"}
         return {"call_id":call,"hits":hits}
 
     def ask(self, question: str, question_date: str = "", as_of: str = "", kind: str = "",
             max_requests: int = 64, debug: bool = False, recover: bool = False, fusion: str = "protected", diversify: bool = False, events: str = "off", facts: str = "off", track: bool = False):
         """Answer from visible memories via Graph, dense retrieval, ARS and liteFTP. Enable recover for a quoted evidence check. Remote models may read visible history. Set track to persist ID-only QA provenance."""
+        if self.offline:
+            raise ValueError("offline mode: use recall instead of ask")
         from .qa import ask
         at = timestamp(as_of) if as_of else timestamp()
         return ask(self, question, question_date or at[:10], at, kind, max_requests, debug, recover, fusion, diversify, events, facts, track)
