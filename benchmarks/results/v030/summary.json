@@ -1,0 +1,62 @@
+{
+  "frozen": "d0b4933d229589596a618ee72053de705c8faaa6",
+  "parent": "d71a3f5f0fe1fc714c2c61a71752817eea02c95fd493c8ceef0a82ca490e840c",
+  "source": "acfcd6fde6852c15ccd76696fa4823f46f4e39431b7ccff703d3b5a0703c59ed",
+  "rejected": [
+    {
+      "id": "2a2ef5f5be2d6a0098b6f29fe57c711dee1383620f9c82a53d86e27d286b14cb",
+      "parent": "43b1a73d22cecf37d77e57330de6db710175ff5a1e60cdcacf3fdb7734bec8d8",
+      "decision": "blocked_duplicate"
+    },
+    {
+      "id": "b5623d837625a080a597dae2fc5dbe6697b07ceeaae8a5c55cd55e4c6af4bbf2",
+      "parent": "34823b357d7e9a8bfe273cfc7bc788ae172b30363ab5bf77dd6844f2ef05136b",
+      "decision": "blocked_duplicate"
+    },
+    {
+      "id": "36ecab1fe8420b24c5f475a252f02efe4295c73d6f14152891ab2e1a57f3d44f",
+      "parent": "03ddfc6e7385da267bd23bf0c8ba65ab3b90ac8dd5047301e8e9c148ae9e0b6b",
+      "decision": "blocked_duplicate"
+    },
+    {
+      "id": "7cec919a73462bc9006e5d81d98b0759b9a496cdb14c7791a680851a2564b75a",
+      "parent": "d71a3f5f0fe1fc714c2c61a71752817eea02c95fd493c8ceef0a82ca490e840c",
+      "decision": "blocked_duplicate"
+    }
+  ],
+  "next": [
+    {
+      "id": "ee7748b2a2e9890a8f9257c974fa87bcfb2681e7569ecf7967154c1701f3e04a",
+      "action": "append_if_missing",
+      "decision": "proposed"
+    },
+    {
+      "id": "4eff07aac8f9f02a9cba9adb3e22ef207647b634c96a39e79a0c62a0dccff9cc",
+      "action": "preserve_confirmed_constraints",
+      "decision": "proposed"
+    }
+  ],
+  "losses": [
+    "beam:11-multi_session_reasoning-0",
+    "beam:14-preference_following-0",
+    "beam:20-preference_following-1",
+    "beam:20-temporal_reasoning-1",
+    "beam:3-multi_session_reasoning-1",
+    "beam:6-multi_session_reasoning-1",
+    "beam:6-preference_following-0",
+    "beam:6-preference_following-1",
+    "lme:110",
+    "lme:119",
+    "lme:76"
+  ],
+  "gains": [
+    "beam:12-preference_following-0",
+    "beam:13-preference_following-1",
+    "beam:13-temporal_reasoning-1",
+    "beam:14-temporal_reasoning-0",
+    "beam:4-multi_session_reasoning-0",
+    "beam:9-multi_session_reasoning-0"
+  ],
+  "provider_calls": 0,
+  "promotion": false
+}

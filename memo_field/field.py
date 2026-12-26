@@ -68,6 +68,15 @@ class Field:
         self.scope = (user, space)
         self.token = "s" + json.dumps(self.scope).encode().hex()
         self.db = sqlite3.connect(path, timeout=10)
+        # Reject experiment files before enabling WAL or running any migrations.
+        try:
+            if self.db.execute("PRAGMA application_id").fetchone()[0] == 0x52534930 or self.db.execute(
+                "SELECT 1 FROM sqlite_master WHERE name='rsi_reports'"
+            ).fetchone():
+                raise ValueError("experiment database cannot be used for user memory")
+        except (sqlite3.Error, ValueError):
+            self.db.close()
+            raise
         self.db.row_factory = sqlite3.Row
         self.db.execute("PRAGMA foreign_keys=ON")
         self.db.execute("PRAGMA journal_mode=WAL")

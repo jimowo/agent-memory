@@ -1,0 +1,12 @@
+{
+  "memo_field/adaptive.py": "f25a6599124d1eb2f4865c5844239e1f16ea4679a107eaad21a12bfcfb606d9d",
+  "benchmarks/rsi.py": "4c17cb1f78dc50b7e1e890edd2eea6ee6b7bce52f804afe0da37c7e222c300ab",
+  "benchmarks/rsi_policy.json": "556684611006d0ce034da1486096e4065db7f97da4744c32f86c6366b004789b",
+  "benchmarks/protocol029.md": "9e717efca44be6efe669bc1586dc5bdc416cf9966c617218d08cf89eb57145ea",
+  "benchmarks/results/v028/paired.jsonl": "eac84dc0dd780d14ebc8d0bd5f9b22bad24b25b190408a9616163c19ee69daa9",
+  "benchmarks/results/v026/qa.jsonl": "87a77731184a417b76c92a16c78eff29ac0a083e620651010cbbf276a4af7c0c",
+  "benchmarks/results/v029/lme.jsonl": "3300a1707f2e98f0b48f747a5bd9a97452d7ab09b6165d006eaf740fc4bd6681",
+  "benchmarks/results/v029/beam.jsonl": "a3c152e7e30deeafcf97ecc1597f10e37a4af2806ed1473b7af8929931cf8bb8",
+  "benchmarks/results/v029/summary.json": "acfcd6fde6852c15ccd76696fa4823f46f4e39431b7ccff703d3b5a0703c59ed",
+  "benchmarks/results/v029/calls.jsonl": "07695784886d2685ed93c19b0a8d4db85ed050ea4a4857b36ba9c37d649bb5f0"
+}

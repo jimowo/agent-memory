@@ -16,7 +16,7 @@
 
 ## What's new
 
-**[v0.29.0-rc.1 · Task-aware ranking](docs/rc029.md)** Shadow mode preserves the original ranking. On LongMemEval-S the candidate used 11.2% fewer reading tokens on preference questions but lost three multi-session answers (**482/500** vs. **485/500**). The default remains unchanged.
+**[v0.30.0-rc.1 · Cross-run experiment memory](docs/rc030.md)** The isolated RSI journal links proposals to prior reports. Replay blocked four rejected strategies and retained 11 regressions and six recoveries for follow-up. Default QA is unchanged.
 
 ## Use cases
 
