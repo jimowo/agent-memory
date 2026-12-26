@@ -1,6 +1,6 @@
 # 评测与复现
 
-[返回首页](../README.md) · [v0.31 调度与选优](../docs/rc031.md) · [v0.30 实验记忆](../docs/rc030.md) · [v0.29 自适应排序](../docs/rc029.md) · [v0.28 贡献消融](../docs/rc028.md) · [v0.27 追踪审计](../docs/rc027.md) · [v0.26 迁移盲测](../docs/rc026.md) · [v0.25 清单与消歧](../docs/rc025.md) · [v0.24 补检消融](../docs/rc024.md) · [v0.23 盲测](../docs/rc023.md) · [v0.22 关系检索](../docs/rc022.md) · [v0.21 中文检索](../docs/rc021.md) · [v0.20 事实索引](../docs/rc020.md) · [v0.19 事件与时间线](../docs/rc019.md) · [v0.18 融合与选证](../docs/rc018.md) · [指标口径与选型](../ROADMAP.md) · [v0.15 报告](results/v015/ablation/REPORT.md)
+[返回首页](../README.md) · [v0.32 隔离改写与盲测](../docs/rc032.md) · [v0.31 调度与选优](../docs/rc031.md) · [v0.30 实验记忆](../docs/rc030.md) · [v0.29 自适应排序](../docs/rc029.md) · [v0.28 贡献消融](../docs/rc028.md) · [v0.27 追踪审计](../docs/rc027.md) · [v0.26 迁移盲测](../docs/rc026.md) · [v0.25 清单与消歧](../docs/rc025.md) · [v0.24 补检消融](../docs/rc024.md) · [v0.23 盲测](../docs/rc023.md) · [v0.22 关系检索](../docs/rc022.md) · [v0.21 中文检索](../docs/rc021.md) · [v0.20 事实索引](../docs/rc020.md) · [v0.19 事件与时间线](../docs/rc019.md) · [v0.18 融合与选证](../docs/rc018.md) · [指标口径与选型](../ROADMAP.md) · [v0.15 报告](results/v015/ablation/REPORT.md)
 
 ## 从哪开始
 

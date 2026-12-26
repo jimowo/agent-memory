@@ -1,0 +1,52 @@
+--- a/benchmarks/trials031.py
++++ b/benchmarks/trials031.py
+@@ -89,10 +89,20 @@
+             if following.startswith("user:") and CONFIRM.search(following):
+                 continue
+             sentences = re.split(r"(?<=[.!?])\s+|\n+", value)
+-            short = " ".join(
+-                v for i, v in enumerate(sentences) if i == 0 or CONSTRAINT.search(v)
+-            )
+-            if len(short) < len(value):
++            kept = []
++            for sentence in sentences:
++                boilerplate = re.fullmatch(
++                    r"(?:assistant:\s*)?(?:sure|absolutely|certainly|of course|great question|hope this helps)[.!, ]*",
++                    sentence, re.IGNORECASE,
++                )
++                if CONSTRAINT.search(sentence) or not (boilerplate or sentence in kept):
++                    kept.append(sentence)
++            if len(kept) == len(sentences):
++                continue
++            short = " ".join(kept)
++            if not short.startswith("assistant:"):
++                short = "assistant: " + short
++            if len(value) * 0.75 <= len(short) < len(value):
+                 trim[k] = [base[k][0], short]
+                 omitted += 1
+                 if omitted == 2:
+@@ -101,20 +111,16 @@
+         words = terms(q)
+         seen = " ".join(text for _, text in base.values())
+         missing = words - terms(seen)
+-        sessions = {k.split(":")[0] for k in refs}
+         candidates = []
+         for j, k in enumerate(order[depth:]):
+             text = record(k)[1]
+             if not text.startswith("user:"):
+                 continue
+             match = terms(text) & words
+-            novel = k.split(":")[0] not in sessions
+-            date_gap = (
+-                ANCHOR.search(q) and ANCHOR.search(text) and not ANCHOR.search(seen)
+-            )
+-            if match and (
+-                match & missing or date_gap or (novel and ars.many.search(q))
+-            ):
++            # A new session alone is insufficient. Require a missing fact and an anchor.
++            anchored = match & terms(seen)
++            temporal = bool(ANCHOR.search(q))
++            if match & missing and anchored and (not temporal or ANCHOR.search(text)):
+                 candidates.append((len(match & missing), len(match), -j, k))
+         if candidates:
+             k = max(candidates)[-1]

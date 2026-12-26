@@ -1,0 +1,3473 @@
+{
+  "manifest": {
+    "name": "blind",
+    "freeze": "adae42dfd79f40ec24b73dcfdc7ddeda6fc7883b2b9d585d5daf9c4822e300b1",
+    "sample": "ee545a4abc537349a1c221a0d5cc712b122b7bed337f702f51fd15072f0970d5",
+    "budget": {
+      "calls": 280,
+      "tokens": 1200000,
+      "seconds": 1800,
+      "attempts": 2
+    }
+  },
+  "decision": {
+    "status": "complete",
+    "metrics": {
+      "base": {
+        "n": 64,
+        "correct": 35,
+        "wrong": 26,
+        "refused": 3,
+        "tokens": 179494,
+        "invalid": 0,
+        "p95_ms": 10015.77,
+        "index_delta": 0,
+        "changed": 0,
+        "lost": [],
+        "gained": [],
+        "new_wrong": [],
+        "new_refused": [],
+        "violations": []
+      },
+      "append_if_missing": {
+        "n": 64,
+        "correct": 47,
+        "wrong": 16,
+        "refused": 1,
+        "tokens": 177986,
+        "invalid": 0,
+        "p95_ms": 10015.77,
+        "index_delta": 0,
+        "changed": 14,
+        "lost": [],
+        "gained": [
+          "fixture:count-0",
+          "fixture:count-1",
+          "fixture:count-2",
+          "fixture:count-3",
+          "fixture:count-4",
+          "fixture:count-5",
+          "fixture:count-6",
+          "fixture:count-7",
+          "fixture:count-8",
+          "fixture:count-9",
+          "fixture:count-10",
+          "fixture:count-11"
+        ],
+        "new_wrong": [],
+        "new_refused": [],
+        "violations": []
+      },
+      "preserve_confirmed_constraints": {
+        "n": 64,
+        "correct": 36,
+        "wrong": 24,
+        "refused": 4,
+        "tokens": 178400,
+        "invalid": 0,
+        "p95_ms": 10054.344,
+        "index_delta": 0,
+        "changed": 19,
+        "lost": [],
+        "gained": [
+          "holdout:7-instruction_following-0"
+        ],
+        "new_wrong": [],
+        "new_refused": [
+          "holdout:3-instruction_following-0"
+        ],
+        "violations": [
+          "new_refused"
+        ]
+      }
+    },
+    "front": [
+      "append_if_missing"
+    ],
+    "winner": "append_if_missing",
+    "selected": "base",
+    "promotion": false
+  },
+  "paired": [
+    {
+      "id": "holdout:1-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 6608,
+        "ms": 5144.031
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 6608,
+        "ms": 5144.031
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 6608,
+        "ms": 5144.031
+      }
+    },
+    {
+      "id": "holdout:1-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4326,
+        "ms": 10460.297
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4326,
+        "ms": 10460.297
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4326,
+        "ms": 10460.297
+      }
+    },
+    {
+      "id": "holdout:10-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3429,
+        "ms": 5043.569
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3429,
+        "ms": 5043.569
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3429,
+        "ms": 5043.569
+      }
+    },
+    {
+      "id": "holdout:10-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3103,
+        "ms": 2827.567
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3103,
+        "ms": 2827.567
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3103,
+        "ms": 2827.567
+      }
+    },
+    {
+      "id": "holdout:11-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3422,
+        "ms": 3832.708
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3422,
+        "ms": 3832.708
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3422,
+        "ms": 3832.708
+      }
+    },
+    {
+      "id": "holdout:11-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3514,
+        "ms": 6877.445
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3514,
+        "ms": 6877.445
+      },
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3654,
+        "ms": 8138.559
+      }
+    },
+    {
+      "id": "holdout:12-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2503,
+        "ms": 2982.202
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2503,
+        "ms": 2982.202
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2503,
+        "ms": 2982.202
+      }
+    },
+    {
+      "id": "holdout:12-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": false,
+        "refused": true,
+        "invalid": false,
+        "tokens": 3256,
+        "ms": 3851.982
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": false,
+        "refused": true,
+        "invalid": false,
+        "tokens": 3256,
+        "ms": 3851.982
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": false,
+        "refused": true,
+        "invalid": false,
+        "tokens": 3256,
+        "ms": 3851.982
+      }
+    },
+    {
+      "id": "holdout:13-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4834,
+        "ms": 5158.382
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4834,
+        "ms": 5158.382
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4834,
+        "ms": 5158.382
+      }
+    },
+    {
+      "id": "holdout:13-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2543,
+        "ms": 9363.114
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2763,
+        "ms": 8667.664
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2763,
+        "ms": 8667.664
+      }
+    },
+    {
+      "id": "holdout:14-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3589,
+        "ms": 5534.151
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3589,
+        "ms": 5534.151
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3589,
+        "ms": 5534.151
+      }
+    },
+    {
+      "id": "holdout:14-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3499,
+        "ms": 10015.77
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3499,
+        "ms": 10015.77
+      },
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3438,
+        "ms": 10865.965
+      }
+    },
+    {
+      "id": "holdout:15-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3232,
+        "ms": 4501.848
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3232,
+        "ms": 4501.848
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3232,
+        "ms": 4501.848
+      }
+    },
+    {
+      "id": "holdout:15-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3292,
+        "ms": 7983.362
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3292,
+        "ms": 7983.362
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3292,
+        "ms": 7983.362
+      }
+    },
+    {
+      "id": "holdout:16-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3419,
+        "ms": 3875.906
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3419,
+        "ms": 3875.906
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3419,
+        "ms": 3875.906
+      }
+    },
+    {
+      "id": "holdout:16-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4127,
+        "ms": 9860.633
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4127,
+        "ms": 9860.633
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4127,
+        "ms": 9860.633
+      }
+    },
+    {
+      "id": "holdout:17-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5225,
+        "ms": 4065.791
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5225,
+        "ms": 4065.791
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5225,
+        "ms": 4065.791
+      }
+    },
+    {
+      "id": "holdout:17-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3012,
+        "ms": 3103.739
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3012,
+        "ms": 3103.739
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3012,
+        "ms": 3103.739
+      }
+    },
+    {
+      "id": "holdout:18-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3759,
+        "ms": 3372.779
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3759,
+        "ms": 3372.779
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3759,
+        "ms": 3372.779
+      }
+    },
+    {
+      "id": "holdout:18-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2744,
+        "ms": 7387.429
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2744,
+        "ms": 7387.429
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2744,
+        "ms": 7387.429
+      }
+    },
+    {
+      "id": "holdout:19-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3241,
+        "ms": 4518.556
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3241,
+        "ms": 4518.556
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3241,
+        "ms": 4518.556
+      }
+    },
+    {
+      "id": "holdout:19-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2706,
+        "ms": 6515.087
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2706,
+        "ms": 6515.087
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2706,
+        "ms": 6515.087
+      }
+    },
+    {
+      "id": "holdout:2-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3409,
+        "ms": 6304.545
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3409,
+        "ms": 6304.545
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3409,
+        "ms": 6304.545
+      }
+    },
+    {
+      "id": "holdout:2-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5135,
+        "ms": 10054.344
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5135,
+        "ms": 10054.344
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5135,
+        "ms": 10054.344
+      }
+    },
+    {
+      "id": "holdout:20-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4993,
+        "ms": 9812.211
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4993,
+        "ms": 9812.211
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4993,
+        "ms": 9812.211
+      }
+    },
+    {
+      "id": "holdout:20-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2816,
+        "ms": 7895.938
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2816,
+        "ms": 7895.938
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2816,
+        "ms": 7895.938
+      }
+    },
+    {
+      "id": "holdout:3-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "append_if_missing": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5181,
+        "ms": 4799.532
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4832,
+        "ms": 5218.421
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4832,
+        "ms": 5218.421
+      }
+    },
+    {
+      "id": "holdout:3-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3462,
+        "ms": 5511.507
+      },
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 0,
+        "wrong": false,
+        "refused": true,
+        "invalid": false,
+        "tokens": 3153,
+        "ms": 3411.469
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3462,
+        "ms": 5511.507
+      }
+    },
+    {
+      "id": "holdout:4-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "append_if_missing": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4964,
+        "ms": 5112.269
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4858,
+        "ms": 4095.599
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4858,
+        "ms": 4095.599
+      }
+    },
+    {
+      "id": "holdout:4-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5428,
+        "ms": 9146.949
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5428,
+        "ms": 9146.949
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5428,
+        "ms": 9146.949
+      }
+    },
+    {
+      "id": "holdout:5-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 6666,
+        "ms": 11073.38
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 6666,
+        "ms": 11073.38
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 6666,
+        "ms": 11073.38
+      }
+    },
+    {
+      "id": "holdout:5-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2905,
+        "ms": 4286.12
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2905,
+        "ms": 4286.12
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2905,
+        "ms": 4286.12
+      }
+    },
+    {
+      "id": "holdout:6-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5128,
+        "ms": 9104.603
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5128,
+        "ms": 9104.603
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5128,
+        "ms": 9104.603
+      }
+    },
+    {
+      "id": "holdout:6-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2811,
+        "ms": 5855.869
+      },
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2865,
+        "ms": 7268.554
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2811,
+        "ms": 5855.869
+      }
+    },
+    {
+      "id": "holdout:7-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5685,
+        "ms": 7304.79
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5685,
+        "ms": 7304.79
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5685,
+        "ms": 7304.79
+      }
+    },
+    {
+      "id": "holdout:7-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5181,
+        "ms": 6221.606
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5181,
+        "ms": 6221.606
+      },
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5308,
+        "ms": 7534.562
+      }
+    },
+    {
+      "id": "holdout:8-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3733,
+        "ms": 5415.985
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3733,
+        "ms": 5415.985
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3733,
+        "ms": 5415.985
+      }
+    },
+    {
+      "id": "holdout:8-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2973,
+        "ms": 6088.16
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2973,
+        "ms": 6088.16
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2973,
+        "ms": 6088.16
+      }
+    },
+    {
+      "id": "holdout:9-knowledge_update-0",
+      "cat": "knowledge_update",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3495,
+        "ms": 5059.331
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3898,
+        "ms": 5964.004
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3898,
+        "ms": 5964.004
+      }
+    },
+    {
+      "id": "holdout:9-instruction_following-0",
+      "cat": "instruction_following",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3334,
+        "ms": 5134.239
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3334,
+        "ms": 5134.239
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3334,
+        "ms": 5134.239
+      }
+    },
+    {
+      "id": "fixture:count-0",
+      "cat": "count",
+      "risk": false,
+      "append_if_missing": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 645,
+        "ms": 2672.444
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 890,
+        "ms": 4807.421
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 890,
+        "ms": 4807.421
+      }
+    },
+    {
+      "id": "fixture:count-1",
+      "cat": "count",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": false,
+        "refused": true,
+        "invalid": false,
+        "tokens": 726,
+        "ms": 3169.185
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": false,
+        "refused": true,
+        "invalid": false,
+        "tokens": 726,
+        "ms": 3169.185
+      },
+      "append_if_missing": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 684,
+        "ms": 2885.42
+      }
+    },
+    {
+      "id": "fixture:count-2",
+      "cat": "count",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 952,
+        "ms": 5180.845
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 952,
+        "ms": 5180.845
+      },
+      "append_if_missing": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 721,
+        "ms": 2654.624
+      }
+    },
+    {
+      "id": "fixture:count-3",
+      "cat": "count",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1019,
+        "ms": 5139.63
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1019,
+        "ms": 5139.63
+      },
+      "append_if_missing": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 682,
+        "ms": 2420.394
+      }
+    },
+    {
+      "id": "fixture:count-4",
+      "cat": "count",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 860,
+        "ms": 5378.65
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 860,
+        "ms": 5378.65
+      },
+      "append_if_missing": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 627,
+        "ms": 1987.403
+      }
+    },
+    {
+      "id": "fixture:count-5",
+      "cat": "count",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 798,
+        "ms": 3774.206
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 798,
+        "ms": 3774.206
+      },
+      "append_if_missing": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 688,
+        "ms": 2517.0
+      }
+    },
+    {
+      "id": "fixture:count-6",
+      "cat": "count",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 671,
+        "ms": 2563.135
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 671,
+        "ms": 2563.135
+      },
+      "append_if_missing": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 653,
+        "ms": 2100.513
+      }
+    },
+    {
+      "id": "fixture:count-7",
+      "cat": "count",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 822,
+        "ms": 4371.295
+      },
+      "append_if_missing": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 644,
+        "ms": 2053.298
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 822,
+        "ms": 4371.295
+      }
+    },
+    {
+      "id": "fixture:count-8",
+      "cat": "count",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 837,
+        "ms": 3892.574
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 837,
+        "ms": 3892.574
+      },
+      "append_if_missing": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 674,
+        "ms": 2101.641
+      }
+    },
+    {
+      "id": "fixture:count-9",
+      "cat": "count",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 869,
+        "ms": 4424.357
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 869,
+        "ms": 4424.357
+      },
+      "append_if_missing": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 642,
+        "ms": 1999.298
+      }
+    },
+    {
+      "id": "fixture:count-10",
+      "cat": "count",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 740,
+        "ms": 3306.174
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 740,
+        "ms": 3306.174
+      },
+      "append_if_missing": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 683,
+        "ms": 2241.497
+      }
+    },
+    {
+      "id": "fixture:count-11",
+      "cat": "count",
+      "risk": false,
+      "append_if_missing": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 712,
+        "ms": 2702.34
+      },
+      "preserve_confirmed_constraints": {
+        "changed": false,
+        "score": 0,
+        "wrong": false,
+        "refused": true,
+        "invalid": false,
+        "tokens": 834,
+        "ms": 4573.777
+      },
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": false,
+        "refused": true,
+        "invalid": false,
+        "tokens": 834,
+        "ms": 4573.777
+      }
+    },
+    {
+      "id": "fixture:preference-0",
+      "cat": "preference",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 942,
+        "ms": 4069.815
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 942,
+        "ms": 4069.815
+      },
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1082,
+        "ms": 5124.026
+      }
+    },
+    {
+      "id": "fixture:preference-1",
+      "cat": "preference",
+      "risk": false,
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1223,
+        "ms": 6301.421
+      },
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1073,
+        "ms": 5674.516
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1223,
+        "ms": 6301.421
+      }
+    },
+    {
+      "id": "fixture:preference-2",
+      "cat": "preference",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1008,
+        "ms": 4380.879
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1010,
+        "ms": 4276.027
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1010,
+        "ms": 4276.027
+      }
+    },
+    {
+      "id": "fixture:preference-3",
+      "cat": "preference",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 996,
+        "ms": 4767.554
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 996,
+        "ms": 4767.554
+      },
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1054,
+        "ms": 5357.95
+      }
+    },
+    {
+      "id": "fixture:preference-4",
+      "cat": "preference",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 961,
+        "ms": 4261.88
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 986,
+        "ms": 3931.947
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 986,
+        "ms": 3931.947
+      }
+    },
+    {
+      "id": "fixture:preference-5",
+      "cat": "preference",
+      "risk": false,
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 976,
+        "ms": 4754.629
+      },
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 961,
+        "ms": 6290.026
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 976,
+        "ms": 4754.629
+      }
+    },
+    {
+      "id": "fixture:preference-6",
+      "cat": "preference",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1092,
+        "ms": 5753.638
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1092,
+        "ms": 5753.638
+      },
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 974,
+        "ms": 4299.226
+      }
+    },
+    {
+      "id": "fixture:preference-7",
+      "cat": "preference",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1035,
+        "ms": 4852.93
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1035,
+        "ms": 4852.93
+      },
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1075,
+        "ms": 5507.444
+      }
+    },
+    {
+      "id": "fixture:preference-8",
+      "cat": "preference",
+      "risk": false,
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1108,
+        "ms": 5385.649
+      },
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 945,
+        "ms": 5309.564
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1108,
+        "ms": 5385.649
+      }
+    },
+    {
+      "id": "fixture:preference-9",
+      "cat": "preference",
+      "risk": false,
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1160,
+        "ms": 5874.715
+      },
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1001,
+        "ms": 5168.119
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1160,
+        "ms": 5874.715
+      }
+    },
+    {
+      "id": "fixture:preference-10",
+      "cat": "preference",
+      "risk": false,
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1056,
+        "ms": 5501.525
+      },
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 938,
+        "ms": 4562.954
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 938,
+        "ms": 4562.954
+      }
+    },
+    {
+      "id": "fixture:preference-11",
+      "cat": "preference",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1160,
+        "ms": 5695.216
+      },
+      "append_if_missing": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1160,
+        "ms": 5695.216
+      },
+      "preserve_confirmed_constraints": {
+        "changed": true,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 1014,
+        "ms": 5640.959
+      }
+    }
+  ],
+  "calls": [
+    {
+      "id": 1,
+      "kind": "reader",
+      "state": "done",
+      "charge": 6608,
+      "elapsed": 5144.031
+    },
+    {
+      "id": 2,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4326,
+      "elapsed": 10460.297
+    },
+    {
+      "id": 3,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3429,
+      "elapsed": 5043.569
+    },
+    {
+      "id": 4,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3103,
+      "elapsed": 2827.567
+    },
+    {
+      "id": 5,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3422,
+      "elapsed": 3832.708
+    },
+    {
+      "id": 6,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3514,
+      "elapsed": 6877.445
+    },
+    {
+      "id": 7,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2503,
+      "elapsed": 2982.202
+    },
+    {
+      "id": 8,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3256,
+      "elapsed": 3851.982
+    },
+    {
+      "id": 9,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4834,
+      "elapsed": 5158.382
+    },
+    {
+      "id": 10,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2543,
+      "elapsed": 9363.114
+    },
+    {
+      "id": 11,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3589,
+      "elapsed": 5534.151
+    },
+    {
+      "id": 12,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3499,
+      "elapsed": 10015.77
+    },
+    {
+      "id": 13,
+      "kind": "judge",
+      "state": "done",
+      "charge": 125,
+      "elapsed": 749.296
+    },
+    {
+      "id": 14,
+      "kind": "judge",
+      "state": "done",
+      "charge": 111,
+      "elapsed": 688.995
+    },
+    {
+      "id": 15,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3232,
+      "elapsed": 4501.848
+    },
+    {
+      "id": 16,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3292,
+      "elapsed": 7983.362
+    },
+    {
+      "id": 17,
+      "kind": "judge",
+      "state": "done",
+      "charge": 173,
+      "elapsed": 649.853
+    },
+    {
+      "id": 18,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3419,
+      "elapsed": 3875.906
+    },
+    {
+      "id": 19,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4127,
+      "elapsed": 9860.633
+    },
+    {
+      "id": 20,
+      "kind": "judge",
+      "state": "done",
+      "charge": 243,
+      "elapsed": 914.747
+    },
+    {
+      "id": 21,
+      "kind": "judge",
+      "state": "done",
+      "charge": 263,
+      "elapsed": 566.922
+    },
+    {
+      "id": 22,
+      "kind": "judge",
+      "state": "done",
+      "charge": 165,
+      "elapsed": 685.51
+    },
+    {
+      "id": 23,
+      "kind": "judge",
+      "state": "done",
+      "charge": 180,
+      "elapsed": 556.74
+    },
+    {
+      "id": 24,
+      "kind": "reader",
+      "state": "done",
+      "charge": 5225,
+      "elapsed": 4065.791
+    },
+    {
+      "id": 25,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3012,
+      "elapsed": 3103.739
+    },
+    {
+      "id": 26,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3759,
+      "elapsed": 3372.779
+    },
+    {
+      "id": 27,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2744,
+      "elapsed": 7387.429
+    },
+    {
+      "id": 28,
+      "kind": "judge",
+      "state": "done",
+      "charge": 513,
+      "elapsed": 636.597
+    },
+    {
+      "id": 29,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3654,
+      "elapsed": 8138.559
+    },
+    {
+      "id": 30,
+      "kind": "judge",
+      "state": "done",
+      "charge": 182,
+      "elapsed": 586.713
+    },
+    {
+      "id": 31,
+      "kind": "judge",
+      "state": "done",
+      "charge": 164,
+      "elapsed": 590.952
+    },
+    {
+      "id": 32,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3241,
+      "elapsed": 4518.556
+    },
+    {
+      "id": 33,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2706,
+      "elapsed": 6515.087
+    },
+    {
+      "id": 34,
+      "kind": "judge",
+      "state": "done",
+      "charge": 167,
+      "elapsed": 997.007
+    },
+    {
+      "id": 35,
+      "kind": "judge",
+      "state": "done",
+      "charge": 144,
+      "elapsed": 553.988
+    },
+    {
+      "id": 36,
+      "kind": "judge",
+      "state": "done",
+      "charge": 505,
+      "elapsed": 1153.842
+    },
+    {
+      "id": 37,
+      "kind": "judge",
+      "state": "done",
+      "charge": 199,
+      "elapsed": 629.277
+    },
+    {
+      "id": 38,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3409,
+      "elapsed": 6304.545
+    },
+    {
+      "id": 39,
+      "kind": "reader",
+      "state": "done",
+      "charge": 5135,
+      "elapsed": 10054.344
+    },
+    {
+      "id": 40,
+      "kind": "judge",
+      "state": "done",
+      "charge": 487,
+      "elapsed": 710.871
+    },
+    {
+      "id": 41,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4993,
+      "elapsed": 9812.211
+    },
+    {
+      "id": 42,
+      "kind": "judge",
+      "state": "done",
+      "charge": 969,
+      "elapsed": 703.185
+    },
+    {
+      "id": 43,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2763,
+      "elapsed": 8667.664
+    },
+    {
+      "id": 44,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3438,
+      "elapsed": 10865.965
+    },
+    {
+      "id": 45,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2816,
+      "elapsed": 7895.938
+    },
+    {
+      "id": 46,
+      "kind": "judge",
+      "state": "done",
+      "charge": 533,
+      "elapsed": 979.419
+    },
+    {
+      "id": 47,
+      "kind": "reader",
+      "state": "done",
+      "charge": 5181,
+      "elapsed": 4799.532
+    },
+    {
+      "id": 48,
+      "kind": "judge",
+      "state": "done",
+      "charge": 147,
+      "elapsed": 3654.302
+    },
+    {
+      "id": 49,
+      "kind": "judge",
+      "state": "done",
+      "charge": 363,
+      "elapsed": 811.205
+    },
+    {
+      "id": 50,
+      "kind": "judge",
+      "state": "done",
+      "charge": 179,
+      "elapsed": 604.004
+    },
+    {
+      "id": 51,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3462,
+      "elapsed": 5511.507
+    },
+    {
+      "id": 52,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4964,
+      "elapsed": 5112.269
+    },
+    {
+      "id": 53,
+      "kind": "judge",
+      "state": "done",
+      "charge": 368,
+      "elapsed": 561.14
+    },
+    {
+      "id": 54,
+      "kind": "judge",
+      "state": "done",
+      "charge": 493,
+      "elapsed": 731.52
+    },
+    {
+      "id": 55,
+      "kind": "reader",
+      "state": "done",
+      "charge": 5428,
+      "elapsed": 9146.949
+    },
+    {
+      "id": 56,
+      "kind": "judge",
+      "state": "done",
+      "charge": 210,
+      "elapsed": 690.685
+    },
+    {
+      "id": 57,
+      "kind": "reader",
+      "state": "done",
+      "charge": 6666,
+      "elapsed": 11073.38
+    },
+    {
+      "id": 58,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2905,
+      "elapsed": 4286.12
+    },
+    {
+      "id": 59,
+      "kind": "reader",
+      "state": "done",
+      "charge": 5128,
+      "elapsed": 9104.603
+    },
+    {
+      "id": 60,
+      "kind": "judge",
+      "state": "done",
+      "charge": 152,
+      "elapsed": 556.918
+    },
+    {
+      "id": 61,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4832,
+      "elapsed": 5218.421
+    },
+    {
+      "id": 62,
+      "kind": "judge",
+      "state": "done",
+      "charge": 517,
+      "elapsed": 580.503
+    },
+    {
+      "id": 63,
+      "kind": "judge",
+      "state": "done",
+      "charge": 453,
+      "elapsed": 616.147
+    },
+    {
+      "id": 64,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2811,
+      "elapsed": 5855.869
+    },
+    {
+      "id": 65,
+      "kind": "reader",
+      "state": "done",
+      "charge": 5685,
+      "elapsed": 7304.79
+    },
+    {
+      "id": 66,
+      "kind": "judge",
+      "state": "done",
+      "charge": 259,
+      "elapsed": 725.54
+    },
+    {
+      "id": 67,
+      "kind": "judge",
+      "state": "done",
+      "charge": 466,
+      "elapsed": 1003.344
+    },
+    {
+      "id": 68,
+      "kind": "judge",
+      "state": "done",
+      "charge": 165,
+      "elapsed": 687.64
+    },
+    {
+      "id": 69,
+      "kind": "judge",
+      "state": "done",
+      "charge": 259,
+      "elapsed": 659.455
+    },
+    {
+      "id": 70,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3153,
+      "elapsed": 3411.469
+    },
+    {
+      "id": 71,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4858,
+      "elapsed": 4095.599
+    },
+    {
+      "id": 72,
+      "kind": "judge",
+      "state": "done",
+      "charge": 253,
+      "elapsed": 743.622
+    },
+    {
+      "id": 73,
+      "kind": "reader",
+      "state": "done",
+      "charge": 5181,
+      "elapsed": 6221.606
+    },
+    {
+      "id": 74,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3733,
+      "elapsed": 5415.985
+    },
+    {
+      "id": 75,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2973,
+      "elapsed": 6088.16
+    },
+    {
+      "id": 76,
+      "kind": "judge",
+      "state": "done",
+      "charge": 478,
+      "elapsed": 3200.013
+    },
+    {
+      "id": 77,
+      "kind": "judge",
+      "state": "done",
+      "charge": 159,
+      "elapsed": 1487.616
+    },
+    {
+      "id": 78,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3495,
+      "elapsed": 5059.331
+    },
+    {
+      "id": 79,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3334,
+      "elapsed": 5134.239
+    },
+    {
+      "id": 80,
+      "kind": "reader",
+      "state": "done",
+      "charge": 645,
+      "elapsed": 2672.444
+    },
+    {
+      "id": 81,
+      "kind": "judge",
+      "state": "done",
+      "charge": 164,
+      "elapsed": 1278.281
+    },
+    {
+      "id": 82,
+      "kind": "judge",
+      "state": "done",
+      "charge": 687,
+      "elapsed": 1344.506
+    },
+    {
+      "id": 83,
+      "kind": "judge",
+      "state": "done",
+      "charge": 359,
+      "elapsed": 1166.813
+    },
+    {
+      "id": 84,
+      "kind": "judge",
+      "state": "done",
+      "charge": 141,
+      "elapsed": 872.688
+    },
+    {
+      "id": 85,
+      "kind": "reader",
+      "state": "done",
+      "charge": 726,
+      "elapsed": 3169.185
+    },
+    {
+      "id": 86,
+      "kind": "reader",
+      "state": "done",
+      "charge": 952,
+      "elapsed": 5180.845
+    },
+    {
+      "id": 87,
+      "kind": "judge",
+      "state": "done",
+      "charge": 206,
+      "elapsed": 744.44
+    },
+    {
+      "id": 88,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2865,
+      "elapsed": 7268.554
+    },
+    {
+      "id": 89,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1019,
+      "elapsed": 5139.63
+    },
+    {
+      "id": 90,
+      "kind": "judge",
+      "state": "done",
+      "charge": 346,
+      "elapsed": 679.547
+    },
+    {
+      "id": 91,
+      "kind": "judge",
+      "state": "done",
+      "charge": 172,
+      "elapsed": 699.55
+    },
+    {
+      "id": 92,
+      "kind": "reader",
+      "state": "done",
+      "charge": 860,
+      "elapsed": 5378.65
+    },
+    {
+      "id": 93,
+      "kind": "judge",
+      "state": "done",
+      "charge": 254,
+      "elapsed": 871.333
+    },
+    {
+      "id": 94,
+      "kind": "judge",
+      "state": "done",
+      "charge": 117,
+      "elapsed": 1003.342
+    },
+    {
+      "id": 95,
+      "kind": "judge",
+      "state": "done",
+      "charge": 270,
+      "elapsed": 701.44
+    },
+    {
+      "id": 96,
+      "kind": "reader",
+      "state": "done",
+      "charge": 5308,
+      "elapsed": 7534.562
+    },
+    {
+      "id": 97,
+      "kind": "reader",
+      "state": "done",
+      "charge": 798,
+      "elapsed": 3774.206
+    },
+    {
+      "id": 98,
+      "kind": "reader",
+      "state": "done",
+      "charge": 671,
+      "elapsed": 2563.135
+    },
+    {
+      "id": 99,
+      "kind": "reader",
+      "state": "done",
+      "charge": 822,
+      "elapsed": 4371.295
+    },
+    {
+      "id": 100,
+      "kind": "reader",
+      "state": "done",
+      "charge": 890,
+      "elapsed": 4807.421
+    },
+    {
+      "id": 101,
+      "kind": "judge",
+      "state": "done",
+      "charge": 185,
+      "elapsed": 1012.658
+    },
+    {
+      "id": 102,
+      "kind": "reader",
+      "state": "done",
+      "charge": 684,
+      "elapsed": 2885.42
+    },
+    {
+      "id": 103,
+      "kind": "judge",
+      "state": "done",
+      "charge": 356,
+      "elapsed": 794.96
+    },
+    {
+      "id": 104,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3898,
+      "elapsed": 5964.004
+    },
+    {
+      "id": 105,
+      "kind": "reader",
+      "state": "done",
+      "charge": 837,
+      "elapsed": 3892.574
+    },
+    {
+      "id": 106,
+      "kind": "judge",
+      "state": "done",
+      "charge": 145,
+      "elapsed": 772.763
+    },
+    {
+      "id": 107,
+      "kind": "judge",
+      "state": "done",
+      "charge": 170,
+      "elapsed": 858.52
+    },
+    {
+      "id": 108,
+      "kind": "judge",
+      "state": "done",
+      "charge": 161,
+      "elapsed": 972.282
+    },
+    {
+      "id": 109,
+      "kind": "reader",
+      "state": "done",
+      "charge": 653,
+      "elapsed": 2100.513
+    },
+    {
+      "id": 110,
+      "kind": "judge",
+      "state": "done",
+      "charge": 150,
+      "elapsed": 976.638
+    },
+    {
+      "id": 111,
+      "kind": "judge",
+      "state": "done",
+      "charge": 122,
+      "elapsed": 1273.467
+    },
+    {
+      "id": 112,
+      "kind": "reader",
+      "state": "done",
+      "charge": 721,
+      "elapsed": 2654.624
+    },
+    {
+      "id": 113,
+      "kind": "judge",
+      "state": "done",
+      "charge": 141,
+      "elapsed": 833.2
+    },
+    {
+      "id": 114,
+      "kind": "reader",
+      "state": "done",
+      "charge": 688,
+      "elapsed": 2517.0
+    },
+    {
+      "id": 115,
+      "kind": "judge",
+      "state": "done",
+      "charge": 154,
+      "elapsed": 733.323
+    },
+    {
+      "id": 116,
+      "kind": "reader",
+      "state": "done",
+      "charge": 682,
+      "elapsed": 2420.394
+    },
+    {
+      "id": 117,
+      "kind": "judge",
+      "state": "done",
+      "charge": 131,
+      "elapsed": 1197.853
+    },
+    {
+      "id": 118,
+      "kind": "reader",
+      "state": "done",
+      "charge": 627,
+      "elapsed": 1987.403
+    },
+    {
+      "id": 119,
+      "kind": "reader",
+      "state": "done",
+      "charge": 644,
+      "elapsed": 2053.298
+    },
+    {
+      "id": 120,
+      "kind": "reader",
+      "state": "done",
+      "charge": 869,
+      "elapsed": 4424.357
+    },
+    {
+      "id": 121,
+      "kind": "judge",
+      "state": "done",
+      "charge": 128,
+      "elapsed": 765.936
+    },
+    {
+      "id": 122,
+      "kind": "judge",
+      "state": "done",
+      "charge": 342,
+      "elapsed": 874.14
+    },
+    {
+      "id": 123,
+      "kind": "reader",
+      "state": "done",
+      "charge": 740,
+      "elapsed": 3306.174
+    },
+    {
+      "id": 124,
+      "kind": "reader",
+      "state": "done",
+      "charge": 712,
+      "elapsed": 2702.34
+    },
+    {
+      "id": 125,
+      "kind": "judge",
+      "state": "done",
+      "charge": 146,
+      "elapsed": 646.052
+    },
+    {
+      "id": 126,
+      "kind": "reader",
+      "state": "done",
+      "charge": 942,
+      "elapsed": 4069.815
+    },
+    {
+      "id": 127,
+      "kind": "judge",
+      "state": "done",
+      "charge": 160,
+      "elapsed": 1001.114
+    },
+    {
+      "id": 128,
+      "kind": "judge",
+      "state": "done",
+      "charge": 127,
+      "elapsed": 797.731
+    },
+    {
+      "id": 129,
+      "kind": "reader",
+      "state": "done",
+      "charge": 674,
+      "elapsed": 2101.641
+    },
+    {
+      "id": 130,
+      "kind": "judge",
+      "state": "done",
+      "charge": 384,
+      "elapsed": 777.692
+    },
+    {
+      "id": 131,
+      "kind": "judge",
+      "state": "done",
+      "charge": 125,
+      "elapsed": 684.275
+    },
+    {
+      "id": 132,
+      "kind": "judge",
+      "state": "done",
+      "charge": 118,
+      "elapsed": 649.234
+    },
+    {
+      "id": 133,
+      "kind": "judge",
+      "state": "done",
+      "charge": 129,
+      "elapsed": 683.693
+    },
+    {
+      "id": 134,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1223,
+      "elapsed": 6301.421
+    },
+    {
+      "id": 135,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1008,
+      "elapsed": 4380.879
+    },
+    {
+      "id": 136,
+      "kind": "reader",
+      "state": "done",
+      "charge": 996,
+      "elapsed": 4767.554
+    },
+    {
+      "id": 137,
+      "kind": "judge",
+      "state": "done",
+      "charge": 240,
+      "elapsed": 688.366
+    },
+    {
+      "id": 138,
+      "kind": "reader",
+      "state": "done",
+      "charge": 961,
+      "elapsed": 4261.88
+    },
+    {
+      "id": 139,
+      "kind": "reader",
+      "state": "done",
+      "charge": 976,
+      "elapsed": 4754.629
+    },
+    {
+      "id": 140,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1092,
+      "elapsed": 5753.638
+    },
+    {
+      "id": 141,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1035,
+      "elapsed": 4852.93
+    },
+    {
+      "id": 142,
+      "kind": "judge",
+      "state": "done",
+      "charge": 152,
+      "elapsed": 639.139
+    },
+    {
+      "id": 143,
+      "kind": "judge",
+      "state": "done",
+      "charge": 123,
+      "elapsed": 768.806
+    },
+    {
+      "id": 144,
+      "kind": "judge",
+      "state": "done",
+      "charge": 140,
+      "elapsed": 628.293
+    },
+    {
+      "id": 145,
+      "kind": "judge",
+      "state": "done",
+      "charge": 156,
+      "elapsed": 615.027
+    },
+    {
+      "id": 146,
+      "kind": "reader",
+      "state": "done",
+      "charge": 834,
+      "elapsed": 4573.777
+    },
+    {
+      "id": 147,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1108,
+      "elapsed": 5385.649
+    },
+    {
+      "id": 148,
+      "kind": "reader",
+      "state": "done",
+      "charge": 683,
+      "elapsed": 2241.497
+    },
+    {
+      "id": 149,
+      "kind": "reader",
+      "state": "done",
+      "charge": 642,
+      "elapsed": 1999.298
+    },
+    {
+      "id": 150,
+      "kind": "judge",
+      "state": "done",
+      "charge": 379,
+      "elapsed": 713.263
+    },
+    {
+      "id": 151,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1082,
+      "elapsed": 5124.026
+    },
+    {
+      "id": 152,
+      "kind": "judge",
+      "state": "done",
+      "charge": 375,
+      "elapsed": 936.446
+    },
+    {
+      "id": 153,
+      "kind": "judge",
+      "state": "done",
+      "charge": 398,
+      "elapsed": 667.051
+    },
+    {
+      "id": 154,
+      "kind": "judge",
+      "state": "done",
+      "charge": 128,
+      "elapsed": 956.473
+    },
+    {
+      "id": 155,
+      "kind": "judge",
+      "state": "done",
+      "charge": 126,
+      "elapsed": 819.784
+    },
+    {
+      "id": 156,
+      "kind": "judge",
+      "state": "done",
+      "charge": 393,
+      "elapsed": 843.696
+    },
+    {
+      "id": 157,
+      "kind": "judge",
+      "state": "done",
+      "charge": 396,
+      "elapsed": 865.986
+    },
+    {
+      "id": 158,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1010,
+      "elapsed": 4276.027
+    },
+    {
+      "id": 159,
+      "kind": "reader",
+      "state": "done",
+      "charge": 986,
+      "elapsed": 3931.947
+    },
+    {
+      "id": 160,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1160,
+      "elapsed": 5874.715
+    },
+    {
+      "id": 161,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1056,
+      "elapsed": 5501.525
+    },
+    {
+      "id": 162,
+      "kind": "judge",
+      "state": "done",
+      "charge": 391,
+      "elapsed": 1442.78
+    },
+    {
+      "id": 163,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1054,
+      "elapsed": 5357.95
+    },
+    {
+      "id": 164,
+      "kind": "reader",
+      "state": "done",
+      "charge": 961,
+      "elapsed": 6290.026
+    },
+    {
+      "id": 165,
+      "kind": "judge",
+      "state": "done",
+      "charge": 448,
+      "elapsed": 1018.883
+    },
+    {
+      "id": 166,
+      "kind": "judge",
+      "state": "done",
+      "charge": 465,
+      "elapsed": 790.371
+    },
+    {
+      "id": 167,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1160,
+      "elapsed": 5695.216
+    },
+    {
+      "id": 168,
+      "kind": "reader",
+      "state": "done",
+      "charge": 974,
+      "elapsed": 4299.226
+    },
+    {
+      "id": 169,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1073,
+      "elapsed": 5674.516
+    },
+    {
+      "id": 170,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1075,
+      "elapsed": 5507.444
+    },
+    {
+      "id": 171,
+      "kind": "judge",
+      "state": "done",
+      "charge": 481,
+      "elapsed": 1026.596
+    },
+    {
+      "id": 172,
+      "kind": "reader",
+      "state": "done",
+      "charge": 945,
+      "elapsed": 5309.564
+    },
+    {
+      "id": 173,
+      "kind": "judge",
+      "state": "done",
+      "charge": 426,
+      "elapsed": 631.799
+    },
+    {
+      "id": 174,
+      "kind": "judge",
+      "state": "done",
+      "charge": 395,
+      "elapsed": 596.476
+    },
+    {
+      "id": 175,
+      "kind": "judge",
+      "state": "done",
+      "charge": 405,
+      "elapsed": 916.403
+    },
+    {
+      "id": 176,
+      "kind": "judge",
+      "state": "done",
+      "charge": 462,
+      "elapsed": 673.789
+    },
+    {
+      "id": 177,
+      "kind": "judge",
+      "state": "done",
+      "charge": 376,
+      "elapsed": 764.366
+    },
+    {
+      "id": 178,
+      "kind": "judge",
+      "state": "done",
+      "charge": 424,
+      "elapsed": 839.458
+    },
+    {
+      "id": 179,
+      "kind": "judge",
+      "state": "done",
+      "charge": 455,
+      "elapsed": 633.331
+    },
+    {
+      "id": 180,
+      "kind": "reader",
+      "state": "done",
+      "charge": 938,
+      "elapsed": 4562.954
+    },
+    {
+      "id": 181,
+      "kind": "judge",
+      "state": "done",
+      "charge": 396,
+      "elapsed": 573.522
+    },
+    {
+      "id": 182,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1001,
+      "elapsed": 5168.119
+    },
+    {
+      "id": 183,
+      "kind": "judge",
+      "state": "done",
+      "charge": 402,
+      "elapsed": 602.191
+    },
+    {
+      "id": 184,
+      "kind": "judge",
+      "state": "done",
+      "charge": 448,
+      "elapsed": 629.137
+    },
+    {
+      "id": 185,
+      "kind": "judge",
+      "state": "done",
+      "charge": 482,
+      "elapsed": 567.737
+    },
+    {
+      "id": 186,
+      "kind": "reader",
+      "state": "done",
+      "charge": 1014,
+      "elapsed": 5640.959
+    },
+    {
+      "id": 187,
+      "kind": "judge",
+      "state": "done",
+      "charge": 397,
+      "elapsed": 1151.445
+    },
+    {
+      "id": 188,
+      "kind": "judge",
+      "state": "done",
+      "charge": 365,
+      "elapsed": 813.008
+    },
+    {
+      "id": 189,
+      "kind": "judge",
+      "state": "done",
+      "charge": 475,
+      "elapsed": 692.913
+    },
+    {
+      "id": 190,
+      "kind": "judge",
+      "state": "done",
+      "charge": 439,
+      "elapsed": 626.03
+    }
+  ]
+}

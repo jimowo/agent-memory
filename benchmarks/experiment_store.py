@@ -15,6 +15,7 @@ HEX = re.compile("[0-9a-f]{64}")
 NAME = re.compile("[a-z][a-z0-9_]{0,63}")
 CASE = re.compile(
     r"(?:hotpot|lme):[1-9]\d*|beam:\d+-(?:multi_session_reasoning|temporal_reasoning|preference_following)-[01]"
+    r"|holdout:\d+-(?:knowledge_update|instruction_following)-0|fixture:(?:count|preference)-\d+"
 )
 
 
@@ -175,7 +176,7 @@ class Journal:
         require(
             decision in ("reject", "hold", "validate") and HEX.fullmatch(source_hash)
         )
-        require(source in ("v026", "v029", "v031") and all(NAME.fullmatch(f) for f in failures))
+        require(source in ("v026", "v029", "v031", "v032") and all(NAME.fullmatch(f) for f in failures))
         require(all(CASE.fullmatch(case) for case in [*losses, *gains]))
         require(
             not set(losses) & set(gains)

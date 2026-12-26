@@ -1,0 +1,113 @@
+{
+  "parent": "a3383a4010e735a962e1f6cc76b6d87f36620797",
+  "locked": {
+    "benchmarks/trials031.py": "4c65199e02b3df71b3d2044cdfddf9ddf86a75f5faa7def46f3079fb4b36b09b",
+    "benchmarks/run031.py": "0f1bdea688459d4aa270e70b5b5f41b1c4541fa421ebf62a4552ee2222b99c1d",
+    "benchmarks/scheduler031.py": "597274626da2a1b73c8cd4ab63a42aa66dbf7d0bd3313fe57549f51552b78d88",
+    "benchmarks/protocol031.md": "84a976abe9839f9cbfcc72ac094f833fd163ad7a3be27f71a176b8591592ad7d",
+    "memo_field/liteftp.py": "aa3064dff9a0aebb6841c6d78da323e4b32d3ba9ee37f4edb591fb4a8a152b92",
+    "memo_field/ars.py": "c5e8c9113a5f62caa291b7604a245ce78c21575104dfb959b0a61042ac9e1979",
+    "memo_field/closerouter.py": "b86a70460c36abc1119150048ad68be763ab8a261bdddf87e4e68de6f9ed59fc"
+  },
+  "patch": "a380420d07e898f7ceb7c4efc60c7796bc30600ab2e8db93b6ef8a40d6364f74",
+  "protocol": "6666da767d1ab359ad987596d2e06ab77d20efcf8827c3ee8dc634953b25edab",
+  "sample": "e6bbc43eeebc9cceb94d284c3bb20ea17145f45bdff127c1be0e776ae2240b31",
+  "issues": [
+    {
+      "id": "beam:9-multi_session_reasoning-0",
+      "arm": "append_if_missing",
+      "edits": [
+        [
+          0,
+          285
+        ]
+      ],
+      "category": "multi"
+    },
+    {
+      "id": "beam:3-multi_session_reasoning-1",
+      "arm": "append_if_missing",
+      "edits": [
+        [
+          0,
+          893
+        ]
+      ],
+      "category": "multi"
+    },
+    {
+      "id": "beam:20-temporal_reasoning-1",
+      "arm": "append_if_missing",
+      "edits": [
+        [
+          0,
+          218
+        ]
+      ],
+      "category": "time"
+    },
+    {
+      "id": "beam:6-preference_following-1",
+      "arm": "preserve_confirmed_constraints",
+      "edits": [
+        [
+          1200,
+          165
+        ],
+        [
+          1200,
+          433
+        ]
+      ],
+      "category": "preference"
+    },
+    {
+      "id": "beam:13-preference_following-1",
+      "arm": "preserve_confirmed_constraints",
+      "edits": [
+        [
+          1200,
+          400
+        ],
+        [
+          1200,
+          489
+        ]
+      ],
+      "category": "preference"
+    },
+    {
+      "id": "lme:161",
+      "arm": "preserve_confirmed_constraints",
+      "edits": [
+        [
+          1200,
+          280
+        ]
+      ],
+      "category": "preference"
+    },
+    {
+      "id": "beam:4-temporal_reasoning-1",
+      "arm": "append_if_missing",
+      "edits": [
+        [
+          0,
+          515
+        ]
+      ],
+      "category": "time"
+    },
+    {
+      "id": "beam:14-preference_following-1",
+      "arm": "preserve_confirmed_constraints",
+      "edits": [
+        [
+          1200,
+          593
+        ]
+      ],
+      "category": "preference"
+    }
+  ]
+}
