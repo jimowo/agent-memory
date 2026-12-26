@@ -1,0 +1,2277 @@
+{
+  "manifest": {
+    "freeze": "d07ff453d14aa0c4615cd3063bc2685a7f8f833743ec4c4c8d4a24de7568372f",
+    "sample": "d948ecf8b5bdf1a70a24ea9cf573b2a4fd7dfab083f0f193d05ade9c9836e7a1",
+    "budget": {
+      "calls": 280,
+      "tokens": 1200000,
+      "seconds": 1800,
+      "attempts": 2
+    }
+  },
+  "paired": [
+    {
+      "id": "holdout:1-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5208,
+        "ms": 11506.401
+      },
+      "local": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5208,
+        "ms": 11506.401
+      },
+      "both": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5208,
+        "ms": 11506.401
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:1-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3748,
+        "ms": 5930.802
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3862,
+        "ms": 6305.785
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3862,
+        "ms": 6305.785
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:10-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4758,
+        "ms": 10916.942
+      },
+      "local": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4758,
+        "ms": 10916.942
+      },
+      "both": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4758,
+        "ms": 10916.942
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:10-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4507,
+        "ms": 12017.528
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4396,
+        "ms": 10951.381
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4396,
+        "ms": 10951.381
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:11-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2481,
+        "ms": 5655.982
+      },
+      "local": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2481,
+        "ms": 5655.982
+      },
+      "both": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2481,
+        "ms": 5655.982
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:11-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3119,
+        "ms": 10831.38
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2934,
+        "ms": 8780.244
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2934,
+        "ms": 8780.244
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:12-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3206,
+        "ms": 5341.537
+      },
+      "local": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3206,
+        "ms": 5341.537
+      },
+      "both": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3206,
+        "ms": 5341.537
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:12-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2898,
+        "ms": 5591.506
+      },
+      "local": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2898,
+        "ms": 5591.506
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3526,
+        "ms": 11806.13
+      },
+      "extra": 1
+    },
+    {
+      "id": "holdout:13-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3633,
+        "ms": 8904.424
+      },
+      "local": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3633,
+        "ms": 8904.424
+      },
+      "both": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3633,
+        "ms": 8904.424
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:13-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3707,
+        "ms": 13203.816
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3229,
+        "ms": 10526.572
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3229,
+        "ms": 10526.572
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:14-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4436,
+        "ms": 7300.35
+      },
+      "local": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4436,
+        "ms": 7300.35
+      },
+      "both": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4436,
+        "ms": 7300.35
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:14-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2951,
+        "ms": 7319.628
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3083,
+        "ms": 8042.19
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3083,
+        "ms": 8042.19
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:15-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3750,
+        "ms": 2805.701
+      },
+      "local": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3750,
+        "ms": 2805.701
+      },
+      "both": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3750,
+        "ms": 2805.701
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:15-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4375,
+        "ms": 8534.838
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3963,
+        "ms": 7189.158
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3963,
+        "ms": 7189.158
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:16-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3762,
+        "ms": 7801.124
+      },
+      "local": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3762,
+        "ms": 7801.124
+      },
+      "both": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3762,
+        "ms": 7801.124
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:16-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4410,
+        "ms": 12440.167
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4331,
+        "ms": 5660.828
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4247,
+        "ms": 4772.585
+      },
+      "extra": 1
+    },
+    {
+      "id": "holdout:17-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3433,
+        "ms": 9900.315
+      },
+      "local": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3433,
+        "ms": 9900.315
+      },
+      "both": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3433,
+        "ms": 9900.315
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:17-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2606,
+        "ms": 5234.009
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3133,
+        "ms": 8161.385
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3133,
+        "ms": 8161.385
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:18-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3890,
+        "ms": 10440.958
+      },
+      "local": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3890,
+        "ms": 10440.958
+      },
+      "both": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3890,
+        "ms": 10440.958
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:18-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3204,
+        "ms": 10034.621
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3205,
+        "ms": 9771.504
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3205,
+        "ms": 9771.504
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:19-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4089,
+        "ms": 4391.21
+      },
+      "local": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4089,
+        "ms": 4391.21
+      },
+      "both": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4089,
+        "ms": 4391.21
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:19-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2877,
+        "ms": 9750.684
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3449,
+        "ms": 13228.282
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3449,
+        "ms": 13228.282
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:2-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5048,
+        "ms": 6571.233
+      },
+      "local": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5048,
+        "ms": 6571.233
+      },
+      "both": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5048,
+        "ms": 6571.233
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:2-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3246,
+        "ms": 4547.912
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3344,
+        "ms": 6090.476
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3344,
+        "ms": 6090.476
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:20-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4423,
+        "ms": 9925.943
+      },
+      "local": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4423,
+        "ms": 9925.943
+      },
+      "both": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4423,
+        "ms": 9925.943
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:20-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2597,
+        "ms": 5155.372
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2926,
+        "ms": 7121.978
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2926,
+        "ms": 7121.978
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:3-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5289,
+        "ms": 10446.934
+      },
+      "local": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5289,
+        "ms": 10446.934
+      },
+      "both": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5289,
+        "ms": 10446.934
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:3-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5526,
+        "ms": 8921.12
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5437,
+        "ms": 8418.225
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5437,
+        "ms": 8418.225
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:4-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5020,
+        "ms": 6207.812
+      },
+      "local": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5020,
+        "ms": 6207.812
+      },
+      "both": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5020,
+        "ms": 6207.812
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:4-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3478,
+        "ms": 7592.735
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3657,
+        "ms": 9324.309
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3657,
+        "ms": 9324.309
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:5-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 6909,
+        "ms": 26980.139
+      },
+      "local": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 6909,
+        "ms": 26980.139
+      },
+      "both": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 6909,
+        "ms": 26980.139
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:5-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4493,
+        "ms": 8160.736
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4440,
+        "ms": 8906.519
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4440,
+        "ms": 8906.519
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:6-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3946,
+        "ms": 6758.804
+      },
+      "local": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3946,
+        "ms": 6758.804
+      },
+      "both": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3946,
+        "ms": 6758.804
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:6-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 1,
+        "wrong": false,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3186,
+        "ms": 10364.096
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2666,
+        "ms": 7015.238
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2666,
+        "ms": 7015.238
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:7-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4149,
+        "ms": 8393.324
+      },
+      "local": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4149,
+        "ms": 8393.324
+      },
+      "both": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4149,
+        "ms": 8393.324
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:7-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3173,
+        "ms": 6215.646
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3327,
+        "ms": 7000.61
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3290,
+        "ms": 6318.58
+      },
+      "extra": 1
+    },
+    {
+      "id": "holdout:8-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4346,
+        "ms": 13885.788
+      },
+      "local": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4346,
+        "ms": 13885.788
+      },
+      "both": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 4346,
+        "ms": 13885.788
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:8-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2617,
+        "ms": 5556.866
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2712,
+        "ms": 7497.171
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2712,
+        "ms": 7497.171
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:9-information_extraction-1",
+      "cat": "information_extraction",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5384,
+        "ms": 7829.828
+      },
+      "local": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5384,
+        "ms": 7829.828
+      },
+      "both": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 5384,
+        "ms": 7829.828
+      },
+      "extra": 0
+    },
+    {
+      "id": "holdout:9-contradiction_resolution-1",
+      "cat": "contradiction_resolution",
+      "risk": false,
+      "base": {
+        "changed": false,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 3221,
+        "ms": 11542.858
+      },
+      "local": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2718,
+        "ms": 7495.752
+      },
+      "both": {
+        "changed": true,
+        "score": 0,
+        "wrong": true,
+        "refused": false,
+        "invalid": false,
+        "tokens": 2718,
+        "ms": 7495.752
+      },
+      "extra": 0
+    }
+  ],
+  "calls": [
+    {
+      "id": 1,
+      "kind": "reader",
+      "state": "done",
+      "charge": 5208,
+      "elapsed": 11506.401
+    },
+    {
+      "id": 2,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3862,
+      "elapsed": 6305.785
+    },
+    {
+      "id": 3,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4758,
+      "elapsed": 10916.942
+    },
+    {
+      "id": 4,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4396,
+      "elapsed": 10951.381
+    },
+    {
+      "id": 5,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2481,
+      "elapsed": 5655.982
+    },
+    {
+      "id": 6,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3119,
+      "elapsed": 10831.38
+    },
+    {
+      "id": 7,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3206,
+      "elapsed": 5341.537
+    },
+    {
+      "id": 8,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2898,
+      "elapsed": 5591.506
+    },
+    {
+      "id": 9,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3633,
+      "elapsed": 8904.424
+    },
+    {
+      "id": 10,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3229,
+      "elapsed": 10526.572
+    },
+    {
+      "id": 11,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4436,
+      "elapsed": 7300.35
+    },
+    {
+      "id": 12,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3083,
+      "elapsed": 8042.19
+    },
+    {
+      "id": 13,
+      "kind": "judge",
+      "state": "done",
+      "charge": 462,
+      "elapsed": 695.274
+    },
+    {
+      "id": 14,
+      "kind": "judge",
+      "state": "done",
+      "charge": 316,
+      "elapsed": 711.893
+    },
+    {
+      "id": 15,
+      "kind": "judge",
+      "state": "done",
+      "charge": 433,
+      "elapsed": 579.891
+    },
+    {
+      "id": 16,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3750,
+      "elapsed": 2805.701
+    },
+    {
+      "id": 17,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3963,
+      "elapsed": 7189.158
+    },
+    {
+      "id": 18,
+      "kind": "judge",
+      "state": "done",
+      "charge": 307,
+      "elapsed": 1080.194
+    },
+    {
+      "id": 19,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3526,
+      "elapsed": 11806.13
+    },
+    {
+      "id": 20,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3748,
+      "elapsed": 5930.802
+    },
+    {
+      "id": 21,
+      "kind": "judge",
+      "state": "done",
+      "charge": 437,
+      "elapsed": 643.695
+    },
+    {
+      "id": 22,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3762,
+      "elapsed": 7801.124
+    },
+    {
+      "id": 23,
+      "kind": "judge",
+      "state": "done",
+      "charge": 369,
+      "elapsed": 993.83
+    },
+    {
+      "id": 24,
+      "kind": "judge",
+      "state": "done",
+      "charge": 125,
+      "elapsed": 931.262
+    },
+    {
+      "id": 25,
+      "kind": "judge",
+      "state": "done",
+      "charge": 539,
+      "elapsed": 552.593
+    },
+    {
+      "id": 26,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2951,
+      "elapsed": 7319.628
+    },
+    {
+      "id": 27,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4410,
+      "elapsed": 12440.167
+    },
+    {
+      "id": 28,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3433,
+      "elapsed": 9900.315
+    },
+    {
+      "id": 29,
+      "kind": "judge",
+      "state": "done",
+      "charge": 371,
+      "elapsed": 730.321
+    },
+    {
+      "id": 30,
+      "kind": "judge",
+      "state": "done",
+      "charge": 415,
+      "elapsed": 1321.789
+    },
+    {
+      "id": 31,
+      "kind": "judge",
+      "state": "done",
+      "charge": 687,
+      "elapsed": 1037.397
+    },
+    {
+      "id": 32,
+      "kind": "judge",
+      "state": "done",
+      "charge": 337,
+      "elapsed": 711.93
+    },
+    {
+      "id": 33,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3707,
+      "elapsed": 13203.816
+    },
+    {
+      "id": 34,
+      "kind": "judge",
+      "state": "done",
+      "charge": 611,
+      "elapsed": 978.574
+    },
+    {
+      "id": 35,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4507,
+      "elapsed": 12017.528
+    },
+    {
+      "id": 36,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2606,
+      "elapsed": 5234.009
+    },
+    {
+      "id": 37,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2934,
+      "elapsed": 8780.244
+    },
+    {
+      "id": 38,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3890,
+      "elapsed": 10440.958
+    },
+    {
+      "id": 39,
+      "kind": "judge",
+      "state": "done",
+      "charge": 270,
+      "elapsed": 1056.981
+    },
+    {
+      "id": 40,
+      "kind": "judge",
+      "state": "done",
+      "charge": 284,
+      "elapsed": 1254.171
+    },
+    {
+      "id": 41,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3205,
+      "elapsed": 9771.504
+    },
+    {
+      "id": 42,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4375,
+      "elapsed": 8534.838
+    },
+    {
+      "id": 43,
+      "kind": "judge",
+      "state": "done",
+      "charge": 443,
+      "elapsed": 1116.968
+    },
+    {
+      "id": 44,
+      "kind": "judge",
+      "state": "done",
+      "charge": 334,
+      "elapsed": 978.616
+    },
+    {
+      "id": 45,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4089,
+      "elapsed": 4391.21
+    },
+    {
+      "id": 46,
+      "kind": "judge",
+      "state": "done",
+      "charge": 219,
+      "elapsed": 1260.584
+    },
+    {
+      "id": 47,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2877,
+      "elapsed": 9750.684
+    },
+    {
+      "id": 48,
+      "kind": "judge",
+      "state": "done",
+      "charge": 329,
+      "elapsed": 1411.248
+    },
+    {
+      "id": 49,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3133,
+      "elapsed": 8161.385
+    },
+    {
+      "id": 50,
+      "kind": "reader",
+      "state": "done",
+      "charge": 5048,
+      "elapsed": 6571.233
+    },
+    {
+      "id": 51,
+      "kind": "judge",
+      "state": "done",
+      "charge": 362,
+      "elapsed": 1021.504
+    },
+    {
+      "id": 52,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3344,
+      "elapsed": 6090.476
+    },
+    {
+      "id": 53,
+      "kind": "judge",
+      "state": "done",
+      "charge": 403,
+      "elapsed": 764.399
+    },
+    {
+      "id": 54,
+      "kind": "judge",
+      "state": "done",
+      "charge": 155,
+      "elapsed": 574.704
+    },
+    {
+      "id": 55,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4423,
+      "elapsed": 9925.943
+    },
+    {
+      "id": 56,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2926,
+      "elapsed": 7121.978
+    },
+    {
+      "id": 57,
+      "kind": "judge",
+      "state": "done",
+      "charge": 257,
+      "elapsed": 806.727
+    },
+    {
+      "id": 58,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4247,
+      "elapsed": 4772.585
+    },
+    {
+      "id": 59,
+      "kind": "judge",
+      "state": "done",
+      "charge": 519,
+      "elapsed": 1018.458
+    },
+    {
+      "id": 60,
+      "kind": "judge",
+      "state": "done",
+      "charge": 325,
+      "elapsed": 1046.684
+    },
+    {
+      "id": 61,
+      "kind": "judge",
+      "state": "done",
+      "charge": 287,
+      "elapsed": 683.695
+    },
+    {
+      "id": 62,
+      "kind": "reader",
+      "state": "done",
+      "charge": 5289,
+      "elapsed": 10446.934
+    },
+    {
+      "id": 63,
+      "kind": "judge",
+      "state": "done",
+      "charge": 448,
+      "elapsed": 924.272
+    },
+    {
+      "id": 64,
+      "kind": "reader",
+      "state": "done",
+      "charge": 5526,
+      "elapsed": 8921.12
+    },
+    {
+      "id": 65,
+      "kind": "reader",
+      "state": "done",
+      "charge": 5020,
+      "elapsed": 6207.812
+    },
+    {
+      "id": 66,
+      "kind": "judge",
+      "state": "done",
+      "charge": 358,
+      "elapsed": 791.72
+    },
+    {
+      "id": 67,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3204,
+      "elapsed": 10034.621
+    },
+    {
+      "id": 68,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3657,
+      "elapsed": 9324.309
+    },
+    {
+      "id": 69,
+      "kind": "judge",
+      "state": "done",
+      "charge": 532,
+      "elapsed": 1001.929
+    },
+    {
+      "id": 70,
+      "kind": "judge",
+      "state": "done",
+      "charge": 308,
+      "elapsed": 930.14
+    },
+    {
+      "id": 71,
+      "kind": "judge",
+      "state": "done",
+      "charge": 282,
+      "elapsed": 901.899
+    },
+    {
+      "id": 72,
+      "kind": "reader",
+      "state": "done",
+      "charge": 6909,
+      "elapsed": 26980.139
+    },
+    {
+      "id": 73,
+      "kind": "judge",
+      "state": "done",
+      "charge": 403,
+      "elapsed": 664.857
+    },
+    {
+      "id": 74,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4440,
+      "elapsed": 8906.519
+    },
+    {
+      "id": 75,
+      "kind": "judge",
+      "state": "done",
+      "charge": 255,
+      "elapsed": 775.313
+    },
+    {
+      "id": 76,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3246,
+      "elapsed": 4547.912
+    },
+    {
+      "id": 77,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3449,
+      "elapsed": 13228.282
+    },
+    {
+      "id": 78,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4331,
+      "elapsed": 5660.828
+    },
+    {
+      "id": 79,
+      "kind": "judge",
+      "state": "done",
+      "charge": 381,
+      "elapsed": 585.698
+    },
+    {
+      "id": 80,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2597,
+      "elapsed": 5155.372
+    },
+    {
+      "id": 81,
+      "kind": "judge",
+      "state": "done",
+      "charge": 322,
+      "elapsed": 579.834
+    },
+    {
+      "id": 82,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3946,
+      "elapsed": 6758.804
+    },
+    {
+      "id": 83,
+      "kind": "judge",
+      "state": "done",
+      "charge": 693,
+      "elapsed": 791.579
+    },
+    {
+      "id": 84,
+      "kind": "judge",
+      "state": "done",
+      "charge": 285,
+      "elapsed": 1034.536
+    },
+    {
+      "id": 85,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2666,
+      "elapsed": 7015.238
+    },
+    {
+      "id": 86,
+      "kind": "judge",
+      "state": "done",
+      "charge": 287,
+      "elapsed": 953.271
+    },
+    {
+      "id": 87,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4149,
+      "elapsed": 8393.324
+    },
+    {
+      "id": 88,
+      "kind": "judge",
+      "state": "done",
+      "charge": 256,
+      "elapsed": 630.633
+    },
+    {
+      "id": 89,
+      "kind": "reader",
+      "state": "done",
+      "charge": 5437,
+      "elapsed": 8418.225
+    },
+    {
+      "id": 90,
+      "kind": "judge",
+      "state": "done",
+      "charge": 457,
+      "elapsed": 681.708
+    },
+    {
+      "id": 91,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3173,
+      "elapsed": 6215.646
+    },
+    {
+      "id": 92,
+      "kind": "judge",
+      "state": "done",
+      "charge": 481,
+      "elapsed": 701.173
+    },
+    {
+      "id": 93,
+      "kind": "judge",
+      "state": "done",
+      "charge": 315,
+      "elapsed": 750.866
+    },
+    {
+      "id": 94,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4346,
+      "elapsed": 13885.788
+    },
+    {
+      "id": 95,
+      "kind": "judge",
+      "state": "done",
+      "charge": 359,
+      "elapsed": 739.427
+    },
+    {
+      "id": 96,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3478,
+      "elapsed": 7592.735
+    },
+    {
+      "id": 97,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2712,
+      "elapsed": 7497.171
+    },
+    {
+      "id": 98,
+      "kind": "reader",
+      "state": "done",
+      "charge": 5384,
+      "elapsed": 7829.828
+    },
+    {
+      "id": 99,
+      "kind": "judge",
+      "state": "done",
+      "charge": 397,
+      "elapsed": 852.469
+    },
+    {
+      "id": 100,
+      "kind": "reader",
+      "state": "done",
+      "charge": 4493,
+      "elapsed": 8160.736
+    },
+    {
+      "id": 101,
+      "kind": "judge",
+      "state": "done",
+      "charge": 358,
+      "elapsed": 642.687
+    },
+    {
+      "id": 102,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2718,
+      "elapsed": 7495.752
+    },
+    {
+      "id": 103,
+      "kind": "judge",
+      "state": "done",
+      "charge": 331,
+      "elapsed": 637.643
+    },
+    {
+      "id": 104,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3186,
+      "elapsed": 10364.096
+    },
+    {
+      "id": 105,
+      "kind": "judge",
+      "state": "done",
+      "charge": 305,
+      "elapsed": 683.548
+    },
+    {
+      "id": 106,
+      "kind": "judge",
+      "state": "done",
+      "charge": 477,
+      "elapsed": 669.446
+    },
+    {
+      "id": 107,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3290,
+      "elapsed": 6318.58
+    },
+    {
+      "id": 108,
+      "kind": "judge",
+      "state": "done",
+      "charge": 437,
+      "elapsed": 794.632
+    },
+    {
+      "id": 109,
+      "kind": "judge",
+      "state": "done",
+      "charge": 336,
+      "elapsed": 971.577
+    },
+    {
+      "id": 110,
+      "kind": "judge",
+      "state": "done",
+      "charge": 429,
+      "elapsed": 927.815
+    },
+    {
+      "id": 111,
+      "kind": "judge",
+      "state": "done",
+      "charge": 276,
+      "elapsed": 1008.729
+    },
+    {
+      "id": 112,
+      "kind": "judge",
+      "state": "done",
+      "charge": 514,
+      "elapsed": 668.855
+    },
+    {
+      "id": 113,
+      "kind": "reader",
+      "state": "done",
+      "charge": 2617,
+      "elapsed": 5556.866
+    },
+    {
+      "id": 114,
+      "kind": "judge",
+      "state": "done",
+      "charge": 399,
+      "elapsed": 1206.64
+    },
+    {
+      "id": 115,
+      "kind": "judge",
+      "state": "done",
+      "charge": 356,
+      "elapsed": 1709.161
+    },
+    {
+      "id": 116,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3221,
+      "elapsed": 11542.858
+    },
+    {
+      "id": 117,
+      "kind": "judge",
+      "state": "done",
+      "charge": 307,
+      "elapsed": 660.074
+    },
+    {
+      "id": 118,
+      "kind": "reader",
+      "state": "done",
+      "charge": 3327,
+      "elapsed": 7000.61
+    },
+    {
+      "id": 119,
+      "kind": "judge",
+      "state": "done",
+      "charge": 452,
+      "elapsed": 699.312
+    },
+    {
+      "id": 120,
+      "kind": "judge",
+      "state": "done",
+      "charge": 278,
+      "elapsed": 760.776
+    },
+    {
+      "id": 121,
+      "kind": "judge",
+      "state": "done",
+      "charge": 402,
+      "elapsed": 1411.127
+    },
+    {
+      "id": 122,
+      "kind": "judge",
+      "state": "done",
+      "charge": 165,
+      "elapsed": 825.486
+    },
+    {
+      "id": 123,
+      "kind": "judge",
+      "state": "done",
+      "charge": 300,
+      "elapsed": 969.706
+    },
+    {
+      "id": 124,
+      "kind": "judge",
+      "state": "done",
+      "charge": 365,
+      "elapsed": 817.292
+    }
+  ],
+  "decision": {
+    "status": "complete",
+    "metrics": {
+      "base": {
+        "n": 40,
+        "correct": 7,
+        "wrong": 33,
+        "refused": 0,
+        "tokens": 157099,
+        "invalid": 0,
+        "p95_ms": 13203.816,
+        "index_delta": 0,
+        "changed": 0,
+        "lost": [],
+        "gained": [],
+        "new_wrong": [],
+        "new_refused": [],
+        "violations": []
+      },
+      "local": {
+        "n": 40,
+        "correct": 6,
+        "wrong": 34,
+        "refused": 0,
+        "tokens": 156870,
+        "invalid": 0,
+        "p95_ms": 13228.282,
+        "index_delta": 0,
+        "changed": 19,
+        "lost": [
+          "holdout:6-contradiction_resolution-1"
+        ],
+        "gained": [],
+        "new_wrong": [
+          "holdout:6-contradiction_resolution-1"
+        ],
+        "new_refused": [],
+        "violations": [
+          "lost",
+          "new_wrong"
+        ]
+      },
+      "both": {
+        "n": 40,
+        "correct": 6,
+        "wrong": 34,
+        "refused": 0,
+        "tokens": 157377,
+        "invalid": 0,
+        "p95_ms": 13228.282,
+        "index_delta": 0,
+        "changed": 20,
+        "lost": [
+          "holdout:6-contradiction_resolution-1"
+        ],
+        "gained": [],
+        "new_wrong": [
+          "holdout:6-contradiction_resolution-1"
+        ],
+        "new_refused": [],
+        "violations": [
+          "lost",
+          "new_wrong"
+        ]
+      }
+    },
+    "front": [
+      "base"
+    ],
+    "winner": "base",
+    "selected": "base",
+    "promotion": false
+  }
+}

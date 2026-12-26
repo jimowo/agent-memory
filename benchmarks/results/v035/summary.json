@@ -1,0 +1,387 @@
+{
+  "diagnosis": {
+    "missing": 8,
+    "reader": 10,
+    "undetected": 2
+  },
+  "groups": {
+    "replay": {
+      "status": "complete",
+      "metrics": {
+        "base": {
+          "n": 20,
+          "correct": 0,
+          "wrong": 20,
+          "refused": 0,
+          "tokens": 74207,
+          "invalid": 0,
+          "p95_ms": 12704.264,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "local": {
+          "n": 20,
+          "correct": 2,
+          "wrong": 18,
+          "refused": 0,
+          "tokens": 74142,
+          "invalid": 0,
+          "p95_ms": 10445.905,
+          "index_delta": 0,
+          "changed": 17,
+          "lost": [],
+          "gained": [
+            "holdout:13-contradiction_resolution-0",
+            "holdout:9-contradiction_resolution-0"
+          ],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "both": {
+          "n": 20,
+          "correct": 2,
+          "wrong": 18,
+          "refused": 0,
+          "tokens": 75166,
+          "invalid": 0,
+          "p95_ms": 10445.905,
+          "index_delta": 0,
+          "changed": 18,
+          "lost": [],
+          "gained": [
+            "holdout:13-contradiction_resolution-0",
+            "holdout:9-contradiction_resolution-0"
+          ],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        }
+      },
+      "front": [
+        "local"
+      ],
+      "winner": "local",
+      "selected": "base",
+      "promotion": false
+    },
+    "full": {
+      "status": "complete",
+      "metrics": {
+        "base": {
+          "n": 620,
+          "correct": 504,
+          "wrong": 107,
+          "refused": 7,
+          "tokens": 1750434,
+          "invalid": 2,
+          "p95_ms": 12907.093,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "local": {
+          "n": 620,
+          "correct": 504,
+          "wrong": 107,
+          "refused": 7,
+          "tokens": 1750434,
+          "invalid": 2,
+          "p95_ms": 12907.093,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "both": {
+          "n": 620,
+          "correct": 504,
+          "wrong": 107,
+          "refused": 7,
+          "tokens": 1750434,
+          "invalid": 2,
+          "p95_ms": 12907.093,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        }
+      },
+      "front": [
+        "base",
+        "local",
+        "both"
+      ],
+      "winner": "base",
+      "selected": "base",
+      "promotion": false
+    },
+    "blind": {
+      "status": "complete",
+      "metrics": {
+        "base": {
+          "n": 40,
+          "correct": 7,
+          "wrong": 33,
+          "refused": 0,
+          "tokens": 157099,
+          "invalid": 0,
+          "p95_ms": 13203.816,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "local": {
+          "n": 40,
+          "correct": 6,
+          "wrong": 34,
+          "refused": 0,
+          "tokens": 156870,
+          "invalid": 0,
+          "p95_ms": 13228.282,
+          "index_delta": 0,
+          "changed": 19,
+          "lost": [
+            "holdout:6-contradiction_resolution-1"
+          ],
+          "gained": [],
+          "new_wrong": [
+            "holdout:6-contradiction_resolution-1"
+          ],
+          "new_refused": [],
+          "violations": [
+            "lost",
+            "new_wrong"
+          ]
+        },
+        "both": {
+          "n": 40,
+          "correct": 6,
+          "wrong": 34,
+          "refused": 0,
+          "tokens": 157377,
+          "invalid": 0,
+          "p95_ms": 13228.282,
+          "index_delta": 0,
+          "changed": 20,
+          "lost": [
+            "holdout:6-contradiction_resolution-1"
+          ],
+          "gained": [],
+          "new_wrong": [
+            "holdout:6-contradiction_resolution-1"
+          ],
+          "new_refused": [],
+          "violations": [
+            "lost",
+            "new_wrong"
+          ]
+        }
+      },
+      "front": [
+        "base"
+      ],
+      "winner": "base",
+      "selected": "base",
+      "promotion": false
+    },
+    "contradiction_resolution": {
+      "status": "complete",
+      "metrics": {
+        "base": {
+          "n": 20,
+          "correct": 1,
+          "wrong": 19,
+          "refused": 0,
+          "tokens": 69939,
+          "invalid": 0,
+          "p95_ms": 12440.167,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "local": {
+          "n": 20,
+          "correct": 0,
+          "wrong": 20,
+          "refused": 0,
+          "tokens": 69710,
+          "invalid": 0,
+          "p95_ms": 10951.381,
+          "index_delta": 0,
+          "changed": 19,
+          "lost": [
+            "holdout:6-contradiction_resolution-1"
+          ],
+          "gained": [],
+          "new_wrong": [
+            "holdout:6-contradiction_resolution-1"
+          ],
+          "new_refused": [],
+          "violations": [
+            "lost",
+            "new_wrong"
+          ]
+        },
+        "both": {
+          "n": 20,
+          "correct": 0,
+          "wrong": 20,
+          "refused": 0,
+          "tokens": 70217,
+          "invalid": 0,
+          "p95_ms": 11806.13,
+          "index_delta": 0,
+          "changed": 20,
+          "lost": [
+            "holdout:6-contradiction_resolution-1"
+          ],
+          "gained": [],
+          "new_wrong": [
+            "holdout:6-contradiction_resolution-1"
+          ],
+          "new_refused": [],
+          "violations": [
+            "lost",
+            "new_wrong"
+          ]
+        }
+      },
+      "front": [
+        "base"
+      ],
+      "winner": "base",
+      "selected": "base",
+      "promotion": false
+    },
+    "information_extraction": {
+      "status": "complete",
+      "metrics": {
+        "base": {
+          "n": 20,
+          "correct": 6,
+          "wrong": 14,
+          "refused": 0,
+          "tokens": 87160,
+          "invalid": 0,
+          "p95_ms": 13885.788,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "local": {
+          "n": 20,
+          "correct": 6,
+          "wrong": 14,
+          "refused": 0,
+          "tokens": 87160,
+          "invalid": 0,
+          "p95_ms": 13885.788,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "both": {
+          "n": 20,
+          "correct": 6,
+          "wrong": 14,
+          "refused": 0,
+          "tokens": 87160,
+          "invalid": 0,
+          "p95_ms": 13885.788,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        }
+      },
+      "front": [
+        "base",
+        "local",
+        "both"
+      ],
+      "winner": "base",
+      "selected": "base",
+      "promotion": false
+    }
+  },
+  "costs": {
+    "replay": {
+      "calls": 42,
+      "reader": 21,
+      "tokens": 89138,
+      "hash": "33e2377aa83b344efc125d68440689b2eb7d5798337390a8aacd0231ab9075b4"
+    },
+    "full": {
+      "calls": 0,
+      "reader": 0,
+      "tokens": 0,
+      "hash": "e28fc096a41a2e79828c8c7d0b2655b54d14b47332c95017e97ba0c5ab5632af"
+    },
+    "blind": {
+      "calls": 124,
+      "reader": 62,
+      "tokens": 257876,
+      "hash": "08dbddcd81125ab54b0778f1cdd77ddfbe4d9f591008c3f1d20daa7e115a0a07"
+    }
+  },
+  "extra_cases": {
+    "replay": 4,
+    "full": 0,
+    "blind": 3,
+    "contradiction_resolution": 3,
+    "information_extraction": 0
+  },
+  "failures": {
+    "local": [
+      "blind_lost",
+      "blind_new_wrong",
+      "contradiction_resolution_lost",
+      "contradiction_resolution_new_wrong",
+      "contradiction_resolution_no_gain"
+    ],
+    "both": [
+      "blind_lost",
+      "blind_new_wrong",
+      "contradiction_resolution_lost",
+      "contradiction_resolution_new_wrong",
+      "contradiction_resolution_no_gain"
+    ]
+  },
+  "selected": "base",
+  "promotion": false
+}

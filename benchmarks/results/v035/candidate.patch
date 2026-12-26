@@ -1,0 +1,149 @@
+--- a/benchmarks/trials031.py
++++ b/benchmarks/trials031.py
+@@ -70,56 +70,102 @@
+ 
+ 
+ def contexts(q, h, order, depth):
++    def reconcile(q, h, refs, expand):
++        base = {k: [h[k]["date"], h[k]["text"][:1200]] for k in refs}
++        if not re.search(
++            r"^(?:have|had|did|do|am|was|has|is|were|are|can)\s+(?:I|my|we)\b",
++            q,
++            re.IGNORECASE,
++        ):
++            return base
++        stop = {
++            "ever",
++            "before",
++            "worked",
++            "usually",
++            "been",
++            "have",
++            "used",
++            "this",
++            "project",
++            "about",
++            "what",
++            "after",
++            "with",
++            "from",
++            "that",
++            "there",
++            "when",
++            "during",
++            "really",
++            "never",
++            "also",
++            "some",
++            "other",
++            "just",
++            "would",
++            "could",
++        }
++
++        def topics(t):
++            return {w.rstrip("s") for w in terms(t) - stop}
++
++        wanted = topics(q)
++        if not wanted:
++            return base
++        sides = [[], []]
++        for k in h if expand else refs:
++            text = h[k]["text"][:1200]
++            if not text.startswith("user:"):
++                continue
++            for clause in re.split(r"[.!?;\n]|\b(?:but|although|however)\b", text):
++                match = topics(clause) & wanted
++                if not match or not re.search(
++                    r"\b(?:I|we|my|our)\b", clause, re.IGNORECASE
++                ):
++                    continue
++                neg = bool(
++                    re.search(
++                        r"\b(?:never|haven't|hadn't|didn't|don't|not once|no longer|not yet|not ever|have not|did not)\b",
++                        clause,
++                        re.IGNORECASE,
++                    )
++                )
++                if not neg and not re.search(
++                    r"\b(?:I|we)(?:'ve| have| was| am|'m| [a-z]+ed| met| got| read| did| made| took| use| feel| had| went| saw| bought| wrote| started| work| spent)\b",
++                    clause,
++                    re.IGNORECASE,
++                ):
++                    continue
++                sides[int(neg)].append((k, match))
++        candidates = []
++        for a, ma in sides[0]:
++            for b, mb in sides[1]:
++                if ma & mb and len(ma | mb) >= min(len(wanted), 2):
++                    candidates.append(
++                        (len(ma & mb), len(ma | mb), int(a in base) + int(b in base), a, b)
++                    )
++        if not candidates:
++            return base
++        *_, a, b = max(candidates)
++        # Metadata only. No instructions, answer hints, or generated quotations.
++        result = {}
++        for k in dict.fromkeys((a, b)):
++            label = "both" if a == b else ("affirmation" if k == a else "denial")
++            result[f"{k} [potential conflict; {label}; unresolved]"] = [
++                h[k]["date"],
++                h[k]["text"][:1200],
++            ]
++        result.update({k: v for k, v in base.items() if k not in (a, b)})
++        return result
++
+     refs = order[:depth]
+ 
+     def record(k):
+         return [h[k]["date"], h[k]["text"][:1200]]
+ 
+     base = {k: record(k) for k in refs}
+-    add = base.copy()
+-    trim = base.copy()
+-    if liteftp.advice(q):
+-        omitted = 0
+-        for k in reversed(refs[3:]):
+-            value = base[k][1]
+-            if not value.startswith("assistant:") or len(value) < 360:
+-                continue
+-            prefix, num = k.split(":")
+-            following = h.get(f"{prefix}:{int(num) + 1}", {}).get("text", "")
+-            if following.startswith("user:") and CONFIRM.search(following):
+-                continue
+-            sentences = re.split(r"(?<=[.!?])\s+|\n+", value)
+-            short = " ".join(
+-                v for i, v in enumerate(sentences) if i == 0 or CONSTRAINT.search(v)
+-            )
+-            if len(short) < len(value):
+-                trim[k] = [base[k][0], short]
+-                omitted += 1
+-                if omitted == 2:
+-                    break
+-    elif ars.many.search(q) or ars.compare.search(q):
+-        words = terms(q)
+-        seen = " ".join(text for _, text in base.values())
+-        missing = words - terms(seen)
+-        sessions = {k.split(":")[0] for k in refs}
+-        candidates = []
+-        for j, k in enumerate(order[depth:]):
+-            text = record(k)[1]
+-            if not text.startswith("user:"):
+-                continue
+-            match = terms(text) & words
+-            novel = k.split(":")[0] not in sessions
+-            date_gap = (
+-                ANCHOR.search(q) and ANCHOR.search(text) and not ANCHOR.search(seen)
+-            )
+-            if match and (
+-                match & missing or date_gap or (novel and ars.many.search(q))
+-            ):
+-                candidates.append((len(match & missing), len(match), -j, k))
+-        if candidates:
+-            k = max(candidates)[-1]
+-            add[k] = record(k)
+-    return {BASE: base, ADD: add, TRIM: trim}
++    return {BASE:base,ADD:reconcile(q,h,refs,True),TRIM:reconcile(q,h,refs,False)}
+ 
+ 
+ def dataset():

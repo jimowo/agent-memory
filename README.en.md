@@ -16,7 +16,7 @@
 
 ## What's new
 
-**[v0.34.0-rc.1 · Evidence roles](docs/rc034.md)** The candidate kept two of three prior gains and recovered all four losses. It scored 506/620 but introduced one wrong answer and one invalid output. Default QA is unchanged.
+**[v0.35.0-rc.1 · Contradiction detection](docs/rc035.md)** The candidate recovered two replay cases but lost one held-out case. Default QA remains unchanged.
 
 ## Use cases
 

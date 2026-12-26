@@ -1,0 +1,182 @@
+[
+  {
+    "id": "holdout:1-contradiction_resolution-0",
+    "visible": [
+      true,
+      false
+    ],
+    "answer_hash": "0867ac14485d925ee22a26649429e620788ba7611be84fb6bf3f7093d984988c",
+    "reason": "missing"
+  },
+  {
+    "id": "holdout:10-contradiction_resolution-0",
+    "visible": [
+      true,
+      true
+    ],
+    "answer_hash": "6bc6ea0115711220df8c0e69af08f8a015b90788f10c22fc87c9f032f3294bdb",
+    "reason": "reader"
+  },
+  {
+    "id": "holdout:11-contradiction_resolution-0",
+    "visible": [
+      true,
+      false
+    ],
+    "answer_hash": "377fcfc58ea755a9dfdddad6eee9a3bb6b3e9ecf2ba56ab99ab879dcf14f90ad",
+    "reason": "missing"
+  },
+  {
+    "id": "holdout:12-contradiction_resolution-0",
+    "visible": [
+      true,
+      true
+    ],
+    "answer_hash": "a652daa311311f56b4a676725a15b54b41a3fc3aa86f96466539868902d2f4a9",
+    "reason": "reader"
+  },
+  {
+    "id": "holdout:13-contradiction_resolution-0",
+    "visible": [
+      true,
+      true
+    ],
+    "answer_hash": "0522bfed2d25f27736d6a30150e6506e194eaa264bc353c0b684ab7407e54463",
+    "reason": "undetected"
+  },
+  {
+    "id": "holdout:14-contradiction_resolution-0",
+    "visible": [
+      true,
+      true
+    ],
+    "answer_hash": "67210d70180bc5c4fb9313a8d98db9c8e282875f36161809bb8b3bf5a67a6cef",
+    "reason": "undetected"
+  },
+  {
+    "id": "holdout:15-contradiction_resolution-0",
+    "visible": [
+      true,
+      true
+    ],
+    "answer_hash": "4d60992724d832a5dad9be3d4af7125759c8e8773e60bb8fea3f6f5f85d16c27",
+    "reason": "reader"
+  },
+  {
+    "id": "holdout:16-contradiction_resolution-0",
+    "visible": [
+      true,
+      false
+    ],
+    "answer_hash": "7c827eff496dc130012cbd93d100911670735a4ace9a8d3cc403019cc02cb53e",
+    "reason": "missing"
+  },
+  {
+    "id": "holdout:17-contradiction_resolution-0",
+    "visible": [
+      true,
+      true
+    ],
+    "answer_hash": "9cd6bf6bf282cb41d9f4af5777ee25444c0a4e697fa794173b8601eb13776ec7",
+    "reason": "reader"
+  },
+  {
+    "id": "holdout:18-contradiction_resolution-0",
+    "visible": [
+      true,
+      true
+    ],
+    "answer_hash": "c433f32c2ca5b04ca3f3fc9e77e09bc32672454bd6d5e5e7b9a83f6efa198519",
+    "reason": "reader"
+  },
+  {
+    "id": "holdout:19-contradiction_resolution-0",
+    "visible": [
+      false,
+      true
+    ],
+    "answer_hash": "3c6fea99d45f23585776146f69c53b9e48e485871989f5aad4683ecc2a40ae2f",
+    "reason": "missing"
+  },
+  {
+    "id": "holdout:2-contradiction_resolution-0",
+    "visible": [
+      true,
+      true
+    ],
+    "answer_hash": "0e632c40ae7bfff0ec28b3e44fc4566ae020472a68642ca86913bbad5c98d4c4",
+    "reason": "reader"
+  },
+  {
+    "id": "holdout:20-contradiction_resolution-0",
+    "visible": [
+      false,
+      true
+    ],
+    "answer_hash": "7ba4ced46461896b8032af95026628b6c53e1e6eb75f8ea11f51cca65a59d027",
+    "reason": "missing"
+  },
+  {
+    "id": "holdout:3-contradiction_resolution-0",
+    "visible": [
+      false,
+      true
+    ],
+    "answer_hash": "8fb47cd81a6a712cc2085f3b9624d4194317177d05c9fc687a5aa28ffde51a02",
+    "reason": "missing"
+  },
+  {
+    "id": "holdout:4-contradiction_resolution-0",
+    "visible": [
+      true,
+      true
+    ],
+    "answer_hash": "1fb0d05345f7d555caaac6aad97c3ab483ce18841aaaa89898c1647e63231601",
+    "reason": "reader"
+  },
+  {
+    "id": "holdout:5-contradiction_resolution-0",
+    "visible": [
+      false,
+      true
+    ],
+    "answer_hash": "d3a57fbe51c8985d1efba019213c75fbde7beffb38a62fcdc4e5c5617e08ccea",
+    "reason": "missing"
+  },
+  {
+    "id": "holdout:6-contradiction_resolution-0",
+    "visible": [
+      false,
+      true
+    ],
+    "answer_hash": "8c6375120a7ec0f88250192425e6695312a01844b96694716f8718be0e37f6b7",
+    "reason": "missing"
+  },
+  {
+    "id": "holdout:7-contradiction_resolution-0",
+    "visible": [
+      true,
+      true
+    ],
+    "answer_hash": "036f3b4c52eec93939514cfb9a6af251a863feaa1a94392099302e7f3ad0d3ff",
+    "reason": "reader"
+  },
+  {
+    "id": "holdout:8-contradiction_resolution-0",
+    "visible": [
+      true,
+      true
+    ],
+    "answer_hash": "78b17d19a4967b12c5dd12be769a795b1c86d87cc16360c1bd003a40d2f21b01",
+    "reason": "reader"
+  },
+  {
+    "id": "holdout:9-contradiction_resolution-0",
+    "visible": [
+      true,
+      true
+    ],
+    "answer_hash": "5fec4cb22e2da687e724c9feac5e6ad5cf922bc5126d06feb95c55c9931f9cb7",
+    "reason": "reader"
+  }
+]
