@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "baseline_rc": "v0.26.0-rc.1",
+  "baseline_commit": "b91090ec94a44ce291ddc5c05cfbcf639b5146fd",
+  "baseline": "atomic",
+  "alternative": "entity_alias",
+  "input": "v026",
+  "sha256_lf": "87a77731184a417b76c92a16c78eff29ac0a083e620651010cbbf276a4af7c0c",
+  "max_rounds": 2,
+  "max_extra_calls_pct": 5,
+  "max_extra_tokens_pct": 5,
+  "min_net_semantic": 1,
+  "min_net_em": 0,
+  "max_new_semantic_losses": 0,
+  "max_new_em_losses": 0,
+  "max_empty_to_wrong": 0
+}

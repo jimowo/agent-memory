@@ -6,6 +6,7 @@ import unicodedata
 from datetime import datetime, timezone
 from uuid import uuid4
 from .retrieval import rewrite, fuse
+from .tracking import SCHEMA as TRACKING_SCHEMA
 from . import activation, enrichment, graph
 from datetime import date
 
@@ -66,7 +67,7 @@ class Field:
         self.db.row_factory = sqlite3.Row
         self.db.execute("PRAGMA foreign_keys=ON")
         self.db.execute("PRAGMA journal_mode=WAL")
-        self.db.executescript(SCHEMA)
+        self.db.executescript(SCHEMA + TRACKING_SCHEMA)
         with self.db as db:
             db.execute("BEGIN IMMEDIATE")
             if "session" not in {r["name"] for r in db.execute("PRAGMA table_info(memories)")}:
@@ -319,11 +320,17 @@ class Field:
         return {"call_id":call,"hits":hits}
 
     def ask(self, question: str, question_date: str = "", as_of: str = "", kind: str = "",
-            max_requests: int = 64, debug: bool = False, recover: bool = False, fusion: str = "protected", diversify: bool = False, events: str = "off", facts: str = "off"):
-        """Answer from visible memories via Graph, dense retrieval, ARS and liteFTP. Enable recover for a quoted evidence check. Remote models may read visible history."""
+            max_requests: int = 64, debug: bool = False, recover: bool = False, fusion: str = "protected", diversify: bool = False, events: str = "off", facts: str = "off", track: bool = False):
+        """Answer from visible memories via Graph, dense retrieval, ARS and liteFTP. Enable recover for a quoted evidence check. Remote models may read visible history. Set track to persist ID-only QA provenance."""
         from .qa import ask
         at = timestamp(as_of) if as_of else timestamp()
-        return ask(self, question, question_date or at[:10], at, kind, max_requests, debug, recover, fusion, diversify, events, facts)
+        return ask(self, question, question_date or at[:10], at, kind, max_requests, debug, recover, fusion, diversify, events, facts, track)
+
+    def ask_trace(self, call_id: str):
+        """Read tracked QA stages by call ID in this space. Missing or deleted traces return null."""
+        row = self.db.execute("""SELECT t.report FROM qa_traces t JOIN calls c ON t.call=c.id
+                                 WHERE c.owner=? AND c.space=? AND c.id=?""",(*self.scope,call_id)).fetchone()
+        return json.loads(row[0]) if row else None
 
     def explain(self, call_id: str):
         """Show saved ranking scores, sources and feedback for one recall."""

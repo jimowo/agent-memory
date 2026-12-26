@@ -152,6 +152,7 @@ def run(x):
             x["question"],
             question_date=x["question_date"],
             debug=True,
+            track=os.getenv("MEMO_BENCH_TRACK") == "1",
             facts=os.getenv("MEMO_BENCH_FACTS", "off"),
             events=os.getenv("MEMO_BENCH_EVENTS", "off"),
             fusion=os.getenv("MEMO_BENCH_FUSION", "protected"),
@@ -159,6 +160,8 @@ def run(x):
             recover=os.getenv("MEMO_BENCH_RECOVER") == "1",
         )
         trace = answer.pop("trace")
+        if "tracking" in answer and answer["tracking"] != f.ask_trace(answer["call_id"]):
+            raise ValueError("trace persistence mismatch")
         result["fact_usage"] = replay.fact_usage
         result.update(
             answer,

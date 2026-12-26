@@ -1,0 +1,51 @@
+{
+  "n": 500,
+  "score": 485,
+  "changed": {
+    "graph": 0,
+    "dense": 0,
+    "pool": 0,
+    "reranked": 0,
+    "ranking": 0,
+    "initial": 0,
+    "answer": 0,
+    "refused": 0,
+    "evidence": 0,
+    "citations": 0,
+    "usage": 0,
+    "score": 0
+  },
+  "dense_only_pairs": {
+    "dense": 17711,
+    "pool": 8884,
+    "reranked": 8884,
+    "ranking": 8884,
+    "initial": 2790,
+    "injected": 7700,
+    "evidence": 4617,
+    "citations": 62
+  },
+  "dense_only_questions": {
+    "dense": 500,
+    "pool": 500,
+    "reranked": 500,
+    "ranking": 500,
+    "initial": 466,
+    "injected": 482,
+    "evidence": 480,
+    "citations": 36
+  },
+  "cited_questions": 66,
+  "local_only_citations": 0,
+  "reader_calls": {
+    "ars": 2825,
+    "liteftp": 435,
+    "recovery": 42,
+    "facts": 28,
+    "events": 268
+  },
+  "finish": {
+    "stop": 3591,
+    "length": 7
+  }
+}

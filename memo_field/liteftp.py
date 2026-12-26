@@ -6,6 +6,7 @@ import re
 import unicodedata
 
 from . import closerouter
+from .tracking import Tagged
 
 __all__ = ["close_router", "refine"]
 
@@ -260,7 +261,7 @@ def review(q, date, d, refs, prior, personal, chat):
             users = [
                 z["text"][5:] for z in ev.values() if z["text"].startswith("user:")
             ]
-            proof = chat({"question": q, "proposed": p, "history": users}, zcheck)
+            proof = chat(Tagged({"question": q, "proposed": p, "history": users}, (k for k,v in ev.items() if v["text"].startswith("user:"))), zcheck)
             trace["zero"] = proof
             if decide(q, users, proof, True):
                 return prior, trace

@@ -147,3 +147,7 @@ MCP 客户端可在初始化后调用下列工具。服务启动参数需选中�
 | `MEMO_RERANK_MODEL`、`MEMO_RERANK_PORT` | 指定本地重排服务，模型名默认空 |
 
 本地向量和重排端口默认 8000。硅基流动适配器可用 `python -m memo_field.memo_siliconflow` 做无请求预检。使用外部服务前确认数据允许外发。
+
+## 问答追踪
+
+用 `result = field.ask(question, track=True)` 开启单次追踪。`field.ask_trace(result["call_id"])` 可查回 `result["tracking"]`。CLI 和 MCP 的 `ask` 同样接受 `track`，`ask_trace` 接受 `call_id`。默认关闭。删除关联记忆会清除整条追踪。详见[阶段定义和限制](rc027.md)。

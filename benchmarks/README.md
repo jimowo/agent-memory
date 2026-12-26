@@ -1,6 +1,6 @@
 # 评测与复现
 
-[返回首页](../README.md) · [v0.26 迁移盲测](../docs/rc026.md) · [v0.25 清单与消歧](../docs/rc025.md) · [v0.24 补检消融](../docs/rc024.md) · [v0.23 盲测](../docs/rc023.md) · [v0.22 关系检索](../docs/rc022.md) · [v0.21 中文检索](../docs/rc021.md) · [v0.20 事实索引](../docs/rc020.md) · [v0.19 事件与时间线](../docs/rc019.md) · [v0.18 融合与选证](../docs/rc018.md) · [指标口径与选型](../ROADMAP.md) · [v0.15 报告](results/v015/ablation/REPORT.md)
+[返回首页](../README.md) · [v0.27 追踪审计](../docs/rc027.md) · [v0.26 迁移盲测](../docs/rc026.md) · [v0.25 清单与消歧](../docs/rc025.md) · [v0.24 补检消融](../docs/rc024.md) · [v0.23 盲测](../docs/rc023.md) · [v0.22 关系检索](../docs/rc022.md) · [v0.21 中文检索](../docs/rc021.md) · [v0.20 事实索引](../docs/rc020.md) · [v0.19 事件与时间线](../docs/rc019.md) · [v0.18 融合与选证](../docs/rc018.md) · [指标口径与选型](../ROADMAP.md) · [v0.15 报告](results/v015/ablation/REPORT.md)
 
 ## 从哪开始
 
@@ -8,6 +8,7 @@
 
 | 命令 | 用途 | 需要的数据 |
 |---|---|---|
+| `python -m benchmarks.rsi` | [RSI 离线回放、风险筛选和下一轮实验单](../docs/rsi.md) | v0.26 已提交逐题记录 |
 | `python -m unittest -q` | 当前核心、CLI、MCP、适配器 | 仓库文件 |
 | `python -m benchmarks verify` | 检查 BCD2 和 ABCD2 各 700 条记录及父快照完整性 | 仓库文件 |
 | `python -m benchmarks.rc014` | 核对 liteFTP 两套冻结结果 | 加 `--replay` 用本地缓存验证包内二读模块，见 [RC 说明](../docs/rc014.md) |

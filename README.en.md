@@ -16,9 +16,7 @@
 
 ## What's new
 
-**[v0.26.0-rc.1 · 500 held-out questions](docs/rc026.md)** On fresh HotpotQA examples, Atomic and unique-alias retrieval achieved **93.2% / 93.8%** top-five support coverage, **67.6% / 67.4%** exact match and **92.2% / 92.0%** model-judged semantic accuracy. Better coverage did not improve answer accuracy.
-
-> Both approaches passed 8 release manifest and 15 test selection tasks on pre-extracted records. Local rendering avoided 23 model calls.
+**[v0.27.0-rc.1 · Memory tracing](docs/rc027.md)** Enable `Field.ask(..., track=True)` to inspect retrieval ranks, the memories sent in each model request and final citations by `call_id`. Cached LongMemEval-S replay matched v0.26 on all answers and model usage (**485/500** correct).
 
 ## Use cases
 

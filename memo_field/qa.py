@@ -7,6 +7,8 @@ from collections import Counter
 from datetime import date
 from http.client import HTTPException
 from pathlib import Path
+from time import perf_counter
+from .tracking import Tracker
 
 from . import ars, closerouter, liteftp
 from .memo_siliconflow import Client, EMBED, RANK, usage_tokens
@@ -32,6 +34,7 @@ class Models:
         self.calls = Counter()
         self.tokens = 0
         self.unknown = 0
+        self.tracker = None
 
     def request(self, path, payload):
         if sum(self.calls.values()) >= self.limit:
@@ -65,8 +68,11 @@ class Models:
         if not stage:
             payload["reasoning_effort"] = "low"
         for n in range(3):
+            started = perf_counter()
             result = self.request(closerouter.PATH, payload)
             choice = result["choices"][0]
+            if self.tracker:
+                self.tracker.record(data, stage, choice, usage_tokens(result), perf_counter()-started)
             text = (choice["message"].get("content") or "").strip()
             if (
                 choice["finish_reason"] == "stop"
@@ -185,7 +191,7 @@ def visible(field, at, kind):
     )
 
 
-def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protected", diversify=False, events="off", facts="off"):
+def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protected", diversify=False, events="off", facts="off", track=False):
     from .facts import MODES as FACT_MODES, review as fact_review
     if facts not in FACT_MODES:
         raise ValueError("invalid facts mode")
@@ -209,6 +215,9 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
     ):
         raise ValueError("invalid question or request budget")
     date.fromisoformat(stamp[:10].replace("/", "-"))
+    if type(track) is not bool:
+        raise ValueError("invalid track flag")
+    tracker = Tracker({}) if track else None
     rows = visible(field, at, kind)
     if rows and field.model_post is None:
         if os.getenv("MEMO_ENABLE_ASK") != "1":
@@ -228,6 +237,9 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
     query = question if len(query_terms) <= 64 else " ".join(query_terms[:64])
     recall = field.recall(query, limit=50, as_of=at, kind=kind, mode="graph")
     models = Models(field.model_post or live_post, limit)
+    if tracker:
+        tracker.ids = ids
+        models.tracker = tracker
     out = dict(
         call_id=recall["call_id"],
         answer=ars.NO,
@@ -239,7 +251,7 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
         usage=dict(calls={}, known_tokens=0, unknown_usage=0),
     )
     if not rows:
-        return out
+        return tracker.persist(field, out, {}, rows, at, kind, visible) if tracker else out
     by_id = {v: k for k, v in ids.items()}
     graph = [by_id[r["id"]] for r in recall["hits"] if r["id"] in by_id]
     try:
@@ -253,6 +265,8 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
         prior, trace = ars.initial_answer(
             question, stamp, history, refs, chat=models.chat
         )
+        if tracker:
+            tracker.phase = "liteftp"
         final = liteftp.refine(
             question,
             stamp,
@@ -266,6 +280,8 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
         if recover:
             from .recovery import recover as recheck
 
+            if tracker:
+                tracker.phase = "recovery"
             corrected, citations = recheck(
                 question,
                 stamp,
@@ -279,6 +295,8 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
                 final["citations"] = citations
                 final["evidence"].extend(citations)
         if events != "off":
+            if tracker:
+                tracker.phase = "events"
             corrected, citations, event_trace = review(
                 question, stamp, history, order, final["answer"], events,
                 lambda data, prompt: models.chat(0, data, prompt)[0],
@@ -288,6 +306,8 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
                 final["citations"] = citations
                 final["evidence"].extend(citations)
         if facts != "off":
+            if tracker:
+                tracker.phase = "facts"
             corrected, citations, fact_trace = fact_review(
                 question, stamp, history, order, final["answer"], facts,
                 lambda data, prompt: models.chat(0, data, prompt)[0],
@@ -324,6 +344,10 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
             unknown_usage=models.unknown,
         ),
     )
+    if tracker:
+        stages = dict(graph=graph, dense=dense, pool=pool, reranked=reranked, ranking=order,
+                      initial=refs, ars_extra=trace["extra"], liteftp_extra=final["extra"])
+        tracker.persist(field, out, stages, rows, at, kind, visible)
     if debug:
         out["trace"] = dict(
             graph=graph,
