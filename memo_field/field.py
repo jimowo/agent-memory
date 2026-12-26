@@ -240,8 +240,8 @@ class Field:
 
     def recall(self, query: str, limit: int = 5, as_of: str = "", kind: str = "", mode: str = "graph",
                half_life_days: int = 0):
-        """Search graph or enriched views, field, vector, hybrid or classic."""
-        if mode not in ("classic","hybrid","graph","field","vector","enriched") or half_life_days<0:
+        """Search graph (default), typed (two steps), ppr, enriched, field, vector, hybrid or classic."""
+        if mode not in ("classic","hybrid","graph","field","vector","enriched","typed","ppr") or half_life_days<0:
             raise ValueError("invalid mode or half life")
         tokens = terms(query, True)
         if not 1 <= limit <= 50 or not 1 <= len(tokens) <= 64:
@@ -259,7 +259,7 @@ class Field:
                 exact = self._rank("idx",focus,at,kind,size)
                 stem = self._rank("stems",expanded,at,kind,size) if expanded else []
                 hits = fuse(exact,stem,focus,lambda row:self._adjacent(row,at,kind))
-                if mode in ("graph","field","vector","enriched"):
+                if mode in ("graph","field","vector","enriched","typed","ppr"):
                     related = graph.concepts(focus)
                     if related:
                         hits = graph.blend(hits,self._rank("stems",related,at,kind,size),focus)
@@ -278,6 +278,9 @@ class Field:
                     if mode in ("field","vector"):
                         corpus = activation.snapshot(self,at,kind,bool(as_of))
                         hits = corpus.activate(hits,focus,at,half_life_days,mode=="vector")
+                    if mode in ("typed","ppr"):
+                        from .pagerank import rank
+                        hits = rank(self,hits,query,at,kind,mode)
                 hits = hits[:limit]
             db.execute("INSERT INTO calls VALUES(?,?,?,?,?)",(call,*self.scope,now,at))
             db.executemany("INSERT INTO hits(call,mid,score,via) VALUES(?,?,?,?)",

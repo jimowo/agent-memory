@@ -1,0 +1,41 @@
+{
+  "graph": {
+    "complete": [
+      8,
+      0,
+      0
+    ],
+    "forbidden": 0,
+    "control": [
+      8,
+      5
+    ],
+    "p95_ms": 1.916
+  },
+  "typed": {
+    "complete": [
+      8,
+      8,
+      0
+    ],
+    "forbidden": 0,
+    "control": [
+      8,
+      5
+    ],
+    "p95_ms": 4.867
+  },
+  "ppr": {
+    "complete": [
+      8,
+      8,
+      8
+    ],
+    "forbidden": 0,
+    "control": [
+      8,
+      5
+    ],
+    "p95_ms": 5.049
+  }
+}

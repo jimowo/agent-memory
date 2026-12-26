@@ -1,0 +1,120 @@
+{
+  "baseline": 485,
+  "candidate": 485,
+  "negative_errors": 1,
+  "changes": {
+    "score": 0,
+    "answer": 0,
+    "ranking": 0,
+    "refused": 0
+  },
+  "gained": [],
+  "lost": [],
+  "errors": {
+    "66f24dbb": {
+      "graph": 0,
+      "dense": 0,
+      "pool": 0,
+      "initial": 0,
+      "union": 0
+    },
+    "0a995998": {
+      "graph": 0,
+      "dense": 0,
+      "pool": 0,
+      "initial": 0,
+      "union": 0
+    },
+    "6d550036": {
+      "graph": 3,
+      "dense": 3,
+      "pool": 3,
+      "initial": 3,
+      "union": 3
+    },
+    "46a3abf7": {
+      "graph": 2,
+      "dense": 0,
+      "pool": 1,
+      "initial": 1,
+      "union": 0
+    },
+    "gpt4_2f8be40d": {
+      "graph": 2,
+      "dense": 0,
+      "pool": 0,
+      "initial": 0,
+      "union": 0
+    },
+    "7024f17c": {
+      "graph": 0,
+      "dense": 0,
+      "pool": 0,
+      "initial": 0,
+      "union": 0
+    },
+    "gpt4_ab202e7f": {
+      "graph": 1,
+      "dense": 0,
+      "pool": 1,
+      "initial": 1,
+      "union": 0
+    },
+    "gpt4_731e37d7": {
+      "graph": 1,
+      "dense": 1,
+      "pool": 1,
+      "initial": 2,
+      "union": 1
+    },
+    "37f165cf": {
+      "graph": 0,
+      "dense": 0,
+      "pool": 0,
+      "initial": 0,
+      "union": 0
+    },
+    "a96c20ee_abs": {
+      "graph": 0,
+      "dense": 0,
+      "pool": 0,
+      "initial": 0,
+      "union": 0
+    },
+    "gpt4_7abb270c": {
+      "graph": 3,
+      "dense": 4,
+      "pool": 3,
+      "initial": 3,
+      "union": 3
+    },
+    "370a8ff4": {
+      "graph": 0,
+      "dense": 0,
+      "pool": 0,
+      "initial": 0,
+      "union": 0
+    },
+    "71017277": {
+      "graph": 0,
+      "dense": 0,
+      "pool": 0,
+      "initial": 0,
+      "union": 0
+    },
+    "22d2cb42": {
+      "graph": 0,
+      "dense": 0,
+      "pool": 0,
+      "initial": 0,
+      "union": 0
+    },
+    "07741c45": {
+      "graph": 0,
+      "dense": 0,
+      "pool": 0,
+      "initial": 0,
+      "union": 0
+    }
+  }
+}

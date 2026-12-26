@@ -16,7 +16,7 @@
 
 ## What's new
 
-**[v0.21.0-rc.1 · Local retrieval experiments](docs/rc021.md)** adds optional SPLADE++ and BGE-M3 search. We compared recall, P95 latency and index size on 40 synthetic Chinese engineering queries. The existing v0.20 QA path retained **485/500 (97.0%)** on the LongMemEval-S development set.
+**[v0.22.0-rc.1 · Multi-hop retrieval](docs/rc022.md)** adds optional `typed` and `ppr` modes. On 24 synthetic engineering queries, the top five results contained all required facts for 8 queries with Graph, 16 with two steps and 24 with personalized PageRank. The unchanged QA path scored **485/500 (97.0%)** on the LongMemEval-S development set.
 
 > This result uses optional model-based QA. We tuned the rules on this development set and have yet to validate them on a held-out dataset. Default retrieval runs locally.
 
