@@ -151,3 +151,24 @@ MCP 客户端可在初始化后调用下列工具。服务启动参数需选中�
 ## 问答追踪
 
 用 `result = field.ask(question, track=True)` 开启单次追踪。`field.ask_trace(result["call_id"])` 可查回 `result["tracking"]`。CLI 和 MCP 的 `ask` 同样接受 `track`，`ask_trace` 接受 `call_id`。默认关闭。删除关联记忆会清除整条追踪。详见[阶段定义和限制](rc027.md)。
+
+## 任务自适应排序（Python 实验接口）
+
+默认不加载反馈。传入冻结策略后，`ask` 保留原始排序，返回 `ranking_trial` 供影子比较。下例用空历史验证冷启动，生产使用时应从同一作用域下已核验的配对实验读取观测。
+
+```python
+from datetime import date
+from memo_field import Field, Observation, RankPolicy
+
+feedback = ()  # 每条形如 Observation("multi", date(2026, 12, 26), 1)
+policy = RankPolicy(feedback, as_of=date.today())
+field = Field("memory.sqlite", "local", "project", rank_policy=policy)
+result = field.ask("How many deployments did I complete?")
+trial = result.get("ranking_trial")  # 空库没有排序
+```
+
+观测任务可取 `multi`、`time`、`preference`。收益等于保留证据的正确分减去移除后的正确分，允许 −1、0、1。不要把曝光、引用或无反馈当作收益。策略只接收聚合前的匿名观测，不读取其他用户的记忆或自动修改投票。使用时按用户与空间隔离输入，改变评估日时重建快照，失效或删除后剔除相关样本。
+
+`original` 和 `candidate` 是精排后和候选的记忆 ID 顺序。`depth` 是候选初读长度。`probability` 表示在种子随机化的分配规则下获得这一候选顺序和长度的概率。相同种子与问题重复执行会分配到同一分支。`action` 区分冷启动、保持、探索、保护和缩短初读。`ranking_trial` 仅随本次请求返回，`ask_trace` 继续保存实际走过的路径。
+
+仅在隔离评测中显式设置 `Field(..., rank_policy=policy, apply_ranking=True)` 才会采用实验排序。取消该参数回到影子模式，移除策略恢复原路径。新写入的记忆默认保护 7 个 UTC 日历日，按查询时点和入库日计算。详见[评测报告](rc029.md)。

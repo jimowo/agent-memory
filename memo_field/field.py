@@ -57,7 +57,11 @@ CREATE INDEX IF NOT EXISTS by_memory ON hits(mid);
 
 
 class Field:
-    def __init__(self, path, user, space, *, model_post=None):
+    def __init__(self, path, user, space, *, model_post=None, rank_policy=None, apply_ranking=False):
+        if type(apply_ranking) is not bool or (apply_ranking and rank_policy is None):
+            raise ValueError("apply_ranking requires a policy")
+        self.rank_policy = rank_policy
+        self.apply_ranking = apply_ranking
         self.model_post = model_post
         if not user.strip() or not space.strip():
             raise ValueError("empty user or space")

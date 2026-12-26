@@ -1,0 +1,1019 @@
+{
+  "lme": {
+    "all": {
+      "n": 500,
+      "actions": {
+        "cold": 186,
+        "protect": 247,
+        "explore": 13,
+        "keep": 29,
+        "trim": 25
+      },
+      "changed": 285,
+      "answers": 56,
+      "base": {
+        "score": 485,
+        "refused": 31,
+        "calls": 3598,
+        "tokens": 13269760,
+        "ars": 8600528
+      },
+      "active": {
+        "score": 482,
+        "refused": 31,
+        "calls": 3588,
+        "tokens": 13060371,
+        "ars": 8399672
+      },
+      "lost": [
+        76,
+        110,
+        119
+      ],
+      "gained": [],
+      "new_wrong": [
+        76,
+        110,
+        119
+      ],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 4,
+      "unchanged_prior_losses": 3
+    },
+    "knowledge-update": {
+      "n": 78,
+      "actions": {
+        "cold": 22,
+        "protect": 52,
+        "keep": 3,
+        "explore": 1
+      },
+      "changed": 53,
+      "answers": 3,
+      "base": {
+        "score": 76,
+        "refused": 6,
+        "calls": 576,
+        "tokens": 2050679,
+        "ars": 1380654
+      },
+      "active": {
+        "score": 76,
+        "refused": 6,
+        "calls": 584,
+        "tokens": 2086387,
+        "ars": 1382353
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": [],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 0,
+      "unchanged_prior_losses": 0
+    },
+    "multi-session": {
+      "n": 133,
+      "actions": {
+        "protect": 89,
+        "keep": 10,
+        "cold": 29,
+        "explore": 5
+      },
+      "changed": 94,
+      "answers": 12,
+      "base": {
+        "score": 124,
+        "refused": 12,
+        "calls": 1043,
+        "tokens": 4226038,
+        "ars": 2898351
+      },
+      "active": {
+        "score": 121,
+        "refused": 12,
+        "calls": 1039,
+        "tokens": 4140654,
+        "ars": 2847837
+      },
+      "lost": [
+        76,
+        110,
+        119
+      ],
+      "gained": [],
+      "new_wrong": [
+        76,
+        110,
+        119
+      ],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 4,
+      "unchanged_prior_losses": 3
+    },
+    "single-session-assistant": {
+      "n": 56,
+      "actions": {
+        "cold": 41,
+        "explore": 2,
+        "protect": 12,
+        "keep": 1
+      },
+      "changed": 14,
+      "answers": 3,
+      "base": {
+        "score": 56,
+        "refused": 0,
+        "calls": 292,
+        "tokens": 706841,
+        "ars": 622269
+      },
+      "active": {
+        "score": 56,
+        "refused": 0,
+        "calls": 293,
+        "tokens": 699118,
+        "ars": 614240
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": [],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 0,
+      "unchanged_prior_losses": 0
+    },
+    "single-session-preference": {
+      "n": 30,
+      "actions": {
+        "keep": 4,
+        "trim": 25,
+        "explore": 1
+      },
+      "changed": 26,
+      "answers": 19,
+      "base": {
+        "score": 30,
+        "refused": 0,
+        "calls": 236,
+        "tokens": 1058521,
+        "ars": 444149
+      },
+      "active": {
+        "score": 30,
+        "refused": 0,
+        "calls": 231,
+        "tokens": 940228,
+        "ars": 324759
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": [],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 0,
+      "unchanged_prior_losses": 0
+    },
+    "single-session-user": {
+      "n": 70,
+      "actions": {
+        "cold": 50,
+        "protect": 17,
+        "explore": 1,
+        "keep": 2
+      },
+      "changed": 18,
+      "answers": 3,
+      "base": {
+        "score": 69,
+        "refused": 6,
+        "calls": 426,
+        "tokens": 1188176,
+        "ars": 793273
+      },
+      "active": {
+        "score": 69,
+        "refused": 6,
+        "calls": 423,
+        "tokens": 1163925,
+        "ars": 793023
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": [],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 0,
+      "unchanged_prior_losses": 0
+    },
+    "temporal-reasoning": {
+      "n": 133,
+      "actions": {
+        "protect": 77,
+        "cold": 44,
+        "keep": 9,
+        "explore": 3
+      },
+      "changed": 80,
+      "answers": 16,
+      "base": {
+        "score": 130,
+        "refused": 7,
+        "calls": 1025,
+        "tokens": 4039505,
+        "ars": 2461832
+      },
+      "active": {
+        "score": 130,
+        "refused": 7,
+        "calls": 1018,
+        "tokens": 4030059,
+        "ars": 2437460
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": [],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 0,
+      "unchanged_prior_losses": 0
+    },
+    "route_multi": {
+      "n": 126,
+      "actions": {
+        "protect": 111,
+        "keep": 10,
+        "explore": 5
+      },
+      "changed": 116,
+      "answers": 12,
+      "base": {
+        "score": 119,
+        "refused": 9,
+        "calls": 1021,
+        "tokens": 4081758,
+        "ars": 2609420
+      },
+      "active": {
+        "score": 116,
+        "refused": 9,
+        "calls": 1001,
+        "tokens": 3964762,
+        "ars": 2563974
+      },
+      "lost": [
+        76,
+        110,
+        119
+      ],
+      "gained": [],
+      "new_wrong": [
+        76,
+        110,
+        119
+      ],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 3,
+      "unchanged_prior_losses": 3
+    },
+    "route_other": {
+      "n": 186,
+      "actions": {
+        "cold": 186
+      },
+      "changed": 0,
+      "answers": 0,
+      "base": {
+        "score": 180,
+        "refused": 10,
+        "calls": 1172,
+        "tokens": 3699288,
+        "ars": 2571365
+      },
+      "active": {
+        "score": 180,
+        "refused": 10,
+        "calls": 1172,
+        "tokens": 3699288,
+        "ars": 2571365
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": [],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 0,
+      "unchanged_prior_losses": 0
+    },
+    "route_preference": {
+      "n": 30,
+      "actions": {
+        "keep": 4,
+        "trim": 25,
+        "explore": 1
+      },
+      "changed": 26,
+      "answers": 19,
+      "base": {
+        "score": 30,
+        "refused": 0,
+        "calls": 236,
+        "tokens": 1058521,
+        "ars": 444149
+      },
+      "active": {
+        "score": 30,
+        "refused": 0,
+        "calls": 231,
+        "tokens": 940228,
+        "ars": 324759
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": [],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 0,
+      "unchanged_prior_losses": 0
+    },
+    "route_time": {
+      "n": 158,
+      "actions": {
+        "protect": 136,
+        "explore": 7,
+        "keep": 15
+      },
+      "changed": 143,
+      "answers": 25,
+      "base": {
+        "score": 156,
+        "refused": 12,
+        "calls": 1169,
+        "tokens": 4430193,
+        "ars": 2975594
+      },
+      "active": {
+        "score": 156,
+        "refused": 12,
+        "calls": 1184,
+        "tokens": 4456093,
+        "ars": 2939574
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": [],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 1,
+      "unchanged_prior_losses": 0
+    },
+    "action_cold": {
+      "n": 186,
+      "actions": {
+        "cold": 186
+      },
+      "changed": 0,
+      "answers": 0,
+      "base": {
+        "score": 180,
+        "refused": 10,
+        "calls": 1172,
+        "tokens": 3699288,
+        "ars": 2571365
+      },
+      "active": {
+        "score": 180,
+        "refused": 10,
+        "calls": 1172,
+        "tokens": 3699288,
+        "ars": 2571365
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": [],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 0,
+      "unchanged_prior_losses": 0
+    },
+    "action_explore": {
+      "n": 13,
+      "actions": {
+        "explore": 13
+      },
+      "changed": 13,
+      "answers": 2,
+      "base": {
+        "score": 13,
+        "refused": 1,
+        "calls": 106,
+        "tokens": 414470,
+        "ars": 238565
+      },
+      "active": {
+        "score": 13,
+        "refused": 1,
+        "calls": 105,
+        "tokens": 400182,
+        "ars": 224440
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": [],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 1,
+      "unchanged_prior_losses": 0
+    },
+    "action_keep": {
+      "n": 29,
+      "actions": {
+        "keep": 29
+      },
+      "changed": 0,
+      "answers": 0,
+      "base": {
+        "score": 26,
+        "refused": 2,
+        "calls": 220,
+        "tokens": 975313,
+        "ars": 567267
+      },
+      "active": {
+        "score": 26,
+        "refused": 2,
+        "calls": 220,
+        "tokens": 975313,
+        "ars": 567267
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": [],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 0,
+      "unchanged_prior_losses": 0
+    },
+    "action_protect": {
+      "n": 247,
+      "actions": {
+        "protect": 247
+      },
+      "changed": 247,
+      "answers": 36,
+      "base": {
+        "score": 241,
+        "refused": 18,
+        "calls": 1899,
+        "tokens": 7281666,
+        "ars": 4841453
+      },
+      "active": {
+        "score": 238,
+        "refused": 18,
+        "calls": 1897,
+        "tokens": 7196461,
+        "ars": 4765815
+      },
+      "lost": [
+        76,
+        110,
+        119
+      ],
+      "gained": [],
+      "new_wrong": [
+        76,
+        110,
+        119
+      ],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 3,
+      "unchanged_prior_losses": 3
+    },
+    "action_trim": {
+      "n": 25,
+      "actions": {
+        "trim": 25
+      },
+      "changed": 25,
+      "answers": 18,
+      "base": {
+        "score": 25,
+        "refused": 0,
+        "calls": 201,
+        "tokens": 899023,
+        "ars": 381878
+      },
+      "active": {
+        "score": 25,
+        "refused": 0,
+        "calls": 194,
+        "tokens": 789127,
+        "ars": 270785
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": [],
+      "losses_with_less_coverage": 0,
+      "losses_with_more_coverage": 0,
+      "session_losses": 0,
+      "session_gains": 0,
+      "unchanged_prior_losses": 0
+    }
+  },
+  "beam": {
+    "all": {
+      "n": 120,
+      "actions": {
+        "protect": 57,
+        "trim": 27,
+        "cold": 22,
+        "explore": 5,
+        "keep": 9
+      },
+      "changed": 89,
+      "answers": 44,
+      "base": {
+        "score": 83,
+        "refused": 0,
+        "calls": 1009,
+        "tokens": 6873744,
+        "ars": 5282160
+      },
+      "active": {
+        "score": 81,
+        "refused": 0,
+        "calls": 1020,
+        "tokens": 6483253,
+        "ars": 4877103
+      },
+      "lost": [
+        "11-multi_session_reasoning-0",
+        "14-preference_following-0",
+        "20-preference_following-1",
+        "20-temporal_reasoning-1",
+        "3-multi_session_reasoning-1",
+        "6-multi_session_reasoning-1",
+        "6-preference_following-0",
+        "6-preference_following-1"
+      ],
+      "gained": [
+        "12-preference_following-0",
+        "13-preference_following-1",
+        "13-temporal_reasoning-1",
+        "14-temporal_reasoning-0",
+        "4-multi_session_reasoning-0",
+        "9-multi_session_reasoning-0"
+      ],
+      "new_wrong": [
+        "11-multi_session_reasoning-0",
+        "14-preference_following-0",
+        "20-preference_following-1",
+        "20-temporal_reasoning-1",
+        "3-multi_session_reasoning-1",
+        "6-multi_session_reasoning-1",
+        "6-preference_following-0",
+        "6-preference_following-1"
+      ]
+    },
+    "multi_session_reasoning": {
+      "n": 40,
+      "actions": {
+        "protect": 23,
+        "cold": 11,
+        "trim": 3,
+        "explore": 2,
+        "keep": 1
+      },
+      "changed": 28,
+      "answers": 16,
+      "base": {
+        "score": 20,
+        "refused": 0,
+        "calls": 348,
+        "tokens": 2596366,
+        "ars": 1946964
+      },
+      "active": {
+        "score": 19,
+        "refused": 0,
+        "calls": 352,
+        "tokens": 2500764,
+        "ars": 1843237
+      },
+      "lost": [
+        "11-multi_session_reasoning-0",
+        "3-multi_session_reasoning-1",
+        "6-multi_session_reasoning-1"
+      ],
+      "gained": [
+        "4-multi_session_reasoning-0",
+        "9-multi_session_reasoning-0"
+      ],
+      "new_wrong": [
+        "11-multi_session_reasoning-0",
+        "3-multi_session_reasoning-1",
+        "6-multi_session_reasoning-1"
+      ]
+    },
+    "preference_following": {
+      "n": 40,
+      "actions": {
+        "trim": 24,
+        "keep": 2,
+        "cold": 11,
+        "protect": 2,
+        "explore": 1
+      },
+      "changed": 27,
+      "answers": 24,
+      "base": {
+        "score": 35,
+        "refused": 0,
+        "calls": 292,
+        "tokens": 2098796,
+        "ars": 1627239
+      },
+      "active": {
+        "score": 33,
+        "refused": 0,
+        "calls": 294,
+        "tokens": 1819902,
+        "ars": 1347364
+      },
+      "lost": [
+        "14-preference_following-0",
+        "20-preference_following-1",
+        "6-preference_following-0",
+        "6-preference_following-1"
+      ],
+      "gained": [
+        "12-preference_following-0",
+        "13-preference_following-1"
+      ],
+      "new_wrong": [
+        "14-preference_following-0",
+        "20-preference_following-1",
+        "6-preference_following-0",
+        "6-preference_following-1"
+      ]
+    },
+    "temporal_reasoning": {
+      "n": 40,
+      "actions": {
+        "protect": 32,
+        "explore": 2,
+        "keep": 6
+      },
+      "changed": 34,
+      "answers": 4,
+      "base": {
+        "score": 28,
+        "refused": 0,
+        "calls": 369,
+        "tokens": 2178582,
+        "ars": 1707957
+      },
+      "active": {
+        "score": 29,
+        "refused": 0,
+        "calls": 374,
+        "tokens": 2162587,
+        "ars": 1686502
+      },
+      "lost": [
+        "20-temporal_reasoning-1"
+      ],
+      "gained": [
+        "13-temporal_reasoning-1",
+        "14-temporal_reasoning-0"
+      ],
+      "new_wrong": [
+        "20-temporal_reasoning-1"
+      ]
+    },
+    "route_multi": {
+      "n": 22,
+      "actions": {
+        "protect": 20,
+        "explore": 2
+      },
+      "changed": 22,
+      "answers": 12,
+      "base": {
+        "score": 9,
+        "refused": 0,
+        "calls": 214,
+        "tokens": 1742631,
+        "ars": 1249498
+      },
+      "active": {
+        "score": 8,
+        "refused": 0,
+        "calls": 219,
+        "tokens": 1673179,
+        "ars": 1176257
+      },
+      "lost": [
+        "11-multi_session_reasoning-0",
+        "3-multi_session_reasoning-1",
+        "6-multi_session_reasoning-1"
+      ],
+      "gained": [
+        "4-multi_session_reasoning-0",
+        "9-multi_session_reasoning-0"
+      ],
+      "new_wrong": [
+        "11-multi_session_reasoning-0",
+        "3-multi_session_reasoning-1",
+        "6-multi_session_reasoning-1"
+      ]
+    },
+    "route_other": {
+      "n": 22,
+      "actions": {
+        "cold": 22
+      },
+      "changed": 0,
+      "answers": 0,
+      "base": {
+        "score": 18,
+        "refused": 0,
+        "calls": 135,
+        "tokens": 992494,
+        "ars": 992494
+      },
+      "active": {
+        "score": 18,
+        "refused": 0,
+        "calls": 135,
+        "tokens": 992494,
+        "ars": 992494
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": []
+    },
+    "route_preference": {
+      "n": 30,
+      "actions": {
+        "trim": 27,
+        "keep": 2,
+        "explore": 1
+      },
+      "changed": 28,
+      "answers": 27,
+      "base": {
+        "score": 24,
+        "refused": 0,
+        "calls": 241,
+        "tokens": 1557189,
+        "ars": 1031147
+      },
+      "active": {
+        "score": 22,
+        "refused": 0,
+        "calls": 242,
+        "tokens": 1257172,
+        "ars": 729657
+      },
+      "lost": [
+        "14-preference_following-0",
+        "20-preference_following-1",
+        "6-preference_following-0",
+        "6-preference_following-1"
+      ],
+      "gained": [
+        "12-preference_following-0",
+        "13-preference_following-1"
+      ],
+      "new_wrong": [
+        "14-preference_following-0",
+        "20-preference_following-1",
+        "6-preference_following-0",
+        "6-preference_following-1"
+      ]
+    },
+    "route_time": {
+      "n": 46,
+      "actions": {
+        "protect": 37,
+        "explore": 2,
+        "keep": 7
+      },
+      "changed": 39,
+      "answers": 5,
+      "base": {
+        "score": 32,
+        "refused": 0,
+        "calls": 419,
+        "tokens": 2581430,
+        "ars": 2009021
+      },
+      "active": {
+        "score": 33,
+        "refused": 0,
+        "calls": 424,
+        "tokens": 2560408,
+        "ars": 1978695
+      },
+      "lost": [
+        "20-temporal_reasoning-1"
+      ],
+      "gained": [
+        "13-temporal_reasoning-1",
+        "14-temporal_reasoning-0"
+      ],
+      "new_wrong": [
+        "20-temporal_reasoning-1"
+      ]
+    },
+    "action_cold": {
+      "n": 22,
+      "actions": {
+        "cold": 22
+      },
+      "changed": 0,
+      "answers": 0,
+      "base": {
+        "score": 18,
+        "refused": 0,
+        "calls": 135,
+        "tokens": 992494,
+        "ars": 992494
+      },
+      "active": {
+        "score": 18,
+        "refused": 0,
+        "calls": 135,
+        "tokens": 992494,
+        "ars": 992494
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": []
+    },
+    "action_explore": {
+      "n": 5,
+      "actions": {
+        "explore": 5
+      },
+      "changed": 5,
+      "answers": 1,
+      "base": {
+        "score": 3,
+        "refused": 0,
+        "calls": 42,
+        "tokens": 209523,
+        "ars": 158729
+      },
+      "active": {
+        "score": 3,
+        "refused": 0,
+        "calls": 44,
+        "tokens": 222529,
+        "ars": 163431
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": []
+    },
+    "action_keep": {
+      "n": 9,
+      "actions": {
+        "keep": 9
+      },
+      "changed": 0,
+      "answers": 0,
+      "base": {
+        "score": 7,
+        "refused": 0,
+        "calls": 77,
+        "tokens": 433946,
+        "ars": 330312
+      },
+      "active": {
+        "score": 7,
+        "refused": 0,
+        "calls": 77,
+        "tokens": 433946,
+        "ars": 330312
+      },
+      "lost": [],
+      "gained": [],
+      "new_wrong": []
+    },
+    "action_protect": {
+      "n": 57,
+      "actions": {
+        "protect": 57
+      },
+      "changed": 57,
+      "answers": 17,
+      "base": {
+        "score": 34,
+        "refused": 0,
+        "calls": 538,
+        "tokens": 3766939,
+        "ars": 2812531
+      },
+      "active": {
+        "score": 34,
+        "refused": 0,
+        "calls": 546,
+        "tokens": 3664987,
+        "ars": 2705220
+      },
+      "lost": [
+        "11-multi_session_reasoning-0",
+        "20-temporal_reasoning-1",
+        "3-multi_session_reasoning-1",
+        "6-multi_session_reasoning-1"
+      ],
+      "gained": [
+        "13-temporal_reasoning-1",
+        "14-temporal_reasoning-0",
+        "4-multi_session_reasoning-0",
+        "9-multi_session_reasoning-0"
+      ],
+      "new_wrong": [
+        "11-multi_session_reasoning-0",
+        "20-temporal_reasoning-1",
+        "3-multi_session_reasoning-1",
+        "6-multi_session_reasoning-1"
+      ]
+    },
+    "action_trim": {
+      "n": 27,
+      "actions": {
+        "trim": 27
+      },
+      "changed": 27,
+      "answers": 26,
+      "base": {
+        "score": 21,
+        "refused": 0,
+        "calls": 217,
+        "tokens": 1470842,
+        "ars": 988094
+      },
+      "active": {
+        "score": 19,
+        "refused": 0,
+        "calls": 218,
+        "tokens": 1169297,
+        "ars": 685646
+      },
+      "lost": [
+        "14-preference_following-0",
+        "20-preference_following-1",
+        "6-preference_following-0",
+        "6-preference_following-1"
+      ],
+      "gained": [
+        "12-preference_following-0",
+        "13-preference_following-1"
+      ],
+      "new_wrong": [
+        "14-preference_following-0",
+        "20-preference_following-1",
+        "6-preference_following-0",
+        "6-preference_following-1"
+      ]
+    }
+  },
+  "live": {
+    "cannbot-qwen3.8-flash": {
+      "attempts": 3101,
+      "unknown": 2,
+      "tokens": 15720011,
+      "p95": 20.422
+    },
+    "deepseek-v4-flash": {
+      "attempts": 586,
+      "unknown": 0,
+      "tokens": 2383885,
+      "p95": 2.042
+    }
+  },
+  "promote": false
+}

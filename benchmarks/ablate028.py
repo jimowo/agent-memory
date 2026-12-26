@@ -72,7 +72,7 @@ class Intervention:
             raise ValueError("unmasked evidence")
         return out
 
-    def wrap(self, post):
+    def wrap(self, post, *, work=WORK, opt_in="LIVE028"):
         def request(path, data):
             try:
                 return post(path, data)
@@ -82,10 +82,10 @@ class Intervention:
             digest = hashlib.sha256(
                 json.dumps([path, data], sort_keys=True).encode()
             ).hexdigest()
-            file = WORK / digest
+            file = work / digest
             if file.exists():
                 return json.loads(file.read_bytes())
-            if os.getenv("LIVE028") != "1":
+            if os.getenv(opt_in) != "1":
                 raise ValueError("offline miss")
             lock = file.with_suffix(".busy")
             for _ in range(1200):
@@ -117,7 +117,7 @@ class Intervention:
             finally:
                 lock.unlink()
                 entry["seconds"] = round(time.monotonic() - t, 3)
-                with (WORK / ("calls-" + str(os.getpid()) + ".jsonl")).open("a") as f:
+                with (work / ("calls-" + str(os.getpid()) + ".jsonl")).open("a") as f:
                     print(json.dumps(entry), file=f)
 
         return request

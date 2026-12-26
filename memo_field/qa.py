@@ -184,7 +184,7 @@ def rerank(models, question, history, pool):
 
 def visible(field, at, kind):
     return field.rows(
-        """SELECT m.id,m.body,m.session,e.reference,m.source
+        """SELECT m.id,m.body,m.session,e.reference,m.source,m.created
         FROM memories m JOIN events e ON e.mid=m.id
         WHERE owner=? AND space=? AND start<=? AND (end IS NULL OR end>?)
         AND (?='' OR kind=?) ORDER BY m.id""",
@@ -197,14 +197,12 @@ def visible(field, at, kind):
 
 
 def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protected", diversify=False, events="off", facts="off", track=False):
-    from .facts import MODES as FACT_MODES, review as fact_review
+    from .facts import MODES as FACT_MODES
     if facts not in FACT_MODES:
         raise ValueError("invalid facts mode")
-    fact_trace = {}
-    from .events import MODES, review
+    from .events import MODES
     if events not in MODES:
         raise ValueError("invalid events mode")
-    event_trace = {}
     from .fusion import dense_weight, fuse, diversify as select
     if not isinstance(fusion, str) or type(diversify) is not bool:
         raise ValueError("invalid fusion or diversify type")
@@ -273,64 +271,25 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
         pool = fuse(graph, dense, weight, fusion.startswith("protected"))
         reranked = rerank(models, question, history, pool)
         order = select(reranked, history, ars.depth(question)) if diversify else reranked
-        refs = order[: ars.depth(question)]
+        depth = ars.depth(question)
+        if field.rank_policy is not None:
+            warmup = field.rank_policy.warmup_days
+            cold = {by_id[row["id"]] for row in rows if warmup and
+                    (date.fromisoformat(at[:10]) - date.fromisoformat(row["created"][:10])).days < warmup}
+            proposed, size, info = field.rank_policy.propose(
+                question, order, graph, dense, history, depth, cold=cold)
+            if sorted(proposed) != sorted(order) or not 0 < size <= len(order):
+                raise ValueError("invalid ranking proposal")
+            out["ranking_trial"] = dict(info, applied=field.apply_ranking,
+                original=[ids[k] for k in order], candidate=[ids[k] for k in proposed], depth=size)
+            if field.apply_ranking:
+                order, depth = proposed, size
+        refs = order[:depth]
         if experiment and experiment.mask:
             history = {k: (dict(v, text="") if k in experiment.mask else v)
                        for k, v in history.items()}
-        prior, trace = ars.initial_answer(
-            question, stamp, history, refs, chat=models.chat
-        )
-        if tracker:
-            tracker.phase = "liteftp"
-        final = liteftp.refine(
-            question,
-            stamp,
-            history,
-            order,
-            refs,
-            prior,
-            trace=trace,
-            chat=lambda payload, prompt: models.chat(0, payload, prompt)[0],
-        )
-        if recover:
-            from .recovery import recover as recheck
-
-            if tracker:
-                tracker.phase = "recovery"
-            corrected, citations = recheck(
-                question,
-                stamp,
-                history,
-                order,
-                final["answer"],
-                lambda data, prompt: models.chat(0, data, prompt)[0],
-            )
-            if citations:
-                final["answer"] = corrected
-                final["citations"] = citations
-                final["evidence"].extend(citations)
-        if events != "off":
-            if tracker:
-                tracker.phase = "events"
-            corrected, citations, event_trace = review(
-                question, stamp, history, order, final["answer"], events,
-                lambda data, prompt: models.chat(0, data, prompt)[0],
-            )
-            if citations:
-                final["answer"] = corrected
-                final["citations"] = citations
-                final["evidence"].extend(citations)
-        if facts != "off":
-            if tracker:
-                tracker.phase = "facts"
-            corrected, citations, fact_trace = fact_review(
-                question, stamp, history, order, final["answer"], facts,
-                lambda data, prompt: models.chat(0, data, prompt)[0],
-            )
-            if citations:
-                final["answer"] = corrected
-                final["citations"] = citations
-                final["evidence"].extend(citations)
+        prior, trace, final, event_trace, fact_trace = read_ranked(
+            question, stamp, history, order, refs, models, tracker, recover, events, facts)
     except (KeyError, IndexError, AttributeError, TypeError) as exc:
         raise ValueError("invalid model response or evidence") from exc
     if rows != visible(field, at, kind):
@@ -385,3 +344,64 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
             ids=ids,
         )
     return out
+
+
+def read_ranked(question, stamp, history, order, refs, models, tracker, recover, events, facts):
+    from .events import review
+    from .facts import review as fact_review
+    fact_trace, event_trace = {}, {}
+    prior, trace = ars.initial_answer(
+        question, stamp, history, refs, chat=models.chat
+    )
+    if tracker:
+        tracker.phase = "liteftp"
+    final = liteftp.refine(
+        question,
+        stamp,
+        history,
+        order,
+        refs,
+        prior,
+        trace=trace,
+        chat=lambda payload, prompt: models.chat(0, payload, prompt)[0],
+    )
+    if recover:
+        from .recovery import recover as recheck
+
+        if tracker:
+            tracker.phase = "recovery"
+        corrected, citations = recheck(
+            question,
+            stamp,
+            history,
+            order,
+            final["answer"],
+            lambda data, prompt: models.chat(0, data, prompt)[0],
+        )
+        if citations:
+            final["answer"] = corrected
+            final["citations"] = citations
+            final["evidence"].extend(citations)
+    if events != "off":
+        if tracker:
+            tracker.phase = "events"
+        corrected, citations, event_trace = review(
+            question, stamp, history, order, final["answer"], events,
+            lambda data, prompt: models.chat(0, data, prompt)[0],
+        )
+        if citations:
+            final["answer"] = corrected
+            final["citations"] = citations
+            final["evidence"].extend(citations)
+    if facts != "off":
+        if tracker:
+            tracker.phase = "facts"
+        corrected, citations, fact_trace = fact_review(
+            question, stamp, history, order, final["answer"], facts,
+            lambda data, prompt: models.chat(0, data, prompt)[0],
+        )
+        if citations:
+            final["answer"] = corrected
+            final["citations"] = citations
+            final["evidence"].extend(citations)
+    return prior, trace, final, event_trace, fact_trace

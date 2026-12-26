@@ -16,7 +16,7 @@
 
 ## What's new
 
-**[v0.28.0-rc.1 · Counterfactual memory evaluation](docs/rc028.md)** We tested retrieval, reading and graph expansion separately on 36 questions citing dense-only hits. Default LongMemEval-S replay matched v0.27 on every answer (**485/500** correct).
+**[v0.29.0-rc.1 · Task-aware ranking](docs/rc029.md)** Shadow mode preserves the original ranking. On LongMemEval-S the candidate used 11.2% fewer reading tokens on preference questions but lost three multi-session answers (**482/500** vs. **485/500**). The default remains unchanged.
 
 ## Use cases
 

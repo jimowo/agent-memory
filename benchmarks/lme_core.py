@@ -127,10 +127,10 @@ def grade(x, p, chat):
     )
 
 
-def run(x, experiment=None):
+def run(x, experiment=None, *, policy=None, apply=False):
     start = time.monotonic()
     replay = Replay(x["question"])
-    f = Field(":memory:", "eval", "longmemeval", model_post=replay.post)
+    f = Field(":memory:", "eval", "longmemeval", model_post=replay.post, rank_policy=policy, apply_ranking=apply)
     if experiment:
         f._ablation = experiment
         f.model_post = experiment.wrap(replay.post)
