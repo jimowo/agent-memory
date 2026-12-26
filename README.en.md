@@ -16,7 +16,7 @@
 
 ## What's new
 
-**[v0.32.0-rc.1 · Isolated RSI experiments](docs/rc032.md)** RSI rewrote two strategies in a temporary Git worktree and tested them on 620 regression cases and 64 blind probes. Compression recovered four prior losses but introduced one new refusal on held-out questions. Default QA is unchanged.
+**[v0.33.0-rc.1 · Event consistency](docs/rc033.md)** The event filter recovered four prior losses but lost three gains. Only one addition survived across 620 cases. Default QA remains unchanged.
 
 ## Use cases
 

@@ -1,0 +1,608 @@
+{
+  "costs": {
+    "full": {
+      "calls": 0,
+      "tokens": 0,
+      "reader": 0,
+      "hash": "7c2bcf652468b8b7bad9c2e3fcb40fd80b8d34e0c4b5ee4ee5c66592570436ac"
+    },
+    "blind": {
+      "calls": 171,
+      "tokens": 215404,
+      "reader": 88,
+      "hash": "eb3d69ef609586bfa93e8a1076188e5167bee1ec2ea80a59716b92c48a77c204"
+    }
+  },
+  "groups": {
+    "full": {
+      "status": "complete",
+      "metrics": {
+        "base": {
+          "n": 620,
+          "correct": 504,
+          "wrong": 107,
+          "refused": 7,
+          "tokens": 1750434,
+          "invalid": 2,
+          "p95_ms": 12907.093,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "prior": {
+          "n": 620,
+          "correct": 503,
+          "wrong": 108,
+          "refused": 6,
+          "tokens": 1762647,
+          "invalid": 3,
+          "p95_ms": 13369.65,
+          "index_delta": 0,
+          "changed": 75,
+          "lost": [
+            "beam:20-temporal_reasoning-1",
+            "beam:3-multi_session_reasoning-1",
+            "beam:4-temporal_reasoning-1",
+            "beam:9-multi_session_reasoning-0"
+          ],
+          "gained": [
+            "lme:500",
+            "beam:2-multi_session_reasoning-1",
+            "beam:9-temporal_reasoning-0"
+          ],
+          "new_wrong": [
+            "beam:20-temporal_reasoning-1",
+            "beam:3-multi_session_reasoning-1",
+            "beam:4-temporal_reasoning-1",
+            "beam:9-multi_session_reasoning-0",
+            "lme:289"
+          ],
+          "new_refused": [],
+          "violations": [
+            "lost",
+            "new_wrong",
+            "invalid"
+          ]
+        },
+        "event": {
+          "n": 620,
+          "correct": 504,
+          "wrong": 107,
+          "refused": 7,
+          "tokens": 1750500,
+          "invalid": 2,
+          "p95_ms": 12907.093,
+          "index_delta": 0,
+          "changed": 1,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        }
+      },
+      "front": [
+        "base"
+      ],
+      "winner": "base",
+      "selected": "base",
+      "promotion": false
+    },
+    "blind": {
+      "status": "complete",
+      "metrics": {
+        "base": {
+          "n": 64,
+          "correct": 26,
+          "wrong": 33,
+          "refused": 5,
+          "tokens": 180030,
+          "invalid": 0,
+          "p95_ms": 13859.714,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "prior": {
+          "n": 64,
+          "correct": 45,
+          "wrong": 19,
+          "refused": 0,
+          "tokens": 178849,
+          "invalid": 0,
+          "p95_ms": 14971.021,
+          "index_delta": 0,
+          "changed": 24,
+          "lost": [],
+          "gained": [
+            "fixture:positive-0",
+            "fixture:positive-1",
+            "fixture:positive-2",
+            "fixture:positive-3",
+            "fixture:positive-4",
+            "fixture:positive-5",
+            "fixture:positive-6",
+            "fixture:positive-7",
+            "fixture:positive-8",
+            "fixture:positive-9",
+            "fixture:positive-10",
+            "fixture:positive-11",
+            "fixture:distractor-0",
+            "fixture:distractor-4",
+            "fixture:distractor-6",
+            "fixture:distractor-7",
+            "fixture:distractor-8",
+            "fixture:distractor-9",
+            "fixture:distractor-10"
+          ],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "event": {
+          "n": 64,
+          "correct": 38,
+          "wrong": 23,
+          "refused": 3,
+          "tokens": 178845,
+          "invalid": 0,
+          "p95_ms": 14971.021,
+          "index_delta": 0,
+          "changed": 12,
+          "lost": [],
+          "gained": [
+            "fixture:positive-0",
+            "fixture:positive-1",
+            "fixture:positive-2",
+            "fixture:positive-3",
+            "fixture:positive-4",
+            "fixture:positive-5",
+            "fixture:positive-6",
+            "fixture:positive-7",
+            "fixture:positive-8",
+            "fixture:positive-9",
+            "fixture:positive-10",
+            "fixture:positive-11"
+          ],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        }
+      },
+      "front": [
+        "base",
+        "prior",
+        "event"
+      ],
+      "winner": "prior",
+      "selected": "base",
+      "promotion": false
+    },
+    "replay": {
+      "status": "complete",
+      "metrics": {
+        "base": {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "refused": 0,
+          "tokens": 19318,
+          "invalid": 0,
+          "p95_ms": 12661.482,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "prior": {
+          "n": 4,
+          "correct": 0,
+          "wrong": 4,
+          "refused": 0,
+          "tokens": 22443,
+          "invalid": 0,
+          "p95_ms": 27845.889,
+          "index_delta": 0,
+          "changed": 4,
+          "lost": [
+            "beam:20-temporal_reasoning-1",
+            "beam:3-multi_session_reasoning-1",
+            "beam:4-temporal_reasoning-1",
+            "beam:9-multi_session_reasoning-0"
+          ],
+          "gained": [],
+          "new_wrong": [
+            "beam:20-temporal_reasoning-1",
+            "beam:3-multi_session_reasoning-1",
+            "beam:4-temporal_reasoning-1",
+            "beam:9-multi_session_reasoning-0"
+          ],
+          "new_refused": [],
+          "violations": [
+            "lost",
+            "new_wrong",
+            "tokens"
+          ]
+        },
+        "event": {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "refused": 0,
+          "tokens": 19318,
+          "invalid": 0,
+          "p95_ms": 12661.482,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        }
+      },
+      "front": [
+        "base",
+        "event"
+      ],
+      "winner": "base",
+      "selected": "base",
+      "promotion": false
+    },
+    "knowledge_update": {
+      "status": "complete",
+      "metrics": {
+        "base": {
+          "n": 20,
+          "correct": 10,
+          "wrong": 10,
+          "refused": 0,
+          "tokens": 88228,
+          "invalid": 0,
+          "p95_ms": 16488.975,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "prior": {
+          "n": 20,
+          "correct": 10,
+          "wrong": 10,
+          "refused": 0,
+          "tokens": 88228,
+          "invalid": 0,
+          "p95_ms": 16488.975,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "event": {
+          "n": 20,
+          "correct": 10,
+          "wrong": 10,
+          "refused": 0,
+          "tokens": 88228,
+          "invalid": 0,
+          "p95_ms": 16488.975,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        }
+      },
+      "front": [
+        "base",
+        "prior",
+        "event"
+      ],
+      "winner": "base",
+      "selected": "base",
+      "promotion": false
+    },
+    "instruction_following": {
+      "status": "complete",
+      "metrics": {
+        "base": {
+          "n": 20,
+          "correct": 11,
+          "wrong": 9,
+          "refused": 0,
+          "tokens": 72987,
+          "invalid": 0,
+          "p95_ms": 13113.14,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "prior": {
+          "n": 20,
+          "correct": 11,
+          "wrong": 9,
+          "refused": 0,
+          "tokens": 72987,
+          "invalid": 0,
+          "p95_ms": 13113.14,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "event": {
+          "n": 20,
+          "correct": 11,
+          "wrong": 9,
+          "refused": 0,
+          "tokens": 72987,
+          "invalid": 0,
+          "p95_ms": 13113.14,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        }
+      },
+      "front": [
+        "base",
+        "prior",
+        "event"
+      ],
+      "winner": "base",
+      "selected": "base",
+      "promotion": false
+    },
+    "positive": {
+      "status": "complete",
+      "metrics": {
+        "base": {
+          "n": 12,
+          "correct": 0,
+          "wrong": 10,
+          "refused": 2,
+          "tokens": 9256,
+          "invalid": 0,
+          "p95_ms": 12966.888,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "prior": {
+          "n": 12,
+          "correct": 12,
+          "wrong": 0,
+          "refused": 0,
+          "tokens": 8071,
+          "invalid": 0,
+          "p95_ms": 14995.688,
+          "index_delta": 0,
+          "changed": 12,
+          "lost": [],
+          "gained": [
+            "fixture:positive-0",
+            "fixture:positive-1",
+            "fixture:positive-2",
+            "fixture:positive-3",
+            "fixture:positive-4",
+            "fixture:positive-5",
+            "fixture:positive-6",
+            "fixture:positive-7",
+            "fixture:positive-8",
+            "fixture:positive-9",
+            "fixture:positive-10",
+            "fixture:positive-11"
+          ],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "event": {
+          "n": 12,
+          "correct": 12,
+          "wrong": 0,
+          "refused": 0,
+          "tokens": 8071,
+          "invalid": 0,
+          "p95_ms": 14995.688,
+          "index_delta": 0,
+          "changed": 12,
+          "lost": [],
+          "gained": [
+            "fixture:positive-0",
+            "fixture:positive-1",
+            "fixture:positive-2",
+            "fixture:positive-3",
+            "fixture:positive-4",
+            "fixture:positive-5",
+            "fixture:positive-6",
+            "fixture:positive-7",
+            "fixture:positive-8",
+            "fixture:positive-9",
+            "fixture:positive-10",
+            "fixture:positive-11"
+          ],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        }
+      },
+      "front": [
+        "base",
+        "prior",
+        "event"
+      ],
+      "winner": "event",
+      "selected": "base",
+      "promotion": false
+    },
+    "distractor": {
+      "status": "complete",
+      "metrics": {
+        "base": {
+          "n": 12,
+          "correct": 5,
+          "wrong": 4,
+          "refused": 3,
+          "tokens": 9559,
+          "invalid": 0,
+          "p95_ms": 12481.9,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "prior": {
+          "n": 12,
+          "correct": 12,
+          "wrong": 0,
+          "refused": 0,
+          "tokens": 9563,
+          "invalid": 0,
+          "p95_ms": 7713.43,
+          "index_delta": 0,
+          "changed": 12,
+          "lost": [],
+          "gained": [
+            "fixture:distractor-0",
+            "fixture:distractor-4",
+            "fixture:distractor-6",
+            "fixture:distractor-7",
+            "fixture:distractor-8",
+            "fixture:distractor-9",
+            "fixture:distractor-10"
+          ],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "event": {
+          "n": 12,
+          "correct": 5,
+          "wrong": 4,
+          "refused": 3,
+          "tokens": 9559,
+          "invalid": 0,
+          "p95_ms": 12481.9,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        }
+      },
+      "front": [
+        "base",
+        "prior",
+        "event"
+      ],
+      "winner": "prior",
+      "selected": "base",
+      "promotion": false
+    },
+    "holdout": {
+      "status": "complete",
+      "metrics": {
+        "base": {
+          "n": 40,
+          "correct": 21,
+          "wrong": 19,
+          "refused": 0,
+          "tokens": 161215,
+          "invalid": 0,
+          "p95_ms": 14971.021,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "prior": {
+          "n": 40,
+          "correct": 21,
+          "wrong": 19,
+          "refused": 0,
+          "tokens": 161215,
+          "invalid": 0,
+          "p95_ms": 14971.021,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        },
+        "event": {
+          "n": 40,
+          "correct": 21,
+          "wrong": 19,
+          "refused": 0,
+          "tokens": 161215,
+          "invalid": 0,
+          "p95_ms": 14971.021,
+          "index_delta": 0,
+          "changed": 0,
+          "lost": [],
+          "gained": [],
+          "new_wrong": [],
+          "new_refused": [],
+          "violations": []
+        }
+      },
+      "front": [
+        "base",
+        "prior",
+        "event"
+      ],
+      "winner": "base",
+      "selected": "base",
+      "promotion": false
+    }
+  },
+  "failures": [
+    "no_full_win"
+  ],
+  "selected": "base",
+  "promotion": false
+}
