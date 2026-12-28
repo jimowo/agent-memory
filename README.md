@@ -6,7 +6,7 @@
 
 <h1 align="center">让 Agent 记住项目，也记住每次变更</h1>
 
-<p align="center"><a href="#quickstart">快速上手</a> &nbsp;·&nbsp; <a href="#qa">模型问答</a> &nbsp;·&nbsp; <a href="#benchmarks">跑分对比</a> &nbsp;·&nbsp; <a href="ROADMAP.md">路线图</a> &nbsp;·&nbsp; <a href="https://gitcode.com/qq_37917228/memo-field/releases">下载 RC</a></p>
+<p align="center"><a href="#quickstart">快速上手</a> &nbsp;·&nbsp; <a href="#qa">模型问答</a> &nbsp;·&nbsp; <a href="#benchmarks">跑分对比</a> &nbsp;·&nbsp; <a href="ROADMAP.md">路线图</a> &nbsp;·&nbsp; <a href="https://gitcode.com/qq_37917228/memo-field/releases">下载正式版</a></p>
 
 <p align="center">
   <code>Python 3.11+</code>　<code>SQLite + FTS5</code>　<code>CLI</code>　<code>MCP</code>
@@ -16,7 +16,11 @@
 
 ## 最新进展
 
-**[v1.0.0-rc.1 · 本地记忆服务发布候选](docs/rc100.md)**　新增显式离线模式、整库备份和校验恢复。支持从 v0.14 与 v0.35 样例库迁移，保留 16 个 MCP 工具定义。中英文工程集成验收通过 24/24。远程问答与 RSI 实验结果单独报告。
+**[v1.0.0 · 本地记忆服务正式版](docs/v100.md)**　Windows、Linux 和 macOS 上的 Python 3.11–3.14 共 12 组测试通过。修复连续写入时历史版本时间戳重合的问题。提供离线模式、整库快照、校验恢复及 16 个 MCP 工具。
+
+```bash
+python -m pip install ./memo_field-1.0.0-py3-none-any.whl
+```
 
 ```bash
 python -m memo_field --offline --db project.sqlite mcp
@@ -41,7 +45,7 @@ python -m memo_field.snapshot backup project.sqlite project-backup.sqlite
 python -X utf8 -m examples.quickstart
 ```
 
-在仓库外使用时，先在仓库根目录执行 `python -m pip install .`。也可以从 [GitCode 预发行版](https://gitcode.com/qq_37917228/memo-field/releases) 下载指定版本的 wheel。
+在仓库外使用时，先在仓库根目录执行 `python -m pip install .`。也可以从 [GitCode 正式版](https://gitcode.com/qq_37917228/memo-field/releases) 下载指定版本的 wheel。
 
 ### Python
 

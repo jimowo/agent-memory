@@ -1,0 +1,521 @@
+[
+  {
+    "task": "changes",
+    "arm": "graph",
+    "correct": false,
+    "input": "3d9cdb983479f86ebbea617b5853ccf2c2d42d6c840a0528de41f13e883e586f",
+    "patch": "bc897fae7e94dd53be3aa0e89ed022f83c0b3ed0429ff25796faee7b738bbf80",
+    "calls": [
+      {
+        "tokens": 1475,
+        "ms": 8447,
+        "finish": "stop"
+      },
+      {
+        "tokens": 1889,
+        "ms": 9227,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "selectors",
+    "arm": "enhanced",
+    "correct": false,
+    "input": "68fe392f312b3bb83500dbf02a62dfca1ebafbb5f248ca5f65927ccfbe6d9c88",
+    "patch": "39757a78c05c70ed07c275ecbd6cbc5a172c9fb0322aaed82cfd6ab4d28c3a04",
+    "calls": [
+      {
+        "tokens": 1311,
+        "ms": 7344,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "pytest",
+    "arm": "none",
+    "correct": true,
+    "input": "5c9417872d021bbc9c1244050b9afe0816c63b08596bcbc92639455eb3fe045e",
+    "patch": "917fe54e825defcf7cefe8b46919f3268e59d7be3d284a4da73ebbe90c4dc9bb",
+    "calls": [
+      {
+        "tokens": 829,
+        "ms": 4257,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "fuse",
+    "arm": "enhanced",
+    "correct": true,
+    "input": "69cfe13d2a65cc9d30d02e927864a365dda84a0fa66907208f0d9e9571a90af9",
+    "patch": "50a8ea2cac39842d1b9c28a0a102107faff4a12f59b5d8fc111da203a5dcef36",
+    "calls": [
+      {
+        "tokens": 2496,
+        "ms": 15073,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "canonical",
+    "arm": "graph",
+    "correct": true,
+    "input": "3b1f9e05b78e443e10c08b31f4dabdb4ca220d5610c5eb60f9478ca6e0de7345",
+    "patch": "1027ca8d67fda922ad6165eecd639e34e1cb85ff5a059e60d8b6e8473900f2f6",
+    "calls": [
+      {
+        "tokens": 716,
+        "ms": 4123,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "unique",
+    "arm": "enhanced",
+    "correct": true,
+    "input": "0223af6431dd845b1051cc0c2dc73ed5abfaaa0b8364ec4db3ff3c8c94846ed4",
+    "patch": "b117fffeaeb141dc29c6bb6dff0c9628c38a16e2d37dc650948bd4d489409cf7",
+    "calls": [
+      {
+        "tokens": 1179,
+        "ms": 7573,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "dense_weight",
+    "arm": "enhanced",
+    "correct": true,
+    "input": "ba6ade97aef34a78d991b03b4515e27cf6c4f9fcad1331c7306259c3ab1d4316",
+    "patch": "02ea6a0a0c8d7ee4c53648919e4bf4576921bc22d20bfd70f1d8fca5cf7a25cb",
+    "calls": [
+      {
+        "tokens": 1888,
+        "ms": 11521,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "changes",
+    "arm": "none",
+    "correct": false,
+    "input": "9c40472d20329b74bb037285aa54b86dff9b165a3d34e522f37773ae00a32e2d",
+    "patch": "0db13cbaa2b820636e48efceb96adc4ff5359ca12558d921bbc44512594598c5",
+    "calls": [
+      {
+        "tokens": 1502,
+        "ms": 9637,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "bounds",
+    "arm": "enhanced",
+    "correct": true,
+    "input": "0e8425496454d9975949bb34f8a7190a9c598a76e819f6c9725d68e1f86b2cf9",
+    "patch": "869d450bd5ede1e55ad1f31c3e1e5471b3b8db8b85ff2836e2ccd9079f54c68f",
+    "calls": [
+      {
+        "tokens": 1348,
+        "ms": 8669,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "build",
+    "arm": "enhanced",
+    "correct": true,
+    "input": "98414ab837343873f57aa6e684e83139dee81a88c06a0329c1aad776afed4f34",
+    "patch": "9229c1e0050bccc0810ad06fce091f4f79aff6fde490163da5caac5b14d5c18d",
+    "calls": [
+      {
+        "tokens": 783,
+        "ms": 2658,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "bounds",
+    "arm": "none",
+    "correct": false,
+    "input": "0ed91cca191a6ce976cde65316907a6b0fb6fd495d01b3ae2d07409a50aae456",
+    "patch": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "calls": [
+      {
+        "tokens": 1287,
+        "ms": 9108,
+        "finish": "stop"
+      },
+      {
+        "tokens": 2985,
+        "ms": 19946,
+        "finish": "length"
+      }
+    ]
+  },
+  {
+    "task": "rrf",
+    "arm": "graph",
+    "correct": true,
+    "input": "7c104232f77693cf12175b26b5fab96da9ad0b895fc5b33bc748368d3f3fd9d6",
+    "patch": "e0d5f103c47067f53fdee21a99ef50c09cd7ec301ef6be9201bc3a93a66800c1",
+    "calls": [
+      {
+        "tokens": 1251,
+        "ms": 7406,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "rich",
+    "arm": "none",
+    "correct": true,
+    "input": "ffb732caacdf50a142a5a48a140d9d1ebb19d144a25c5ef17a9ef69d8320d640",
+    "patch": "cbd59b79193778f7aa2a01cc04a8577150b2634f3a653d0a9c455f81c0972cb9",
+    "calls": [
+      {
+        "tokens": 670,
+        "ms": 2785,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "httpx",
+    "arm": "enhanced",
+    "correct": true,
+    "input": "e3e1d027cf9bc7246626edb726eb4ebd7408c3484b5f05c9ece4028c415c0188",
+    "patch": "a35d505e7ee1fce5e9c4745c32f358aaa9b68637b9bb47a463eab516509f4e60",
+    "calls": [
+      {
+        "tokens": 1009,
+        "ms": 4530,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "rich",
+    "arm": "graph",
+    "correct": true,
+    "input": "21fe909391d7568b0197098dfaad4d0b32c113e02e853bd92a9b06c1ed118065",
+    "patch": "cbd59b79193778f7aa2a01cc04a8577150b2634f3a653d0a9c455f81c0972cb9",
+    "calls": [
+      {
+        "tokens": 760,
+        "ms": 2669,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "fuse",
+    "arm": "none",
+    "correct": false,
+    "input": "e6a925ccb3467ae2e0cc4b2147087057b5b0266e56d0089cb689acb5e929cae4",
+    "patch": "9666f870e6ce1c918dd6541ce91cd2b6d7de381f512c44636e05ee4605ef357f",
+    "calls": [
+      {
+        "tokens": 1736,
+        "ms": 12181,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "rrf",
+    "arm": "enhanced",
+    "correct": true,
+    "input": "7c104232f77693cf12175b26b5fab96da9ad0b895fc5b33bc748368d3f3fd9d6",
+    "patch": "6e00ba7a53e4e1173050203d55c8dea674ab9f6880acfdb56f818d08c83d2edc",
+    "calls": [
+      {
+        "tokens": 1461,
+        "ms": 10214,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "rich",
+    "arm": "enhanced",
+    "correct": true,
+    "input": "414447965783569aa4e82dfe51f960f8fd8a01db4973600c800a3d40bcb3a6bd",
+    "patch": "cbd59b79193778f7aa2a01cc04a8577150b2634f3a653d0a9c455f81c0972cb9",
+    "calls": [
+      {
+        "tokens": 820,
+        "ms": 3176,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "pytest",
+    "arm": "graph",
+    "correct": true,
+    "input": "f82b2093e48d4628e145578f6fbe7588095eadbc25414e5dee9f494024cead6e",
+    "patch": "917fe54e825defcf7cefe8b46919f3268e59d7be3d284a4da73ebbe90c4dc9bb",
+    "calls": [
+      {
+        "tokens": 874,
+        "ms": 3913,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "changes",
+    "arm": "enhanced",
+    "correct": true,
+    "input": "3d9cdb983479f86ebbea617b5853ccf2c2d42d6c840a0528de41f13e883e586f",
+    "patch": "f658c5020a5643bca56480840cfe37bc1984ab423600ed736f9e7129497d0c5d",
+    "calls": [
+      {
+        "tokens": 2127,
+        "ms": 13294,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "bounds",
+    "arm": "graph",
+    "correct": true,
+    "input": "0e8425496454d9975949bb34f8a7190a9c598a76e819f6c9725d68e1f86b2cf9",
+    "patch": "8ae7bbd430fdfe9e920b0460d558fa944e880fbe8da054081c0c65567609f5de",
+    "calls": [
+      {
+        "tokens": 1491,
+        "ms": 11292,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "httpx",
+    "arm": "graph",
+    "correct": true,
+    "input": "698299b2bf788e077513447aa6b46b42ec3e96eecd12f7ffc699a3deea103c2e",
+    "patch": "a35d505e7ee1fce5e9c4745c32f358aaa9b68637b9bb47a463eab516509f4e60",
+    "calls": [
+      {
+        "tokens": 958,
+        "ms": 5071,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "selectors",
+    "arm": "graph",
+    "correct": false,
+    "input": "68fe392f312b3bb83500dbf02a62dfca1ebafbb5f248ca5f65927ccfbe6d9c88",
+    "patch": "34c36be7ad84db9330a3301062ec6dcd1a62acfd00e3ffda78eb73649e352923",
+    "calls": [
+      {
+        "tokens": 1691,
+        "ms": 9603,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "pytest",
+    "arm": "enhanced",
+    "correct": true,
+    "input": "51cd13e69044f0ede34ce6b802a210684d4a9f833de47ddaa3cccb2cf45d9342",
+    "patch": "917fe54e825defcf7cefe8b46919f3268e59d7be3d284a4da73ebbe90c4dc9bb",
+    "calls": [
+      {
+        "tokens": 923,
+        "ms": 3934,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "dense_weight",
+    "arm": "none",
+    "correct": false,
+    "input": "2f438beb42774ba7a8345ac1b5cda6b1ed25e01f90fb0356fb54ec0c6d7d3740",
+    "patch": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "calls": [
+      {
+        "tokens": 1846,
+        "ms": 12125,
+        "finish": "stop"
+      },
+      {
+        "tokens": 3050,
+        "ms": 19832,
+        "finish": "length"
+      }
+    ]
+  },
+  {
+    "task": "selectors",
+    "arm": "none",
+    "correct": false,
+    "input": "4e465e6d5a1c25e2ac173f5bd002419cd5e335c78840cde458df0ce1c56c879d",
+    "patch": "fe8db6db210c85498ef29628a48bd5a69f3350510704a4fee2e8084095163937",
+    "calls": [
+      {
+        "tokens": 741,
+        "ms": 5015,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "build",
+    "arm": "graph",
+    "correct": true,
+    "input": "367c06c13ce31d6d06b76947ce37815e31f868273ade0f27c703d67589697c9a",
+    "patch": "9229c1e0050bccc0810ad06fce091f4f79aff6fde490163da5caac5b14d5c18d",
+    "calls": [
+      {
+        "tokens": 811,
+        "ms": 3189,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "unique",
+    "arm": "graph",
+    "correct": true,
+    "input": "0223af6431dd845b1051cc0c2dc73ed5abfaaa0b8364ec4db3ff3c8c94846ed4",
+    "patch": "b117fffeaeb141dc29c6bb6dff0c9628c38a16e2d37dc650948bd4d489409cf7",
+    "calls": [
+      {
+        "tokens": 1059,
+        "ms": 7646,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "rrf",
+    "arm": "none",
+    "correct": false,
+    "input": "f6bd2caf3e4d5a6c1c19094f1842fa2fe62a72b7f8e8ee91161a98c219c897a8",
+    "patch": "7a2e30d3aaab5b0281035b68e6803d58de5cfb6d65c9973f16d7b941a80f5a0c",
+    "calls": [
+      {
+        "tokens": 1328,
+        "ms": 9882,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "unique",
+    "arm": "none",
+    "correct": true,
+    "input": "e1ea3b14b0302279c7aaeee5da704c68f46943bbffee77516825c51425bc8165",
+    "patch": "55e17189f55252145be8d749bb9aea54902ccafdc2791ad0d2d66bf21a27a28a",
+    "calls": [
+      {
+        "tokens": 870,
+        "ms": 5327,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "build",
+    "arm": "none",
+    "correct": true,
+    "input": "d4bee6968d55c4c2870d9edc438c59844f25f48372d4ef6febf517ed06fb8859",
+    "patch": "9229c1e0050bccc0810ad06fce091f4f79aff6fde490163da5caac5b14d5c18d",
+    "calls": [
+      {
+        "tokens": 652,
+        "ms": 2754,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "canonical",
+    "arm": "enhanced",
+    "correct": true,
+    "input": "3b1f9e05b78e443e10c08b31f4dabdb4ca220d5610c5eb60f9478ca6e0de7345",
+    "patch": "1027ca8d67fda922ad6165eecd639e34e1cb85ff5a059e60d8b6e8473900f2f6",
+    "calls": [
+      {
+        "tokens": 676,
+        "ms": 3374,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "httpx",
+    "arm": "none",
+    "correct": true,
+    "input": "eab0f7aba2194aec8dcddaa283f6b04540ebfd7e91903f6968a2607cf9a4ab18",
+    "patch": "a35d505e7ee1fce5e9c4745c32f358aaa9b68637b9bb47a463eab516509f4e60",
+    "calls": [
+      {
+        "tokens": 858,
+        "ms": 4752,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "dense_weight",
+    "arm": "graph",
+    "correct": true,
+    "input": "ba6ade97aef34a78d991b03b4515e27cf6c4f9fcad1331c7306259c3ab1d4316",
+    "patch": "6b0459bfe17d3a93c6d16a78b3d00d54e36f08f694f2c9553b2d6d3510c66692",
+    "calls": [
+      {
+        "tokens": 1963,
+        "ms": 14145,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "fuse",
+    "arm": "graph",
+    "correct": false,
+    "input": "69cfe13d2a65cc9d30d02e927864a365dda84a0fa66907208f0d9e9571a90af9",
+    "patch": "77d35ac8c22c2ccb596e350df38cbeaa2a65e4468342164da8d84bcd9b4c6dfb",
+    "calls": [
+      {
+        "tokens": 2658,
+        "ms": 16509,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "canonical",
+    "arm": "none",
+    "correct": true,
+    "input": "18d4c32219cf9fa7645b59b4dd5565b47ca0c69d843747c843dd5baa0608514c",
+    "patch": "e82767fcd4460d647efd45c984e11e0100506f7af492d1a83b5813d2b494d7a0",
+    "calls": [
+      {
+        "tokens": 530,
+        "ms": 3229,
+        "finish": "stop"
+      }
+    ]
+  }
+]

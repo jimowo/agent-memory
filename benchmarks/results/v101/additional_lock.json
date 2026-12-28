@@ -1,0 +1,13 @@
+{
+  "roots": [
+    "sphinx",
+    "jsonschema",
+    "jupyter-client",
+    "black",
+    "fastapi",
+    "pytest-cov"
+  ],
+  "packages": "7aa89d112093e2c94949deeadfa2c092fe9b364bf2d5b690dbf45bdfffe22f1f",
+  "code": "f6b3cab2cb4df487225b9b18f6d14da5ae2f14eb9312c58f18bdd897464b6ff5",
+  "parent": "54eb22727ac8e6a63cea2e92f6a5aeedefd5943f4f6730d29f89fd033575c417"
+}

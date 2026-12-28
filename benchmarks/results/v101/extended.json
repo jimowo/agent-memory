@@ -1,0 +1,346 @@
+{
+  "alabaster": [
+    "1.0.0",
+    []
+  ],
+  "annotated-doc": [
+    "0.0.7",
+    []
+  ],
+  "annotated-types": [
+    "0.9.0",
+    []
+  ],
+  "anyio": [
+    "4.16.0",
+    [
+      "idna",
+      "typing-extensions"
+    ]
+  ],
+  "attrs": [
+    "26.1.0",
+    []
+  ],
+  "babel": [
+    "2.19.0",
+    []
+  ],
+  "black": [
+    "26.12.0",
+    [
+      "click",
+      "mypy-extensions",
+      "packaging",
+      "pathspec",
+      "platformdirs",
+      "pytokens"
+    ]
+  ],
+  "build": [
+    "1.6.1",
+    [
+      "colorama",
+      "packaging",
+      "pyproject-hooks"
+    ]
+  ],
+  "certifi": [
+    "2026.11.20",
+    []
+  ],
+  "charset-normalizer": [
+    "3.5.3",
+    []
+  ],
+  "click": [
+    "8.5.1",
+    []
+  ],
+  "colorama": [
+    "0.4.6",
+    []
+  ],
+  "coverage": [
+    "7.18.1",
+    []
+  ],
+  "docutils": [
+    "0.23.2",
+    []
+  ],
+  "fastapi": [
+    "0.169.1",
+    [
+      "annotated-doc",
+      "anyio",
+      "opentelemetry-api",
+      "pydantic",
+      "starlette",
+      "typing-extensions",
+      "typing-inspection"
+    ]
+  ],
+  "h11": [
+    "0.16.0",
+    []
+  ],
+  "httpcore": [
+    "1.0.9",
+    [
+      "certifi",
+      "h11"
+    ]
+  ],
+  "httpx": [
+    "0.29.0",
+    [
+      "anyio",
+      "certifi",
+      "httpcore",
+      "idna"
+    ]
+  ],
+  "idna": [
+    "3.22",
+    []
+  ],
+  "imagesize": [
+    "2.0.2",
+    []
+  ],
+  "iniconfig": [
+    "2.3.1",
+    []
+  ],
+  "jinja2": [
+    "3.1.6",
+    [
+      "markupsafe"
+    ]
+  ],
+  "jsonschema": [
+    "4.26.0",
+    [
+      "attrs",
+      "jsonschema-specifications",
+      "referencing",
+      "rpds-py"
+    ]
+  ],
+  "jsonschema-specifications": [
+    "2025.9.1",
+    [
+      "referencing"
+    ]
+  ],
+  "jupyter-client": [
+    "8.10.0",
+    [
+      "jupyter-core",
+      "python-dateutil",
+      "pyzmq",
+      "tornado",
+      "traitlets",
+      "typing-extensions"
+    ]
+  ],
+  "jupyter-core": [
+    "5.9.1",
+    [
+      "platformdirs",
+      "traitlets"
+    ]
+  ],
+  "markupsafe": [
+    "3.0.4",
+    []
+  ],
+  "mypy-extensions": [
+    "1.2.0",
+    []
+  ],
+  "opentelemetry-api": [
+    "1.46.2",
+    [
+      "typing-extensions"
+    ]
+  ],
+  "packaging": [
+    "26.4",
+    []
+  ],
+  "pathspec": [
+    "1.1.1",
+    []
+  ],
+  "platformdirs": [
+    "4.16.0",
+    []
+  ],
+  "pluggy": [
+    "1.7.0",
+    []
+  ],
+  "pydantic": [
+    "2.14.4",
+    [
+      "annotated-types",
+      "pydantic-core",
+      "typing-extensions",
+      "typing-inspection"
+    ]
+  ],
+  "pydantic-core": [
+    "2.50.5",
+    [
+      "typing-extensions"
+    ]
+  ],
+  "pygments": [
+    "2.21.1",
+    []
+  ],
+  "pyproject-hooks": [
+    "1.3.3",
+    []
+  ],
+  "pytest": [
+    "9.2.0",
+    [
+      "colorama",
+      "iniconfig",
+      "packaging",
+      "pluggy",
+      "pygments"
+    ]
+  ],
+  "pytest-cov": [
+    "7.1.0",
+    [
+      "coverage",
+      "pluggy",
+      "pytest"
+    ]
+  ],
+  "python-dateutil": [
+    "4.0.0",
+    [
+      "tzdata"
+    ]
+  ],
+  "pytokens": [
+    "0.4.1",
+    []
+  ],
+  "pyzmq": [
+    "27.3.0",
+    []
+  ],
+  "referencing": [
+    "0.37.0",
+    [
+      "attrs",
+      "rpds-py"
+    ]
+  ],
+  "requests": [
+    "2.34.2",
+    [
+      "certifi",
+      "charset-normalizer",
+      "idna",
+      "urllib3"
+    ]
+  ],
+  "roman-numerals": [
+    "4.1.0",
+    []
+  ],
+  "rpds-py": [
+    "2026.12.2",
+    []
+  ],
+  "snowballstemmer": [
+    "3.2.1",
+    []
+  ],
+  "sphinx": [
+    "9.2.0",
+    [
+      "alabaster",
+      "babel",
+      "colorama",
+      "docutils",
+      "imagesize",
+      "jinja2",
+      "packaging",
+      "pygments",
+      "requests",
+      "roman-numerals",
+      "snowballstemmer",
+      "sphinxcontrib-applehelp",
+      "sphinxcontrib-devhelp",
+      "sphinxcontrib-htmlhelp",
+      "sphinxcontrib-jsmath",
+      "sphinxcontrib-qthelp",
+      "sphinxcontrib-serializinghtml"
+    ]
+  ],
+  "sphinxcontrib-applehelp": [
+    "2.0.0",
+    []
+  ],
+  "sphinxcontrib-devhelp": [
+    "2.0.0",
+    []
+  ],
+  "sphinxcontrib-htmlhelp": [
+    "2.1.0",
+    []
+  ],
+  "sphinxcontrib-jsmath": [
+    "2.0.0",
+    []
+  ],
+  "sphinxcontrib-qthelp": [
+    "2.0.0",
+    []
+  ],
+  "sphinxcontrib-serializinghtml": [
+    "2.0.0",
+    []
+  ],
+  "starlette": [
+    "1.11.2",
+    [
+      "anyio"
+    ]
+  ],
+  "tornado": [
+    "6.6.2",
+    []
+  ],
+  "traitlets": [
+    "5.16.1",
+    []
+  ],
+  "typing-extensions": [
+    "4.16.0",
+    []
+  ],
+  "typing-inspection": [
+    "0.4.5",
+    [
+      "typing-extensions"
+    ]
+  ],
+  "tzdata": [
+    "2026.6",
+    []
+  ],
+  "urllib3": [
+    "2.8.1",
+    []
+  ]
+}

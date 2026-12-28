@@ -1,0 +1,86 @@
+[
+  {
+    "runtime": "Windows-10-10.0.26300-SP0 3.11.16 (main, Sep  1 2026, 14:15:24) [MSC v.1944 64 bit (AMD64)] 3.53.1",
+    "ci": null,
+    "unit": 159,
+    "regression": 71,
+    "result": "pass"
+  },
+  {
+    "runtime": "Windows-11-10.0.26300-SP0 3.12.14 (main, Sep  1 2026, 14:17:39) [MSC v.1944 64 bit (AMD64)] 3.53.1",
+    "ci": null,
+    "unit": 159,
+    "regression": 71,
+    "result": "pass"
+  },
+  {
+    "runtime": "Windows-11-10.0.26300-SP0 3.13.15 (main, Sep  1 2026, 14:16:48) [MSC v.1944 64 bit (AMD64)] 3.53.1",
+    "ci": null,
+    "unit": 159,
+    "regression": 71,
+    "result": "pass"
+  },
+  {
+    "runtime": "Windows-11-10.0.26300-SP0 3.14.7 (main, Sep  1 2026, 14:17:30) [MSC v.1944 64 bit (AMD64)] 3.53.1",
+    "ci": null,
+    "unit": 159,
+    "regression": 71,
+    "result": "pass"
+  },
+  {
+    "runtime": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43 3.11.18 (main, Oct 26 2026, 02:48:29) [GCC 15.2.0] 3.46.1",
+    "ci": "https://github.com/jimowo/agent-memory/actions/runs/52306993689/job/161767764123",
+    "unit": 159,
+    "regression": 71,
+    "result": "pass"
+  },
+  {
+    "runtime": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0] 3.46.1",
+    "ci": "https://github.com/jimowo/agent-memory/actions/runs/52306993689/job/161767763710",
+    "unit": 159,
+    "regression": 71,
+    "result": "pass"
+  },
+  {
+    "runtime": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43 3.13.18 (main, Oct 26 2026, 14:19:33) [GCC 15.2.0] 3.46.1",
+    "ci": "https://github.com/jimowo/agent-memory/actions/runs/52306993689/job/161767764173",
+    "unit": 159,
+    "regression": 71,
+    "result": "pass"
+  },
+  {
+    "runtime": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43 3.14.11 (main, Dec  9 2026, 00:29:10) [GCC 15.2.0] 3.46.1",
+    "ci": "https://github.com/jimowo/agent-memory/actions/runs/52306993689/job/161767764191",
+    "unit": 159,
+    "regression": 71,
+    "result": "pass"
+  },
+  {
+    "runtime": "macOS-15.8.3-x86_64-i386-64bit 3.11.9 (v3.11.9:de54cf5be3, Apr  2 2024, 07:12:50) [Clang 13.0.0 (clang-1300.0.29.30)] 3.45.1",
+    "ci": "https://github.com/jimowo/agent-memory/actions/runs/52307948746/job/161770966271",
+    "unit": 159,
+    "regression": 71,
+    "result": "pass"
+  },
+  {
+    "runtime": "macOS-26.7.3-arm64-arm-64bit 3.12.10 (v3.12.10:0cc81280367, Apr  8 2025, 08:46:59) [Clang 13.0.0 (clang-1300.0.29.30)] 3.49.1",
+    "ci": "https://github.com/jimowo/agent-memory/actions/runs/52306993689/job/161767764200",
+    "unit": 159,
+    "regression": 71,
+    "result": "pass"
+  },
+  {
+    "runtime": "macOS-15.8.3-x86_64-i386-64bit-Mach-O 3.13.17 (v3.13.17:64e080d3815, Oct 21 2026, 07:24:09) [Clang 21.0.0 (clang-2100.1.1.101)] 3.50.4",
+    "ci": "https://github.com/jimowo/agent-memory/actions/runs/52307948746/job/161770966320",
+    "unit": 159,
+    "regression": 71,
+    "result": "pass"
+  },
+  {
+    "runtime": "macOS-15.8.3-x86_64-i386-64bit-Mach-O 3.14.11 (v3.14.11:28de0e370c6, Dec  8 2026, 09:29:26) [Clang 21.0.0 (clang-2100.1.1.101)] 3.50.4",
+    "ci": "https://github.com/jimowo/agent-memory/actions/runs/52307948746/job/161770965865",
+    "unit": 159,
+    "regression": 71,
+    "result": "pass"
+  }
+]

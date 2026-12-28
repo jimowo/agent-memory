@@ -1,0 +1,254 @@
+[
+  {
+    "task": "fastapi",
+    "arm": "none",
+    "correct": false,
+    "input": "1afa4f3af5ce8ffe0ce061aa6786c294cc7a61df5304f0071bfd4418354bc3ab",
+    "patch": "13138ce3dd7640dcf7d637ace7d0e8f40600ff02b251416649cd71c2f15c0aae",
+    "calls": [
+      {
+        "tokens": 2133,
+        "ms": 5968,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "fastapi",
+    "arm": "graph",
+    "correct": false,
+    "input": "fce1139421a14b0ce51ad289545922de06dae93c27be5fc6a957217e8658c889",
+    "patch": "13138ce3dd7640dcf7d637ace7d0e8f40600ff02b251416649cd71c2f15c0aae",
+    "calls": [
+      {
+        "tokens": 2182,
+        "ms": 7538,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "jsonschema",
+    "arm": "enhanced",
+    "correct": false,
+    "input": "f0a8b7a513bfc69d2d11c34a7605dac5b3793734d5f1bfd6213bc6f80acf8918",
+    "patch": "2661f7a0d86bd7cb37b75f506bf566d0d5cdec6f9c488dc5203d63e0e1afdba1",
+    "calls": [
+      {
+        "tokens": 1761,
+        "ms": 3545,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "jupyter-client",
+    "arm": "none",
+    "correct": true,
+    "input": "99e777f94237c1776a3490aa01c730193da12a35bc089019d429d25d31858bb1",
+    "patch": "11d3afa0de6142d5a3a55bd4c574401fd23f193a08be08f6d44eae190e6583a7",
+    "calls": [
+      {
+        "tokens": 1874,
+        "ms": 5460,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "jupyter-client",
+    "arm": "graph",
+    "correct": true,
+    "input": "ad4a3509598fb9c55dbdb73056f6b87094847a724003cdbde285bf10672e8f7c",
+    "patch": "11d3afa0de6142d5a3a55bd4c574401fd23f193a08be08f6d44eae190e6583a7",
+    "calls": [
+      {
+        "tokens": 1875,
+        "ms": 4476,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "pytest-cov",
+    "arm": "enhanced",
+    "correct": false,
+    "input": "5e1227d9f0f6320ec56f8fa56386ebfd632d3d7514fcb14783aa2cc088a68035",
+    "patch": "d8de1f637b892cd71c22f374d43a2ecb7d71cf562a2d4efd68b0c7e1ad20a316",
+    "calls": [
+      {
+        "tokens": 1938,
+        "ms": 4339,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "black",
+    "arm": "graph",
+    "correct": true,
+    "input": "74f94f3dbbf555588e60702e7bfe3057fc0f274742c083cd78fc5802c48291c8",
+    "patch": "9445dd0b915f7435020e821ad844386b66b476ac40e8ed479a929ff0e3fd1f20",
+    "calls": [
+      {
+        "tokens": 1784,
+        "ms": 4905,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "black",
+    "arm": "enhanced",
+    "correct": true,
+    "input": "8f9628c6ac5d81610601366ffdf633174d6ea5b44e21a9e2a0fa7f34e0556fb7",
+    "patch": "9445dd0b915f7435020e821ad844386b66b476ac40e8ed479a929ff0e3fd1f20",
+    "calls": [
+      {
+        "tokens": 1808,
+        "ms": 3572,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "jupyter-client",
+    "arm": "enhanced",
+    "correct": true,
+    "input": "6ad4ceaed1e422e4398a882e4346df197787f739e115ba340b933fa0ddeb6243",
+    "patch": "11d3afa0de6142d5a3a55bd4c574401fd23f193a08be08f6d44eae190e6583a7",
+    "calls": [
+      {
+        "tokens": 2042,
+        "ms": 4800,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "sphinx",
+    "arm": "enhanced",
+    "correct": true,
+    "input": "dcca2aeea40342868607b3e5e127e7de1b3148347df7a18cabf85637f4ed6704",
+    "patch": "ec0eb0ac2d6eb11d4e8dc80d3649361195c6dad6da28a12b9554690f7dd0265d",
+    "calls": [
+      {
+        "tokens": 2670,
+        "ms": 8413,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "pytest-cov",
+    "arm": "none",
+    "correct": false,
+    "input": "77dae1ec6ae02c9d37a050990bd3a0af5baff61ac81b1a5a44e545f68a8ac012",
+    "patch": "d8de1f637b892cd71c22f374d43a2ecb7d71cf562a2d4efd68b0c7e1ad20a316",
+    "calls": [
+      {
+        "tokens": 1762,
+        "ms": 3881,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "jsonschema",
+    "arm": "none",
+    "correct": false,
+    "input": "78e6af620558275f8076b7f19347772c3742dc8a1f4f235c3daaab9dfcca7675",
+    "patch": "2661f7a0d86bd7cb37b75f506bf566d0d5cdec6f9c488dc5203d63e0e1afdba1",
+    "calls": [
+      {
+        "tokens": 1663,
+        "ms": 3386,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "fastapi",
+    "arm": "enhanced",
+    "correct": false,
+    "input": "16607042b740eeea57bab9f1a6e2571dcaca1fc061b583f5428c1fab85c843b2",
+    "patch": "13138ce3dd7640dcf7d637ace7d0e8f40600ff02b251416649cd71c2f15c0aae",
+    "calls": [
+      {
+        "tokens": 2237,
+        "ms": 6066,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "sphinx",
+    "arm": "graph",
+    "correct": true,
+    "input": "57b57711f369c2a091af4721009a3ccd35dddc0efb63e90d7a96cbebf84541a1",
+    "patch": "ec0eb0ac2d6eb11d4e8dc80d3649361195c6dad6da28a12b9554690f7dd0265d",
+    "calls": [
+      {
+        "tokens": 2560,
+        "ms": 9500,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "sphinx",
+    "arm": "none",
+    "correct": true,
+    "input": "5816b57c11e6b0f78bd6773b74bda4607c8823e4e1a5b6243aa26b2986c21960",
+    "patch": "ec0eb0ac2d6eb11d4e8dc80d3649361195c6dad6da28a12b9554690f7dd0265d",
+    "calls": [
+      {
+        "tokens": 2437,
+        "ms": 9185,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "jsonschema",
+    "arm": "graph",
+    "correct": false,
+    "input": "80ae3e5b8284f23ebe7c7b737128fb97d5f994677fb872f224b697b73676b66b",
+    "patch": "2661f7a0d86bd7cb37b75f506bf566d0d5cdec6f9c488dc5203d63e0e1afdba1",
+    "calls": [
+      {
+        "tokens": 1749,
+        "ms": 4301,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "black",
+    "arm": "none",
+    "correct": true,
+    "input": "329b35163e6b7040def4805571e6a1947d725d4d14793a6c421879d063ff99f2",
+    "patch": "9445dd0b915f7435020e821ad844386b66b476ac40e8ed479a929ff0e3fd1f20",
+    "calls": [
+      {
+        "tokens": 1682,
+        "ms": 4046,
+        "finish": "stop"
+      }
+    ]
+  },
+  {
+    "task": "pytest-cov",
+    "arm": "graph",
+    "correct": false,
+    "input": "ec86c5d9f607ae14c11d48b79001a0f427211604bfa715eaf43ebfde1bee8d20",
+    "patch": "d8de1f637b892cd71c22f374d43a2ecb7d71cf562a2d4efd68b0c7e1ad20a316",
+    "calls": [
+      {
+        "tokens": 1799,
+        "ms": 4764,
+        "finish": "stop"
+      }
+    ]
+  }
+]

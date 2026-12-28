@@ -6,7 +6,7 @@
 
 <h1 align="center">Long-term memory for local AI agents</h1>
 
-<p align="center"><a href="#quickstart">Quickstart</a> &nbsp;·&nbsp; <a href="#qa">Memory QA</a> &nbsp;·&nbsp; <a href="#benchmarks">Benchmarks</a> &nbsp;·&nbsp; <a href="ROADMAP.md">Roadmap</a> &nbsp;·&nbsp; <a href="https://gitcode.com/qq_37917228/memo-field/releases">Download RC</a></p>
+<p align="center"><a href="#quickstart">Quickstart</a> &nbsp;·&nbsp; <a href="#qa">Memory QA</a> &nbsp;·&nbsp; <a href="#benchmarks">Benchmarks</a> &nbsp;·&nbsp; <a href="ROADMAP.md">Roadmap</a> &nbsp;·&nbsp; <a href="https://gitcode.com/qq_37917228/memo-field/releases">Download v1.0</a></p>
 
 <p align="center">
   <code>Python 3.11+</code>　<code>SQLite + FTS5</code>　<code>CLI</code>　<code>MCP</code>
@@ -16,7 +16,11 @@
 
 ## What's new
 
-**[v1.0.0-rc.1 · Local memory release candidate](docs/rc100.md)** Explicit offline mode, whole-database snapshots and verified restore. The upgrade checks cover v0.14 and v0.35 fixtures and preserve the 16 MCP tool schemas from v0.35. All 24 controlled bilingual engineering tasks passed. Remote QA and RSI experiments are reported separately.
+**[v1.0.0 · Local memory service](docs/v100.md)** All 12 combinations of Windows, Linux and macOS with Python 3.11–3.14 passed. This release fixes version collisions on low-resolution clocks and includes offline mode, verified SQLite snapshots and 16 MCP tools.
+
+```bash
+python -m pip install ./memo_field-1.0.0-py3-none-any.whl
+```
 
 ```bash
 python -m memo_field --offline --db project.sqlite mcp
