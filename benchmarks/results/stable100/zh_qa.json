@@ -1,0 +1,842 @@
+[
+  {
+    "id": "0:0",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:1",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:2",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:3",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:4",
+    "classic": {
+      "raw": 0,
+      "refusal": false,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": false,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:5",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:6",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:7",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:8",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:9",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:10",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:11",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:12",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:13",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:14",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:15",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:16",
+    "classic": {
+      "raw": 0,
+      "refusal": false,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": false,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:17",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:18",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:19",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:20",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:21",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:22",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:23",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:24",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:25",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:26",
+    "classic": {
+      "raw": 0,
+      "refusal": false,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": false,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:27",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:28",
+    "classic": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": true,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:29",
+    "classic": {
+      "raw": 0,
+      "refusal": false,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": false,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:30",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:31",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:32",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:33",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:34",
+    "classic": {
+      "raw": 0,
+      "refusal": false,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": false,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:35",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:36",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:37",
+    "classic": {
+      "raw": 0,
+      "refusal": false,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 0,
+      "refusal": false,
+      "second": false,
+      "score": 0,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:38",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  },
+  {
+    "id": "0:39",
+    "classic": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    },
+    "graph": {
+      "raw": 1,
+      "refusal": false,
+      "second": false,
+      "score": 1,
+      "empty": false,
+      "retry": false,
+      "length": false
+    }
+  }
+]

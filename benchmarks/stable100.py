@@ -92,9 +92,10 @@ def conversations():
     )
 
 
-def retrieve(entry):
+def retrieve(entry, collect=False):
     name, i, docs, queries = entry
-    ids = {k for k, _, _, _ in docs}
+    dates = {k: day for k, _, day, _ in docs}
+    ids = set(dates)
     require(len(ids) == len(docs))
     field = Field(":memory:", "eval", name, offline=True)
     rows = []
@@ -116,13 +117,19 @@ def retrieve(entry):
             r = {"id": f"{i}:{j}", "cat": cat, "n": len(gold)}
             if not gold or not gold <= ids:
                 r["skip"] = "empty" if not gold else "unresolved"
-            else:
+            if collect or "skip" not in r:
+                if collect:
+                    r["question"] = q
                 words = terms(q, True)
                 if len(words) > 64:
                     q = " ".join(words[:64])
                     r["shortened"] = True
                 for mode in ("classic", "graph"):
                     result = field.recall(q, limit=10, mode=mode)["hits"]
+                    if collect:
+                        r[mode + "_ctx"] = [
+                            [dates[v["source"]], v["body"]] for v in result
+                        ]
                     sources = [v["source"] for v in result]
                     r[mode] = [len(gold.intersection(sources[:k])) for k in (5, 10)]
             rows.append(r)

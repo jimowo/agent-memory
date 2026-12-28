@@ -119,17 +119,40 @@ Prefix turns with `user: ` or `assistant: ` and set `reference_date` to the date
 
 ## v1.0.0 benchmarks
 
-Fresh indexes built with the release wheel and cached model responses. Only the first two rows measure QA accuracy.
+Fresh indexes built with the release wheel. The first two suites reuse historical responses. The last three pair Classic and Graph retrieval with the same Qwen reader.
 
 | Dataset | Metric | Baseline | Alternative |
 |---|---|---:|---:|
 | LongMemEval-S · 500 | Field.ask | Default 93.6% | Selective **97.0%** |
 | HotpotQA · 500 | Semantic accuracy, v0.26 reader | Atomic **92.2%** | Entity alias 92.0% |
-| LoCoMo · 1,533 | All evidence@10 | Classic 47.7% | Graph **66.4%** |
-| BEAM · 355 | All evidence@10 | Classic 31.8% | Graph **33.2%** |
-| Synthetic Chinese engineering · 40 | All evidence@10 | Classic 45.0% | Graph **47.5%** |
+| LoCoMo · 1,540 | QA accuracy | Classic 50.39% | Graph 67.27% |
+| BEAM 100K · 400 | QA accuracy | Classic 42.50% | Graph 42.75% |
+| Synthetic Chinese engineering · 40 | QA accuracy | Classic 45.00% | Graph 47.50% |
 
-At Top 5, Graph found all evidence for 17 fewer BEAM questions. [Protocol (Chinese)](docs/stable100.md) · [Results](benchmarks/results/stable100/) · [GitHub Release](https://github.com/jimowo/agent-memory/releases/tag/v1.0.0)
+### Does better retrieval improve answers?
+
+Fixed Top 10, reader and judge. Only questions with usable evidence labels are included. Arrows show Classic → Graph.
+
+| Dataset | All evidence@10 | QA on the same subset | Wins / losses |
+|---|---:|---:|---:|
+| LoCoMo · 1,533 | 47.75% → 66.41% | 50.36% → 67.32% | +301 / −41 |
+| BEAM · 355 | 31.83% → 33.24% | 41.13% → 41.69% | +24 / −22 |
+| Chinese · 40 | 45.00% → 47.50% | 45.00% → 47.50% | +1 / −0 |
+
+Graph alone retrieved all evidence on 297 LoCoMo questions. Of those, 217 changed from wrong to correct and 2 went the other way. BEAM and the Chinese suite each gained just one correct answer overall. Both modes scored 0/40 on BEAM event ordering. Empty outputs count as errors, including 15 Classic and 18 Graph answers on BEAM.
+
+**LoCoMo matched Token F1** · 1,533 questions. Token overlap is separate from QA accuracy. External scores use archived public answers with different readers and budgets.
+
+| System | Token F1 |
+|---|---:|
+| memo-field v1.0.0 Classic | 19.30% |
+| memo-field v1.0.0 Graph | 24.84% |
+| Memobase 0.0.37 | 52.71% |
+| Mem0 Platform | 46.43% |
+
+The [OmniMemEval snapshot](docs/comparison.md) reports BEAM fact coverage of 70.41% for Mem0, 70.22% for Hindsight and 68.70% for Zep. Partial credit makes these scores incomparable with our whole-answer accuracy.
+
+[Analysis and BEAM comparisons](docs/e2e100.md) · [Per-question results](benchmarks/results/stable100/) · [Release protocol](docs/stable100.md) · [GitHub Release](https://github.com/jimowo/agent-memory/releases/tag/v1.0.0)
 
 ## LongMemEval-S benchmarks
 

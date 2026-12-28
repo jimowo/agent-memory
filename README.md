@@ -119,17 +119,40 @@ finally:
 
 ## v1.0.0 正式版评测
 
-正式安装包从空库重建，模型请求复用缓存。前两行是问答准确率，后三行只统计检索。
+使用正式版安装包从空库重建。前两组复用历史模型缓存，后三组使用 Classic 和 Graph 检索后接入相同的 Qwen 阅读器。
 
 | 数据集 | 指标 | 对照 | 对比配置 |
 |---|---|---:|---:|
 | LongMemEval-S · 500 | Field.ask | 默认 93.6% | 增强 **97.0%** |
 | HotpotQA · 500 | 语义准确率，v0.26 阅读器 | Atomic **92.2%** | Entity alias 92.0% |
-| LoCoMo · 1,533 | 证据齐全率@10 | Classic 47.7% | Graph **66.4%** |
-| BEAM · 355 | 证据齐全率@10 | Classic 31.8% | Graph **33.2%** |
-| 中文工程合成集 · 40 | 证据齐全率@10 | Classic 45.0% | Graph **47.5%** |
+| LoCoMo · 1,540 | 整题准确率 | Classic 50.39% | Graph 67.27% |
+| BEAM 100K · 400 | 整题准确率 | Classic 42.50% | Graph 42.75% |
+| 中文工程合成集 · 40 | 整题准确率 | Classic 45.00% | Graph 47.50% |
 
-BEAM 在 Top 5 时 Graph 反而少找齐 17 题。 [评测协议](docs/stable100.md) · [逐题结果](benchmarks/results/stable100/) · [GitHub Release](https://github.com/jimowo/agent-memory/releases/tag/v1.0.0)
+### 找齐证据后，回答有改善吗？
+
+固定 Top 10、阅读模型和裁判。下表只统计有完整证据标注的题，箭头表示 Classic → Graph。
+
+| 数据集 | 证据齐全率 | 同一子集问答准确率 | 新增答对 / 新增失分 |
+|---|---:|---:|---:|
+| LoCoMo · 1,533 | 47.75% → 66.41% | 50.36% → 67.32% | +301 / −41 |
+| BEAM · 355 | 31.83% → 33.24% | 41.13% → 41.69% | +24 / −22 |
+| 中文工程 · 40 | 45.00% → 47.50% | 45.00% → 47.50% | +1 / −0 |
+
+LoCoMo 有 297 题只有 Graph 找齐证据，其中 217 题由错转对，2 题由对转错。BEAM 和中文集全量各净增 1 题。BEAM 事件排序两组均为 0/40，空输出均计错，BEAM 全量中 Classic 有 15 个空输出，Graph 有 18 个。
+
+**LoCoMo 同题 Token F1** · 1,533 题，词元重合度与整题正确率分开计算。外部成绩来自公开答案重评，阅读器与预算不同。
+
+| 系统 | Token F1 |
+|---|---:|
+| memo-field v1.0.0 Classic | 19.30% |
+| memo-field v1.0.0 Graph | 24.84% |
+| Memobase 0.0.37 | 52.71% |
+| Mem0 Platform | 46.43% |
+
+[OmniMemEval 已收录快照](docs/comparison.md) 中，Mem0、Hindsight、Zep 的 BEAM 事实点覆盖分别为 70.41%、70.22%、68.70%。该指标允许部分得分，不能与上表整题准确率直接排名。
+
+[完整分析、BEAM 与主流系统对照](docs/e2e100.md) · [逐题记录](benchmarks/results/stable100/) · [正式版评测](docs/stable100.md) · [GitHub Release](https://github.com/jimowo/agent-memory/releases/tag/v1.0.0)
 
 ## LongMemEval-S 跑分对比
 

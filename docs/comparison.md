@@ -1,6 +1,6 @@
 # memo-field 与主流记忆系统对比
 
-[正式版五组评测与逐题复算](stable100.md) · 以下保留历史版本的对照口径。
+[正式版三组问答与外部同题 F1](e2e100.md) · [正式版五组评测与逐题复算](stable100.md) · 以下保留历史版本的对照口径。
 
 2026-12-23 · [返回首页](../README.md) · [500 题空库回归](../benchmarks/results/v016/REPORT.md) · [逐题分歧与统计](../benchmarks/results/v016/systems.json)
 

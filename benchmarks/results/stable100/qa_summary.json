@@ -1,0 +1,334 @@
+{
+  "zh": {
+    "token_f1": {},
+    "all": {
+      "n": 40,
+      "classic": 18,
+      "graph": 19,
+      "gain": 1,
+      "loss": 0
+    },
+    "valid": {
+      "n": 40,
+      "classic": 18,
+      "graph": 19,
+      "gain": 1,
+      "loss": 0
+    },
+    "nonempty": {
+      "n": 40,
+      "classic": 18,
+      "graph": 19,
+      "gain": 1,
+      "loss": 0
+    },
+    "coverage": {
+      "00": {
+        "n": 21,
+        "classic": 0,
+        "graph": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "01": {
+        "n": 1,
+        "classic": 0,
+        "graph": 1,
+        "gain": 1,
+        "loss": 0
+      },
+      "10": {
+        "n": 0,
+        "classic": 0,
+        "graph": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "11": {
+        "n": 18,
+        "classic": 18,
+        "graph": 18,
+        "gain": 0,
+        "loss": 0
+      }
+    },
+    "category": {
+      "engineering": {
+        "n": 40,
+        "classic": 18,
+        "graph": 19,
+        "gain": 1,
+        "loss": 0
+      }
+    },
+    "outputs": {
+      "classic": {
+        "empty": 0,
+        "retry": 0,
+        "length": 0,
+        "raw": 18,
+        "refusal": 16,
+        "second": 0
+      },
+      "graph": {
+        "empty": 0,
+        "retry": 0,
+        "length": 0,
+        "raw": 20,
+        "refusal": 15,
+        "second": 0
+      }
+    }
+  },
+  "beam": {
+    "token_f1": {},
+    "all": {
+      "n": 400,
+      "classic": 170,
+      "graph": 171,
+      "gain": 25,
+      "loss": 24
+    },
+    "valid": {
+      "n": 355,
+      "classic": 146,
+      "graph": 148,
+      "gain": 24,
+      "loss": 22
+    },
+    "nonempty": {
+      "n": 371,
+      "classic": 168,
+      "graph": 171,
+      "gain": 25,
+      "loss": 22
+    },
+    "coverage": {
+      "00": {
+        "n": 222,
+        "classic": 65,
+        "graph": 62,
+        "gain": 12,
+        "loss": 15
+      },
+      "01": {
+        "n": 20,
+        "classic": 7,
+        "graph": 13,
+        "gain": 6,
+        "loss": 0
+      },
+      "10": {
+        "n": 15,
+        "classic": 12,
+        "graph": 8,
+        "gain": 0,
+        "loss": 4
+      },
+      "11": {
+        "n": 98,
+        "classic": 62,
+        "graph": 65,
+        "gain": 6,
+        "loss": 3
+      }
+    },
+    "category": {
+      "abstention": {
+        "n": 40,
+        "classic": 23,
+        "graph": 23,
+        "gain": 1,
+        "loss": 1
+      },
+      "contradiction_resolution": {
+        "n": 40,
+        "classic": 4,
+        "graph": 4,
+        "gain": 2,
+        "loss": 2
+      },
+      "event_ordering": {
+        "n": 40,
+        "classic": 0,
+        "graph": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "information_extraction": {
+        "n": 40,
+        "classic": 28,
+        "graph": 31,
+        "gain": 6,
+        "loss": 3
+      },
+      "instruction_following": {
+        "n": 40,
+        "classic": 21,
+        "graph": 19,
+        "gain": 3,
+        "loss": 5
+      },
+      "knowledge_update": {
+        "n": 40,
+        "classic": 20,
+        "graph": 21,
+        "gain": 2,
+        "loss": 1
+      },
+      "multi_session_reasoning": {
+        "n": 40,
+        "classic": 18,
+        "graph": 15,
+        "gain": 2,
+        "loss": 5
+      },
+      "preference_following": {
+        "n": 40,
+        "classic": 28,
+        "graph": 28,
+        "gain": 3,
+        "loss": 3
+      },
+      "summarization": {
+        "n": 40,
+        "classic": 2,
+        "graph": 3,
+        "gain": 2,
+        "loss": 1
+      },
+      "temporal_reasoning": {
+        "n": 40,
+        "classic": 26,
+        "graph": 27,
+        "gain": 4,
+        "loss": 3
+      }
+    },
+    "outputs": {
+      "classic": {
+        "empty": 15,
+        "retry": 229,
+        "length": 52,
+        "raw": 171,
+        "refusal": 21,
+        "second": 95
+      },
+      "graph": {
+        "empty": 18,
+        "retry": 240,
+        "length": 46,
+        "raw": 173,
+        "refusal": 26,
+        "second": 103
+      }
+    }
+  },
+  "locomo": {
+    "token_f1": {
+      "classic": 0.19300206402494816,
+      "graph": 0.2484088794701423,
+      "Memobase": 0.5270540777347258,
+      "Mem0-platform": 0.4642879318632034
+    },
+    "all": {
+      "n": 1540,
+      "classic": 776,
+      "graph": 1036,
+      "gain": 301,
+      "loss": 41
+    },
+    "valid": {
+      "n": 1533,
+      "classic": 772,
+      "graph": 1032,
+      "gain": 301,
+      "loss": 41
+    },
+    "nonempty": {
+      "n": 1537,
+      "classic": 776,
+      "graph": 1036,
+      "gain": 301,
+      "loss": 41
+    },
+    "coverage": {
+      "00": {
+        "n": 504,
+        "classic": 86,
+        "graph": 126,
+        "gain": 63,
+        "loss": 23
+      },
+      "01": {
+        "n": 297,
+        "classic": 43,
+        "graph": 258,
+        "gain": 217,
+        "loss": 2
+      },
+      "10": {
+        "n": 11,
+        "classic": 7,
+        "graph": 4,
+        "gain": 1,
+        "loss": 4
+      },
+      "11": {
+        "n": 721,
+        "classic": 636,
+        "graph": 644,
+        "gain": 20,
+        "loss": 12
+      }
+    },
+    "category": {
+      "1": {
+        "n": 282,
+        "classic": 62,
+        "graph": 101,
+        "gain": 54,
+        "loss": 15
+      },
+      "2": {
+        "n": 321,
+        "classic": 182,
+        "graph": 226,
+        "gain": 50,
+        "loss": 6
+      },
+      "3": {
+        "n": 96,
+        "classic": 33,
+        "graph": 39,
+        "gain": 11,
+        "loss": 5
+      },
+      "4": {
+        "n": 841,
+        "classic": 499,
+        "graph": 670,
+        "gain": 186,
+        "loss": 15
+      }
+    },
+    "outputs": {
+      "classic": {
+        "empty": 2,
+        "retry": 171,
+        "length": 12,
+        "raw": 794,
+        "refusal": 305,
+        "second": 20
+      },
+      "graph": {
+        "empty": 1,
+        "retry": 178,
+        "length": 16,
+        "raw": 1045,
+        "refusal": 130,
+        "second": 33
+      }
+    }
+  }
+}
