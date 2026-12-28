@@ -3,7 +3,7 @@ import json
 import re
 import sqlite3
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from uuid import uuid4
 from .retrieval import rewrite, fuse
 from .tracking import SCHEMA as TRACKING_SCHEMA
@@ -39,6 +39,7 @@ CREATE TABLE IF NOT EXISTS memories(
  status TEXT, base INTEGER, votes INTEGER DEFAULT 0);
 CREATE UNIQUE INDEX IF NOT EXISTS current_key ON memories(owner,space,name)
  WHERE status='active';
+CREATE INDEX IF NOT EXISTS version_clock ON memories(owner,space,start);
 CREATE INDEX IF NOT EXISTS history ON memories(owner,space,name,created);
 CREATE INDEX IF NOT EXISTS exact_body ON memories(owner,space,body,kind) WHERE name IS NULL;
 CREATE INDEX IF NOT EXISTS proposals ON memories(base,status);
@@ -101,6 +102,18 @@ class Field:
                         call TEXT, mid INTEGER, PRIMARY KEY(node,call,mid),
                         FOREIGN KEY(call,mid) REFERENCES hits(call,mid) ON DELETE CASCADE)""")
 
+    def _clock(self, *, advance=False):
+        """Sequence writes within this scope even on low-resolution system clocks."""
+        wall = timestamp()
+        last = self.db.execute(
+            "SELECT max(start) FROM memories WHERE owner=? AND space=?", self.scope
+        ).fetchone()[0]
+        if last is None or last < wall:
+            return wall
+        if not advance:
+            return last
+        return (datetime.fromisoformat(last) + timedelta(microseconds=1)).isoformat(timespec="microseconds")
+
     def rows(self, sql, *args):
         return [dict(r) for r in self.db.execute(sql, args)]
 
@@ -127,7 +140,7 @@ class Field:
             prepared = enrichment.prepare(text,prev,reference,enrich,terms,local_only=self.offline)
         with self.db as db:
             db.execute("BEGIN IMMEDIATE")
-            now = timestamp()
+            now = self._clock(advance=True)
             if enrich and self._previous(session,kind,key=key)[0]!=context:
                 raise ValueError("session changed during enrichment; retry")
             if key:
@@ -219,7 +232,7 @@ class Field:
             if m["status"] != "pending":
                 raise ValueError("not pending")
             if accept:
-                now = timestamp()
+                now = self._clock(advance=True)
                 self._retire(m["base"],now)
                 db.execute("UPDATE memories SET status='active',start=? WHERE id=?", (now,mid))
             else:
@@ -250,7 +263,7 @@ class Field:
         """Show source IDs in this event and related events from other sessions."""
         with self.db as db:
             db.execute("BEGIN")
-            corpus = activation.snapshot(self,timestamp(as_of or None),kind,bool(as_of))
+            corpus = activation.snapshot(self,timestamp(as_of) if as_of else self._clock(),kind,bool(as_of))
             if mid not in corpus.docs:
                 raise ValueError("unknown or invisible memory")
             return corpus.episodes(mid)
@@ -260,7 +273,7 @@ class Field:
         from .dependencies import resolve
         with self.db:
             self.db.execute("BEGIN")
-            return resolve(self,root,timestamp(as_of or None),budget)
+            return resolve(self,root,timestamp(as_of) if as_of else self._clock(),budget)
 
     def render_lock(self, root: str, budget: int = 128, as_of: str = ""):
         """Render sorted exact pins from recorded dependencies, rejecting unresolved packages."""
@@ -297,7 +310,7 @@ class Field:
         call = uuid4().hex
         with self.db as db:
             db.execute("BEGIN" if mode=="enriched" else "BEGIN IMMEDIATE")
-            now = timestamp()
+            now = self._clock()
             at = timestamp(as_of) if as_of else now
             if mode == "classic":
                 hits = self._rank("idx",tokens,at,kind,limit)
@@ -348,7 +361,7 @@ class Field:
         if self.offline:
             raise ValueError("offline mode: use recall instead of ask")
         from .qa import ask
-        at = timestamp(as_of) if as_of else timestamp()
+        at = timestamp(as_of) if as_of else self._clock()
         return ask(self, question, question_date or at[:10], at, kind, max_requests, debug, recover, fusion, diversify, events, facts, track)
 
     def ask_trace(self, call_id: str):

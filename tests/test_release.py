@@ -1,6 +1,7 @@
 import sqlite3
 import tempfile
 import unittest
+from datetime import UTC
 from pathlib import Path
 from unittest.mock import patch
 
@@ -97,3 +98,22 @@ class ReleaseTests(unittest.TestCase):
             self.assertEqual(f.recall("alpha", mode=mode)["hits"], [])
         self.assertEqual(len(other.recall("alpha")["hits"]), 1)
         self.assertFalse(f.rows("PRAGMA foreign_key_check"))
+
+    def test_low_resolution_clock(self):
+        f = self.connect(self.source)
+        g = self.connect(self.source)
+        from datetime import datetime
+
+        with patch("memo_field.field.datetime", wraps=datetime) as clock:
+            clock.now.return_value = datetime(2026, 1, 1, tzinfo=UTC)
+            first = f.remember("cache alpha", key="cache")
+            second = g.remember("cache beta", key="cache", replace=True)
+            pending = f.remember("cache gamma", key="cache")
+            third = g.resolve(pending["id"], True)
+            self.assertLess(first["start"], second["start"])
+            self.assertLess(second["start"], third["start"])
+            for r in (first, second, third):
+                self.assertEqual(
+                    f.recall("cache", as_of=r["start"])["hits"][0]["id"], r["id"]
+                )
+            self.assertEqual(f.recall("cache")["hits"][0]["id"], third["id"])

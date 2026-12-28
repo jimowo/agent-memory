@@ -141,7 +141,7 @@ def verify(installed):
             require([r["id"] for r in replies] == list(range(len(requests))))
             hello, tools, recall, ask, write, ping = [r["result"] for r in replies]
             require(
-                hello["serverInfo"]["version"] == "1.0.0rc1"
+                hello["serverInfo"]["version"] == "1.0.0"
                 and hello["protocolVersion"] == "2025-06-18"
             )
             require(

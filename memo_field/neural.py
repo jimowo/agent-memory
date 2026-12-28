@@ -172,12 +172,11 @@ class FieldIndex:
         self._check()
 
     def _visible(self):
-        from .field import timestamp
         from .qa import visible
 
         if self._field.scope != self._scope:
             raise ValueError("field scope changed")
-        return visible(self._field, self._at or timestamp(), self._kind)
+        return visible(self._field, self._at or self._field._clock(), self._kind)
 
     def _check(self):
         rows = self._visible()

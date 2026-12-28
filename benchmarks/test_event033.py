@@ -1,8 +1,10 @@
+import json
 import unittest
+from unittest.mock import patch
 
 from .audit033 import audit
 from .event033 import event_match
-from .run033 import isolated, parent
+from .run033 import OUT, isolated, parent
 
 
 class EventTests(unittest.TestCase):
@@ -28,7 +30,13 @@ class EventTests(unittest.TestCase):
 
     def test_cleanup(self):
         before = parent()
-        with self.assertRaises(ValueError), isolated() as (_, _, _, cases, _, tree):
+        # Cleanup exercises the real worktree, without requiring private BEAM data.
+        issues = json.loads((OUT / "full_lock.json").read_bytes())["issues"]
+        with (
+            patch("benchmarks.run033.review", return_value=issues),
+            self.assertRaises(ValueError),
+            isolated() as (_, _, _, cases, _, tree),
+        ):
             self.assertEqual(len(cases), 4)
             (tree / "benchmarks/run031.py").write_text(
                 "raise RuntimeError", encoding="utf8"
