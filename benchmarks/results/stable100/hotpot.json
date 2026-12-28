@@ -1,0 +1,13502 @@
+[
+  {
+    "id": "100",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "101",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "102",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "103",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 1
+    }
+  },
+  {
+    "id": "104",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "105",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "106",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "107",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 0
+    }
+  },
+  {
+    "id": "108",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "109",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "110",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "111",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "112",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "113",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "114",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "115",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "116",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "117",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "118",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "119",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "120",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "121",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "122",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "123",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "124",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "125",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "126",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "127",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "128",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "129",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "130",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "131",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "132",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "133",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "134",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "135",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "136",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "137",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "138",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "139",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "140",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "141",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "142",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "143",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "144",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "145",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "146",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "147",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "148",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "149",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 0,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 0,
+      "checked": 1
+    }
+  },
+  {
+    "id": "150",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "151",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "152",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "153",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "154",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "155",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "156",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "157",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "158",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "159",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "160",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "161",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "162",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "163",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "164",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "165",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "166",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "167",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "168",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "169",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "170",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "171",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "172",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "173",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "174",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "175",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "176",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "177",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "178",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      0
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "179",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "180",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "181",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "182",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "183",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "184",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "185",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "186",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "187",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "188",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "189",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "190",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "191",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "192",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 0
+    }
+  },
+  {
+    "id": "193",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "194",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "195",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "196",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "197",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "198",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "199",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "200",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "201",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "202",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "203",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "204",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      0
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "205",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "206",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "207",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "208",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "209",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "210",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "211",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "212",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "213",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "214",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "215",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "216",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "217",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "218",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "219",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "220",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "221",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 0
+    }
+  },
+  {
+    "id": "222",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "223",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "224",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "225",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "226",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      0
+    ],
+    "graph": [
+      0
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "227",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "228",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "229",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "230",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "231",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "232",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "233",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "234",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "235",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "236",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "237",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "238",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "239",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "240",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "241",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "242",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "243",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "244",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "245",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "246",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "247",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "248",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "249",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "250",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "251",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "252",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "253",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "254",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "255",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "256",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "257",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "258",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "259",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "260",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "261",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "262",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "263",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "264",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "265",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "266",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "267",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "268",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "269",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "270",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "271",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "272",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "273",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "274",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "275",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "276",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "277",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "278",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "279",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "280",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "281",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "282",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "283",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "284",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "285",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "286",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "287",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 0
+    }
+  },
+  {
+    "id": "288",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "289",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "290",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "291",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "292",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "293",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "294",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "295",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "296",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "297",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "298",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "299",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "300",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "301",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "302",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "303",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "304",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "305",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "306",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "307",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "308",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "309",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "310",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "311",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "312",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "313",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "314",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "315",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "316",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "317",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "318",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "319",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "320",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "321",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "322",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "323",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "324",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "325",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "326",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "327",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "328",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "329",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "330",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "331",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "332",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "333",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "334",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "335",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "336",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "337",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "338",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "339",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "340",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "341",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "342",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "343",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "344",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "345",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "346",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "347",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "348",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "349",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "350",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "351",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "352",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "353",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "354",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "355",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "356",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "357",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "358",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "359",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "360",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "361",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "362",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "363",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "364",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "365",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "366",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "367",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "368",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "369",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "370",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "371",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "372",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "373",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "374",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "375",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "376",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "377",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "378",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "379",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "380",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "381",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "382",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "383",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "384",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "385",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "386",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "387",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "388",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "389",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "390",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "391",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "392",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "393",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "394",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "395",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "396",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "397",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "398",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "399",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "400",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "401",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "402",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      0
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "403",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "404",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "405",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      0
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "406",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "407",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "408",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "409",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "410",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "411",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "412",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "413",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "414",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "415",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "416",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "417",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "418",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "419",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "420",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "421",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "422",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "423",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "424",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "425",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "426",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "427",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "428",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "429",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "430",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "431",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "432",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "433",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "434",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "435",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "436",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "437",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "438",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "439",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "440",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "441",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "442",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "443",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "444",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "445",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "446",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "447",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "448",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "449",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "450",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "451",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "452",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "453",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "454",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "455",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "456",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "457",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "458",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "459",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "460",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "461",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "462",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "463",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "464",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "465",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "466",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "467",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "468",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "469",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "470",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "471",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "472",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "473",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "474",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "475",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "476",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "477",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "478",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "479",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "480",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "481",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "482",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "483",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "484",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "485",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "486",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "487",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "488",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "489",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "490",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "491",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "492",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "493",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "494",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "495",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "496",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "497",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "498",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "499",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "500",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "501",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "502",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "503",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "504",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "505",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "506",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "507",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "508",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "509",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "510",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "511",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "512",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "513",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "514",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "515",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "516",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "517",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "518",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "519",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "520",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "521",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "522",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "523",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "524",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "525",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "526",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "527",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "528",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "529",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "530",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "531",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "532",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "533",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "534",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "535",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "536",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "537",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "538",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "539",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "540",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "541",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "542",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "543",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "544",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "545",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "546",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "547",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "548",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "549",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "550",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "551",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "552",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "553",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "554",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 1
+    }
+  },
+  {
+    "id": "555",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "556",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "557",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "558",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "559",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "560",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "561",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "562",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "563",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "564",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "565",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "566",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "567",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "568",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "569",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "570",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "571",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "572",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "573",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "574",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "575",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "576",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "577",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "578",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "579",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "580",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "581",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "582",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "583",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "584",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "585",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "586",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "587",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "588",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "589",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 0
+    }
+  },
+  {
+    "id": "590",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 0,
+      "checked": 1
+    }
+  },
+  {
+    "id": "591",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "592",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "593",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "594",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 0,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "595",
+    "cat": "comparison",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "596",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "597",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "598",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      2
+    ],
+    "graph": [
+      2
+    ],
+    "atomic": [
+      2
+    ],
+    "entity_alias": [
+      2
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  },
+  {
+    "id": "599",
+    "cat": "bridge",
+    "n": 2,
+    "classic": [
+      1
+    ],
+    "graph": [
+      1
+    ],
+    "atomic": [
+      1
+    ],
+    "entity_alias": [
+      1
+    ],
+    "atomic_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    },
+    "entity_alias_qa": {
+      "em": 1,
+      "semantic": 1,
+      "checked": 1
+    }
+  }
+]

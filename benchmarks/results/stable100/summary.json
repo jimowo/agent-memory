@@ -1,0 +1,628 @@
+{
+  "lme": {
+    "all": {
+      "n": 500,
+      "default": 468,
+      "selective": 485,
+      "mem0": 458,
+      "wins": 34,
+      "losses": 7,
+      "recovered": 17,
+      "regressed": 0
+    },
+    "absent": {
+      "n": 30,
+      "default": 29,
+      "selective": 29,
+      "mem0": 30,
+      "wins": 0,
+      "losses": 1,
+      "recovered": 0,
+      "regressed": 0
+    },
+    "knowledge-update": {
+      "n": 78,
+      "default": 74,
+      "selective": 76,
+      "mem0": 71,
+      "wins": 6,
+      "losses": 1,
+      "recovered": 2,
+      "regressed": 0
+    },
+    "multi-session": {
+      "n": 133,
+      "default": 118,
+      "selective": 124,
+      "mem0": 111,
+      "wins": 17,
+      "losses": 4,
+      "recovered": 6,
+      "regressed": 0
+    },
+    "single-session-assistant": {
+      "n": 56,
+      "default": 55,
+      "selective": 56,
+      "mem0": 53,
+      "wins": 3,
+      "losses": 0,
+      "recovered": 1,
+      "regressed": 0
+    },
+    "single-session-preference": {
+      "n": 30,
+      "default": 29,
+      "selective": 30,
+      "mem0": 30,
+      "wins": 0,
+      "losses": 0,
+      "recovered": 1,
+      "regressed": 0
+    },
+    "single-session-user": {
+      "n": 70,
+      "default": 65,
+      "selective": 69,
+      "mem0": 67,
+      "wins": 2,
+      "losses": 0,
+      "recovered": 4,
+      "regressed": 0
+    },
+    "temporal-reasoning": {
+      "n": 133,
+      "default": 127,
+      "selective": 130,
+      "mem0": 126,
+      "wins": 6,
+      "losses": 2,
+      "recovered": 3,
+      "regressed": 0
+    }
+  },
+  "hotpot_qa": {
+    "atomic": {
+      "em": 338,
+      "semantic": 461,
+      "checked": 461
+    },
+    "entity_alias": {
+      "em": 337,
+      "semantic": 460,
+      "checked": 460
+    }
+  },
+  "hotpot": {
+    "total": 500,
+    "valid": 500,
+    "shortened": 0,
+    "classic": {
+      "5": {
+        "any": 496,
+        "complete": 347,
+        "macro_recall": 0.843
+      }
+    },
+    "graph": {
+      "5": {
+        "any": 498,
+        "complete": 378,
+        "macro_recall": 0.876
+      }
+    },
+    "atomic": {
+      "5": {
+        "any": 500,
+        "complete": 466,
+        "macro_recall": 0.966
+      }
+    },
+    "entity_alias": {
+      "5": {
+        "any": 500,
+        "complete": 469,
+        "macro_recall": 0.969
+      }
+    }
+  },
+  "locomo": {
+    "total": 1540,
+    "valid": 1533,
+    "shortened": 0,
+    "classic": {
+      "5": {
+        "any": 774,
+        "complete": 639,
+        "macro_recall": 0.453544
+      },
+      "10": {
+        "any": 890,
+        "complete": 732,
+        "macro_recall": 0.522575
+      }
+    },
+    "graph": {
+      "5": {
+        "any": 1122,
+        "complete": 925,
+        "macro_recall": 0.660625
+      },
+      "10": {
+        "any": 1229,
+        "complete": 1018,
+        "macro_recall": 0.727824
+      }
+    }
+  },
+  "locomo_categories": {
+    "1": {
+      "total": 282,
+      "valid": 280,
+      "shortened": 0,
+      "classic": {
+        "5": {
+          "any": 92,
+          "complete": 12,
+          "macro_recall": 0.149612
+        },
+        "10": {
+          "any": 120,
+          "complete": 21,
+          "macro_recall": 0.217996
+        }
+      },
+      "graph": {
+        "5": {
+          "any": 172,
+          "complete": 37,
+          "macro_recall": 0.33844
+        },
+        "10": {
+          "any": 199,
+          "complete": 52,
+          "macro_recall": 0.42885
+        }
+      }
+    },
+    "2": {
+      "total": 321,
+      "valid": 320,
+      "shortened": 0,
+      "classic": {
+        "5": {
+          "any": 185,
+          "complete": 167,
+          "macro_recall": 0.54974
+        },
+        "10": {
+          "any": 209,
+          "complete": 187,
+          "macro_recall": 0.61901
+        }
+      },
+      "graph": {
+        "5": {
+          "any": 234,
+          "complete": 217,
+          "macro_recall": 0.705469
+        },
+        "10": {
+          "any": 252,
+          "complete": 232,
+          "macro_recall": 0.755469
+        }
+      }
+    },
+    "3": {
+      "total": 96,
+      "valid": 92,
+      "shortened": 0,
+      "classic": {
+        "5": {
+          "any": 25,
+          "complete": 11,
+          "macro_recall": 0.180893
+        },
+        "10": {
+          "any": 32,
+          "complete": 16,
+          "macro_recall": 0.251652
+        }
+      },
+      "graph": {
+        "5": {
+          "any": 39,
+          "complete": 19,
+          "macro_recall": 0.297741
+        },
+        "10": {
+          "any": 45,
+          "complete": 25,
+          "macro_recall": 0.356085
+        }
+      }
+    },
+    "4": {
+      "total": 841,
+      "valid": 841,
+      "shortened": 0,
+      "classic": {
+        "5": {
+          "any": 472,
+          "complete": 449,
+          "macro_recall": 0.547959
+        },
+        "10": {
+          "any": 529,
+          "complete": 508,
+          "macro_recall": 0.616924
+        }
+      },
+      "graph": {
+        "5": {
+          "any": 677,
+          "complete": 652,
+          "macro_recall": 0.790527
+        },
+        "10": {
+          "any": 733,
+          "complete": 709,
+          "macro_recall": 0.857511
+        }
+      }
+    }
+  },
+  "beam": {
+    "total": 400,
+    "valid": 355,
+    "shortened": 0,
+    "classic": {
+      "5": {
+        "any": 194,
+        "complete": 94,
+        "macro_recall": 0.378698
+      },
+      "10": {
+        "any": 217,
+        "complete": 113,
+        "macro_recall": 0.438645
+      }
+    },
+    "graph": {
+      "5": {
+        "any": 186,
+        "complete": 77,
+        "macro_recall": 0.33811
+      },
+      "10": {
+        "any": 221,
+        "complete": 118,
+        "macro_recall": 0.445342
+      }
+    }
+  },
+  "beam_categories": {
+    "contradiction_resolution": {
+      "total": 40,
+      "valid": 40,
+      "shortened": 0,
+      "classic": {
+        "5": {
+          "any": 39,
+          "complete": 15,
+          "macro_recall": 0.669167
+        },
+        "10": {
+          "any": 40,
+          "complete": 19,
+          "macro_recall": 0.731667
+        }
+      },
+      "graph": {
+        "5": {
+          "any": 39,
+          "complete": 13,
+          "macro_recall": 0.63375
+        },
+        "10": {
+          "any": 40,
+          "complete": 20,
+          "macro_recall": 0.74
+        }
+      }
+    },
+    "event_ordering": {
+      "total": 40,
+      "valid": 40,
+      "shortened": 0,
+      "classic": {
+        "5": {
+          "any": 7,
+          "complete": 0,
+          "macro_recall": 0.025347
+        },
+        "10": {
+          "any": 8,
+          "complete": 0,
+          "macro_recall": 0.039375
+        }
+      },
+      "graph": {
+        "5": {
+          "any": 7,
+          "complete": 0,
+          "macro_recall": 0.025308
+        },
+        "10": {
+          "any": 13,
+          "complete": 0,
+          "macro_recall": 0.063274
+        }
+      }
+    },
+    "information_extraction": {
+      "total": 40,
+      "valid": 40,
+      "shortened": 0,
+      "classic": {
+        "5": {
+          "any": 23,
+          "complete": 18,
+          "macro_recall": 0.5125
+        },
+        "10": {
+          "any": 26,
+          "complete": 19,
+          "macro_recall": 0.566667
+        }
+      },
+      "graph": {
+        "5": {
+          "any": 24,
+          "complete": 17,
+          "macro_recall": 0.504167
+        },
+        "10": {
+          "any": 26,
+          "complete": 22,
+          "macro_recall": 0.595833
+        }
+      }
+    },
+    "instruction_following": {
+      "total": 40,
+      "valid": 40,
+      "shortened": 0,
+      "classic": {
+        "5": {
+          "any": 3,
+          "complete": 1,
+          "macro_recall": 0.04375
+        },
+        "10": {
+          "any": 5,
+          "complete": 2,
+          "macro_recall": 0.075
+        }
+      },
+      "graph": {
+        "5": {
+          "any": 4,
+          "complete": 3,
+          "macro_recall": 0.08125
+        },
+        "10": {
+          "any": 7,
+          "complete": 6,
+          "macro_recall": 0.15625
+        }
+      }
+    },
+    "knowledge_update": {
+      "total": 40,
+      "valid": 40,
+      "shortened": 0,
+      "classic": {
+        "5": {
+          "any": 38,
+          "complete": 24,
+          "macro_recall": 0.766667
+        },
+        "10": {
+          "any": 39,
+          "complete": 27,
+          "macro_recall": 0.825
+        }
+      },
+      "graph": {
+        "5": {
+          "any": 34,
+          "complete": 18,
+          "macro_recall": 0.622917
+        },
+        "10": {
+          "any": 39,
+          "complete": 27,
+          "macro_recall": 0.8125
+        }
+      }
+    },
+    "multi_session_reasoning": {
+      "total": 40,
+      "valid": 40,
+      "shortened": 0,
+      "classic": {
+        "5": {
+          "any": 25,
+          "complete": 5,
+          "macro_recall": 0.301174
+        },
+        "10": {
+          "any": 31,
+          "complete": 6,
+          "macro_recall": 0.419558
+        }
+      },
+      "graph": {
+        "5": {
+          "any": 27,
+          "complete": 2,
+          "macro_recall": 0.264558
+        },
+        "10": {
+          "any": 31,
+          "complete": 5,
+          "macro_recall": 0.380442
+        }
+      }
+    },
+    "preference_following": {
+      "total": 40,
+      "valid": 39,
+      "shortened": 0,
+      "classic": {
+        "5": {
+          "any": 12,
+          "complete": 10,
+          "macro_recall": 0.282051
+        },
+        "10": {
+          "any": 14,
+          "complete": 12,
+          "macro_recall": 0.333333
+        }
+      },
+      "graph": {
+        "5": {
+          "any": 8,
+          "complete": 6,
+          "macro_recall": 0.179487
+        },
+        "10": {
+          "any": 14,
+          "complete": 13,
+          "macro_recall": 0.346154
+        }
+      }
+    },
+    "summarization": {
+      "total": 40,
+      "valid": 36,
+      "shortened": 0,
+      "classic": {
+        "5": {
+          "any": 10,
+          "complete": 0,
+          "macro_recall": 0.047047
+        },
+        "10": {
+          "any": 15,
+          "complete": 0,
+          "macro_recall": 0.081339
+        }
+      },
+      "graph": {
+        "5": {
+          "any": 8,
+          "complete": 0,
+          "macro_recall": 0.034757
+        },
+        "10": {
+          "any": 12,
+          "complete": 0,
+          "macro_recall": 0.07401
+        }
+      }
+    },
+    "temporal_reasoning": {
+      "total": 40,
+      "valid": 40,
+      "shortened": 0,
+      "classic": {
+        "5": {
+          "any": 37,
+          "complete": 21,
+          "macro_recall": 0.725
+        },
+        "10": {
+          "any": 39,
+          "complete": 28,
+          "macro_recall": 0.8375
+        }
+      },
+      "graph": {
+        "5": {
+          "any": 35,
+          "complete": 18,
+          "macro_recall": 0.6625
+        },
+        "10": {
+          "any": 39,
+          "complete": 25,
+          "macro_recall": 0.8
+        }
+      }
+    }
+  },
+  "zh": {
+    "total": 40,
+    "valid": 40,
+    "shortened": 0,
+    "classic": {
+      "5": {
+        "any": 16,
+        "complete": 11,
+        "macro_recall": 0.3375
+      },
+      "10": {
+        "any": 20,
+        "complete": 18,
+        "macro_recall": 0.475
+      }
+    },
+    "graph": {
+      "5": {
+        "any": 18,
+        "complete": 13,
+        "macro_recall": 0.3875
+      },
+      "10": {
+        "any": 21,
+        "complete": 19,
+        "macro_recall": 0.5
+      }
+    }
+  },
+  "zh_categories": {
+    "engineering": {
+      "total": 40,
+      "valid": 40,
+      "shortened": 0,
+      "classic": {
+        "5": {
+          "any": 16,
+          "complete": 11,
+          "macro_recall": 0.3375
+        },
+        "10": {
+          "any": 20,
+          "complete": 18,
+          "macro_recall": 0.475
+        }
+      },
+      "graph": {
+        "5": {
+          "any": 18,
+          "complete": 13,
+          "macro_recall": 0.3875
+        },
+        "10": {
+          "any": 21,
+          "complete": 19,
+          "macro_recall": 0.5
+        }
+      }
+    }
+  }
+}

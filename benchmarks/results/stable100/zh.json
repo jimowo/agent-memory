@@ -1,0 +1,522 @@
+[
+  {
+    "id": "0:0",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      1,
+      1
+    ],
+    "graph": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "0:1",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      1
+    ],
+    "graph": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "0:2",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      1
+    ],
+    "graph": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "0:3",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:4",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:5",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:6",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:7",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      1,
+      1
+    ],
+    "graph": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "0:8",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:9",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:10",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:11",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:12",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      1,
+      1
+    ],
+    "graph": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "0:13",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      1,
+      1
+    ],
+    "graph": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "0:14",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      1,
+      1
+    ],
+    "graph": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "0:15",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:16",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:17",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:18",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:19",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      1
+    ],
+    "graph": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "0:20",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:21",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      1
+    ],
+    "graph": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "0:22",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "0:23",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:24",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      1,
+      1
+    ],
+    "graph": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "0:25",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:26",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:27",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:28",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:29",
+    "cat": "engineering",
+    "n": 1,
+    "classic": [
+      0,
+      0
+    ],
+    "graph": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "0:30",
+    "cat": "engineering",
+    "n": 2,
+    "classic": [
+      2,
+      2
+    ],
+    "graph": [
+      2,
+      2
+    ]
+  },
+  {
+    "id": "0:31",
+    "cat": "engineering",
+    "n": 2,
+    "classic": [
+      1,
+      2
+    ],
+    "graph": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "0:32",
+    "cat": "engineering",
+    "n": 2,
+    "classic": [
+      1,
+      2
+    ],
+    "graph": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "0:33",
+    "cat": "engineering",
+    "n": 2,
+    "classic": [
+      1,
+      2
+    ],
+    "graph": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "0:34",
+    "cat": "engineering",
+    "n": 2,
+    "classic": [
+      1,
+      1
+    ],
+    "graph": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "0:35",
+    "cat": "engineering",
+    "n": 2,
+    "classic": [
+      2,
+      2
+    ],
+    "graph": [
+      2,
+      2
+    ]
+  },
+  {
+    "id": "0:36",
+    "cat": "engineering",
+    "n": 2,
+    "classic": [
+      2,
+      2
+    ],
+    "graph": [
+      2,
+      2
+    ]
+  },
+  {
+    "id": "0:37",
+    "cat": "engineering",
+    "n": 2,
+    "classic": [
+      1,
+      1
+    ],
+    "graph": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "0:38",
+    "cat": "engineering",
+    "n": 2,
+    "classic": [
+      2,
+      2
+    ],
+    "graph": [
+      2,
+      2
+    ]
+  },
+  {
+    "id": "0:39",
+    "cat": "engineering",
+    "n": 2,
+    "classic": [
+      2,
+      2
+    ],
+    "graph": [
+      2,
+      2
+    ]
+  }
+]

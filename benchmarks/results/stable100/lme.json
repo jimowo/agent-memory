@@ -1,0 +1,9002 @@
+[
+  {
+    "id": "001be529",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "00ca467f",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0100672e",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "01493427",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "031748ae",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "031748ae_abs",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "06878be2",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "06db6396",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "06f04340",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "07741c44",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "07741c45",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "078150f1",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "07b6f563",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0862e8bf",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0862e8bf_abs",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "08e075c7",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "08f4fc43",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0977f2af",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "099778bb",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "09ba9854",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "09ba9854_abs",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "09d032c9",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0a34ad58",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0a995998",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "0bb5a684",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0bc8ad92",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0bc8ad93",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0db4c65d",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0ddfec37",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "0ddfec37_abs",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "0e4e4c46",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0e5e2d1a",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0ea62687",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0edc2aef",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0f05491a",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "10d9b85a",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "10e09553",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "118b2229",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1192316e",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "129d1232",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1568498a",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "15745da0",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "15745da0_abs",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "157a136e",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "16c90bf4",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "184da446",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "18bc8abd",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "18dcd5a5",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1903aded",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "195a1a1b",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "19b5f2b3",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "19b5f2b3_abs",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "1a1907b4",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1a8a66a6",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1b9b7252",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1c0ddc50",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1c549ce4",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1cea1afa",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1d4da289",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1d4e3b97",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1da05512",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1de5cff2",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1e043500",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1f2b8d4f",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1faac195",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2133c1b5",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2133c1b5_abs",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "21436231",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "21d02d0d",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "22d2cb42",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2311e44b",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2311e44b_abs",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "2318644b",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "25e5aa4f",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2698e78f",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2698e78f_abs",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "26bdc477",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "27016adc",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2788b940",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "28bcfaac",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "28dc39ac",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "29f2956b",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "29f2956b_abs",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "2a1811e2",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2b8f3739",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2bf43736",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2c63a862",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2ce6a0f2",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2e6d26dc",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2ebe6c90",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2ebe6c92",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "311778f1",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "32260d93",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3249768e",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "352ab8bd",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "35a27287",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "36580ce8",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "36b9f61e",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "370a8ff4",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "37d43f65",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "37f165cf",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": true,
+    "mem0": 0
+  },
+  {
+    "id": "38146c39",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3a704032",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3b6f954b",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3ba21379",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3c1045c8",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3d86fd0a",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3e321797",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3f1e9474",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3fdac837",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3fe836c9",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4100d0a0",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "41275add",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "41698283",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "42ec0761",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4388e9dd",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "45dc21b6",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "46a3abf7",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "488d3006",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4adc0475",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4b24c848",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4baee567",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4bc144e2",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4c36ccef",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4d6b87c8",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4dfccbf7",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4dfccbf8",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4f54b7c9",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4fd1909e",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5025383b",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "505af2f5",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "50635ada",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "51a45a95",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": true,
+    "mem0": 0
+  },
+  {
+    "id": "51b23612",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "51c32626",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "54026fce",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "545bd2b5",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "55241a1f",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "561fabcd",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "577d4d32",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "57f827a0",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5809eb10",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5831f84d",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "58470ed2",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "58bf7951",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "58ef2f1c",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "59524333",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5a4f22c0",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5a7937c8",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5c40ec5b",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5d3d2817",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5e1b23de",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "60036106",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "60159905",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "603deb26",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "60472f9c",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6071bd76",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "60bf93ed",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "60bf93ed_abs",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "60d45044",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "618f13b2",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "61f8c8f8",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6222b6eb",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6456829e",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6456829e_abs",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "65240037",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6613b389",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "66f24dbb",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "67e0d0f2",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "681a1674",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "69fee5aa",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6a1eabeb",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6a27ffc2",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6ade9755",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6ae235be",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6aeb4375",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6aeb4375_abs",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "6b168ec8",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6b7dfb22",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6c49646a",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6cb6f249",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6d550036",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6e984301",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "6e984302",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "6f9b354f",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7024f17c",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": true,
+    "mem0": 0
+  },
+  {
+    "id": "70b3e69b",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "71017276",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "71017277",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "71315a70",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7161e7e2",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "71a3fd6b",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "720133ac",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "726462e0",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "72e3ee87",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "73d42213",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7401057b",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7405e8b1",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "7527f7e2",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "75499fd8",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "75832dbd",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "75f70248",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "76d63226",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "778164c6",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "77eafa52",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7a87bd0c",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7a8d0b71",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7e00a6cb",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7e974930",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8077ef71",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "80ec1f4f",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "80ec1f4f_abs",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "81507db6",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "830ce83f",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "8464fc84",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "852ce960",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "853b0a1d",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8550ddae",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": true,
+    "mem0": 0
+  },
+  {
+    "id": "85fa3a3f",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "86b68151",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "86f00804",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8752c811",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "87f22b4a",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "88432d0a",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "88432d0a_abs",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "89527b6b",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "8979f9ec",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "89941a93",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "89941a94",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8a137a7f",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8a2466db",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8aef76bc",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8b9d4367",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8c18457d",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "8cf4d046",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8cf51dda",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8e91e7d9",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8e9d538c",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8ebdbe50",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8fb83627",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "91b15a6e",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "92a0aa75",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "945e3d21",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "94f70d80",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "95228167",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "95bcc1c8",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "982b5123",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "982b5123_abs",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "993da5e2",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "9a707b81",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "9a707b82",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "9aaed6a3",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": true,
+    "mem0": 0
+  },
+  {
+    "id": "9bbe84a2",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "9d25d4e0",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "9ea5eabc",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "9ee3ecd6",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "a06e4cfe",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a08a253f",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a11281a2",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "a1cc6108",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a1eacc2a",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a2f3aa27",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a3045048",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a3332713",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a346bb18",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a3838d2b",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a40e080f",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a4996e51",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a82c026e",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a89d7624",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a96c20ee",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "a96c20ee_abs",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 0,
+    "absent": true,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a9f6b44c",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "aae3761f",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ac031881",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ad7109d1",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "af082822",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "af8d2e46",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "afdc33df",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "affe2881",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b01defab",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b0479f84",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b29f3365",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b320f3f8",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b3c15d39",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b46e15ed",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b46e15ee",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b5ef892d",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b6019101",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b6025781",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b759caee",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b86304ba",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b9cfe692",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ba358f49",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ba358f49_abs",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "ba61f0b9",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "bb7c3b45",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "bbf86515",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "bc149d6b",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "bc8a6e93",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "bc8a6e93_abs",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "bcbe585f",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "bf659f65",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "c14c00dd",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c18a7dc8",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "c19f7a0b",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c2ac3c61",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c4a1ceb8",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c4ea545c",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c4f10528",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c5e8278d",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c6853660",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c7cf7dfd",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c7dc5443",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c8090214",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c8090214_abs",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "c8c3f81d",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c8f1aeed",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c960da58",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c9f37c46",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "caf03d32",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "caf9ead2",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "cc06de0d",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "cc539528",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "cc5ded98",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "cc6d1ec1",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ccb36322",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ce6d2d27",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ceb54acb",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "cf22b7bf",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d01c6aa8",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d23cf73b",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "d24813b1",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d3ab962e",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d52b4f67",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d596882b",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d6062bb9",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d6233ab6",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d682f1a2",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d7c942c3",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d851d5ba",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "d905b33f",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "dad224aa",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "db467c8c",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "dc439ea3",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "dccbc061",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "dcfa8644",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "dd2973ad",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": true,
+    "mem0": 0
+  },
+  {
+    "id": "dfde3500",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e01b8e2f",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e25c3b8d",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e3038f8c",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e3fc4d6e",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e47becba",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e48988bc",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e493bb7c",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e4e14d04",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e56a43b9",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e5ba910e_abs",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "e6041065",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e61a7584",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e66b632c",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e831120c",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e8a79c70",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e9327a54",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e982271f",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "eac54adc",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "eac54add",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "eaca4986",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "eace081b",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ec81a493",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "ed4ddc30",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "edced276",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "edced276_abs",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "eeda8a6d",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "eeda8a6d_abs",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "ef66a6e5",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ef9cf60a",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "efc3f7c2",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "f0853d11",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "f0e564bc",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "f35224e0",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "f4f1d8a4",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "f4f1d8a4_abs",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "f523d9fe",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "f685340e",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "f685340e_abs",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "f8c5f88b",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "f9e8c073",
+    "cat": "knowledge-update",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "faba32e5",
+    "cat": "single-session-user",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "fca70973",
+    "cat": "single-session-preference",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "fca762bc",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "fea54f57",
+    "cat": "single-session-assistant",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_0a05b494",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_0b2f1d21",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_15e38248",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_18c2b244",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_1916e0ea",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_194be4b3",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_1a1dc16d",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_1d4ab0c9",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_1d80365e",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_1e4a8aeb",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_1e4a8aec",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_213fd887",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_21adecb5",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2312f94c",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2487a7cb",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2655b836",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2ba83207",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2c50253f",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2d58bcd6",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2f56ae70",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "gpt4_2f584639",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2f8be40d",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "gpt4_2f91af09",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "gpt4_31ff4165",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_372c3eed",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_372c3eed_abs",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_385a5000",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_45189cb4",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_468eb063",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_468eb064",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_483dd43c",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_4929293a",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_4929293b",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_4cd9eba1",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_4edbafa2",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_4ef30696",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_4fc4f797",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_5438fa52",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_5501fe77",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_59149c77",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_59149c78",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_59c863d7",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_5dcc0aab",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_61e13b3c",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_65aabe59",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_68e94287",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_68e94288",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_6dc9b45b",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_6ed717ea",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_70e84552",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_70e84552_abs",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_731e37d7",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_74aed68e",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_76048e76",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_78cf46a3",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_7a0daae1",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_7abb270c",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_7bc6cf22",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_7ca326fa",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_7ddcf75f",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_7de946e7",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_7f6b06db",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "gpt4_7fce9456",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "gpt4_8279ba02",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_8279ba03",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_85da3956",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_88806d6e",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_8c8961ae",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_8e165409",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_93159ced",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_93159ced_abs",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_93f6379c",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_98f46fc6",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_9a159967",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_a1b77f9c",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_a2d1d1f6",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_a56e767c",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_ab202e7f",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "gpt4_af6db32f",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_b0863698",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_b4a80587",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_b5700ca0",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_b5700ca9",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_c27434e8",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_c27434e8_abs",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_cd90e484",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_d12ceb0e",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_d31cdae3",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_d6585ce8",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_d6585ce9",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_d84a3211",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_d9af6064",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_e05b82a6",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_e061b84f",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_e061b84g",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_e072b769",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_e414231e",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_e414231f",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "gpt4_ec93e27f",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_f2262a51",
+    "cat": "multi-session",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_f420262c",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_f420262d",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_f49edff3",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_fa19884c",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_fa19884d",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 0,
+    "absent": false,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_fe651585",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_fe651585_abs",
+    "cat": "temporal-reasoning",
+    "mode": "default",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "001be529",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "00ca467f",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0100672e",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "01493427",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "031748ae",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "031748ae_abs",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "06878be2",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "06db6396",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "06f04340",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "07741c44",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "07741c45",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "078150f1",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "07b6f563",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0862e8bf",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0862e8bf_abs",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "08e075c7",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "08f4fc43",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0977f2af",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "099778bb",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "09ba9854",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "09ba9854_abs",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "09d032c9",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0a34ad58",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0a995998",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "0bb5a684",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0bc8ad92",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0bc8ad93",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0db4c65d",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0ddfec37",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "0ddfec37_abs",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "0e4e4c46",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0e5e2d1a",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0ea62687",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0edc2aef",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "0f05491a",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "10d9b85a",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "10e09553",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "118b2229",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1192316e",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "129d1232",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1568498a",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "15745da0",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "15745da0_abs",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "157a136e",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "16c90bf4",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "184da446",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "18bc8abd",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "18dcd5a5",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1903aded",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "195a1a1b",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "19b5f2b3",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "19b5f2b3_abs",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "1a1907b4",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1a8a66a6",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1b9b7252",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1c0ddc50",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1c549ce4",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1cea1afa",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1d4da289",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1d4e3b97",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1da05512",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1de5cff2",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1e043500",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1f2b8d4f",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "1faac195",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2133c1b5",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2133c1b5_abs",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "21436231",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "21d02d0d",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "22d2cb42",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2311e44b",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2311e44b_abs",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "2318644b",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "25e5aa4f",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2698e78f",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2698e78f_abs",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "26bdc477",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "27016adc",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2788b940",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "28bcfaac",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "28dc39ac",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "29f2956b",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "29f2956b_abs",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "2a1811e2",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2b8f3739",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2bf43736",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2c63a862",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2ce6a0f2",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2e6d26dc",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2ebe6c90",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "2ebe6c92",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "311778f1",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "32260d93",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3249768e",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "352ab8bd",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "35a27287",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "36580ce8",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "36b9f61e",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "370a8ff4",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "37d43f65",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "37f165cf",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 0,
+    "absent": false,
+    "refused": true,
+    "mem0": 0
+  },
+  {
+    "id": "38146c39",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3a704032",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3b6f954b",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3ba21379",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3c1045c8",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3d86fd0a",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3e321797",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3f1e9474",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3fdac837",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "3fe836c9",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4100d0a0",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "41275add",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "41698283",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "42ec0761",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4388e9dd",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "45dc21b6",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "46a3abf7",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "488d3006",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4adc0475",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4b24c848",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4baee567",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4bc144e2",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4c36ccef",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4d6b87c8",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4dfccbf7",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4dfccbf8",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4f54b7c9",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "4fd1909e",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5025383b",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "505af2f5",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "50635ada",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "51a45a95",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "51b23612",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "51c32626",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "54026fce",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "545bd2b5",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "55241a1f",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "561fabcd",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "577d4d32",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "57f827a0",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5809eb10",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5831f84d",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "58470ed2",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "58bf7951",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "58ef2f1c",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "59524333",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5a4f22c0",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5a7937c8",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5c40ec5b",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5d3d2817",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "5e1b23de",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "60036106",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "60159905",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "603deb26",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "60472f9c",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6071bd76",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "60bf93ed",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "60bf93ed_abs",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "60d45044",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "618f13b2",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "61f8c8f8",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6222b6eb",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6456829e",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6456829e_abs",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "65240037",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6613b389",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "66f24dbb",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "67e0d0f2",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "681a1674",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "69fee5aa",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6a1eabeb",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6a27ffc2",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6ade9755",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6ae235be",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6aeb4375",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6aeb4375_abs",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "6b168ec8",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6b7dfb22",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6c49646a",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6cb6f249",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6d550036",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "6e984301",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "6e984302",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "6f9b354f",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7024f17c",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 0,
+    "absent": false,
+    "refused": true,
+    "mem0": 0
+  },
+  {
+    "id": "70b3e69b",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "71017276",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "71017277",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 0,
+    "absent": false,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "71315a70",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7161e7e2",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "71a3fd6b",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "720133ac",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "726462e0",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "72e3ee87",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "73d42213",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7401057b",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7405e8b1",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "7527f7e2",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "75499fd8",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "75832dbd",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "75f70248",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "76d63226",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "778164c6",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "77eafa52",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7a87bd0c",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7a8d0b71",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7e00a6cb",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "7e974930",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8077ef71",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "80ec1f4f",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "80ec1f4f_abs",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "81507db6",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "830ce83f",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "8464fc84",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "852ce960",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "853b0a1d",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8550ddae",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "85fa3a3f",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "86b68151",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "86f00804",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8752c811",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "87f22b4a",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "88432d0a",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "88432d0a_abs",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "89527b6b",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "8979f9ec",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "89941a93",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "89941a94",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8a137a7f",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8a2466db",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8aef76bc",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8b9d4367",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8c18457d",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "8cf4d046",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8cf51dda",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8e91e7d9",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8e9d538c",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8ebdbe50",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "8fb83627",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "91b15a6e",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "92a0aa75",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "945e3d21",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "94f70d80",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "95228167",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "95bcc1c8",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "982b5123",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "982b5123_abs",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "993da5e2",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "9a707b81",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "9a707b82",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "9aaed6a3",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "9bbe84a2",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "9d25d4e0",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "9ea5eabc",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "9ee3ecd6",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "a06e4cfe",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a08a253f",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a11281a2",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "a1cc6108",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a1eacc2a",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a2f3aa27",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a3045048",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a3332713",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a346bb18",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a3838d2b",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a40e080f",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a4996e51",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a82c026e",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a89d7624",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a96c20ee",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "a96c20ee_abs",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 0,
+    "absent": true,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "a9f6b44c",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "aae3761f",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ac031881",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ad7109d1",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "af082822",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "af8d2e46",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "afdc33df",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "affe2881",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b01defab",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b0479f84",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b29f3365",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b320f3f8",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b3c15d39",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b46e15ed",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b46e15ee",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b5ef892d",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b6019101",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b6025781",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b759caee",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b86304ba",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "b9cfe692",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ba358f49",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ba358f49_abs",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "ba61f0b9",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "bb7c3b45",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "bbf86515",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "bc149d6b",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "bc8a6e93",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "bc8a6e93_abs",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "bcbe585f",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "bf659f65",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "c14c00dd",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c18a7dc8",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c19f7a0b",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c2ac3c61",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c4a1ceb8",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c4ea545c",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c4f10528",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c5e8278d",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c6853660",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c7cf7dfd",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c7dc5443",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c8090214",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c8090214_abs",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "c8c3f81d",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c8f1aeed",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c960da58",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "c9f37c46",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "caf03d32",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "caf9ead2",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "cc06de0d",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "cc539528",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "cc5ded98",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "cc6d1ec1",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ccb36322",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ce6d2d27",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ceb54acb",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "cf22b7bf",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d01c6aa8",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d23cf73b",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "d24813b1",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d3ab962e",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d52b4f67",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d596882b",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d6062bb9",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d6233ab6",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d682f1a2",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d7c942c3",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "d851d5ba",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "d905b33f",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "dad224aa",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "db467c8c",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "dc439ea3",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "dccbc061",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "dcfa8644",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "dd2973ad",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "dfde3500",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e01b8e2f",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e25c3b8d",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e3038f8c",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e3fc4d6e",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e47becba",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e48988bc",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e493bb7c",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e4e14d04",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e56a43b9",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e5ba910e_abs",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "e6041065",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e61a7584",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e66b632c",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e831120c",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e8a79c70",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e9327a54",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "e982271f",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "eac54adc",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "eac54add",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "eaca4986",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "eace081b",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ec81a493",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ed4ddc30",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "edced276",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "edced276_abs",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "eeda8a6d",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "eeda8a6d_abs",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "ef66a6e5",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "ef9cf60a",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "efc3f7c2",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "f0853d11",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "f0e564bc",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "f35224e0",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "f4f1d8a4",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "f4f1d8a4_abs",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "f523d9fe",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "f685340e",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "f685340e_abs",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "f8c5f88b",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "f9e8c073",
+    "cat": "knowledge-update",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "faba32e5",
+    "cat": "single-session-user",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "fca70973",
+    "cat": "single-session-preference",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "fca762bc",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "fea54f57",
+    "cat": "single-session-assistant",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_0a05b494",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_0b2f1d21",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_15e38248",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_18c2b244",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_1916e0ea",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_194be4b3",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_1a1dc16d",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_1d4ab0c9",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_1d80365e",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_1e4a8aeb",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_1e4a8aec",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_213fd887",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_21adecb5",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2312f94c",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2487a7cb",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2655b836",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2ba83207",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2c50253f",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2d58bcd6",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2f56ae70",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "gpt4_2f584639",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_2f8be40d",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "gpt4_2f91af09",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "gpt4_31ff4165",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_372c3eed",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_372c3eed_abs",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_385a5000",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_45189cb4",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_468eb063",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_468eb064",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_483dd43c",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_4929293a",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_4929293b",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_4cd9eba1",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_4edbafa2",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_4ef30696",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_4fc4f797",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_5438fa52",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_5501fe77",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_59149c77",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_59149c78",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_59c863d7",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_5dcc0aab",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_61e13b3c",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_65aabe59",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_68e94287",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_68e94288",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_6dc9b45b",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_6ed717ea",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_70e84552",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_70e84552_abs",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_731e37d7",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_74aed68e",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_76048e76",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_78cf46a3",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_7a0daae1",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_7abb270c",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_7bc6cf22",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_7ca326fa",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_7ddcf75f",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_7de946e7",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_7f6b06db",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "gpt4_7fce9456",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "gpt4_8279ba02",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_8279ba03",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_85da3956",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_88806d6e",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_8c8961ae",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_8e165409",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_93159ced",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_93159ced_abs",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_93f6379c",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_98f46fc6",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_9a159967",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_a1b77f9c",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_a2d1d1f6",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_a56e767c",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_ab202e7f",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 0,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "gpt4_af6db32f",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_b0863698",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_b4a80587",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_b5700ca0",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_b5700ca9",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_c27434e8",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_c27434e8_abs",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_cd90e484",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_d12ceb0e",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_d31cdae3",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_d6585ce8",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_d6585ce9",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_d84a3211",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_d9af6064",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_e05b82a6",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_e061b84f",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_e061b84g",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_e072b769",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_e414231e",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_e414231f",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 0
+  },
+  {
+    "id": "gpt4_ec93e27f",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_f2262a51",
+    "cat": "multi-session",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_f420262c",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_f420262d",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_f49edff3",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_fa19884c",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_fa19884d",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_fe651585",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": false,
+    "refused": false,
+    "mem0": 1
+  },
+  {
+    "id": "gpt4_fe651585_abs",
+    "cat": "temporal-reasoning",
+    "mode": "selective",
+    "score": 1,
+    "absent": true,
+    "refused": true,
+    "mem0": 1
+  }
+]

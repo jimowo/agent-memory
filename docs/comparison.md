@@ -1,5 +1,7 @@
 # memo-field 与主流记忆系统对比
 
+[正式版五组评测与逐题复算](stable100.md) · 以下保留历史版本的对照口径。
+
 2026-12-23 · [返回首页](../README.md) · [500 题空库回归](../benchmarks/results/v016/REPORT.md) · [逐题分歧与统计](../benchmarks/results/v016/systems.json)
 
 **最强的同口径证据来自 Mem0 OSS。** 在相同 500 题和项目裁判下，memo-field 比 Mem0 GPT-5 抽取版多答对 10 题。差距主要在跨会话。对方在无答案题多通过 1 题。另有 14 道题被 Mem0 和 Loom 的各自裁判判对、memo-field 判错，适合优先复核。

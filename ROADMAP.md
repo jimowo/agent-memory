@@ -250,7 +250,11 @@ v0.18–v0.35 保留各版立项时的目标，实测结论见对应 RC 报告�
 
 ### 每版 RC 发布规则
 
-从 v0.18 起，每个版本都发布 GitCode 预发行版和可安装的 wheel。`main` 保持最新代码，以不可移动的 `vX.Y.Z-rc.N` 标签固定候选，修订递增 N。发布记录列出基线、候选参数、逐题得失、未过门槛的指标和复现命令。实验开关随 RC 提供，达到验收条件后再考虑调整默认值。
+从 v0.18 起，每个版本都发布预发行版和可安装的 wheel。自 v1.0.0 起，正式版与后续 RC 在 GitCode 和 GitHub 同步发布 main、附注标签、Release 和同一份 wheel。GitHub 默认分支保留 master。
+
+在仓库根目录配置 origin（GitCode）与 github（GitHub），登录 gitcode 和 gh。创建本地附注标签并从该标签干净构建后运行 `python tools/release.py TAG --publish --title TITLE --notes NOTES_FILE --wheel WHEEL_FILE`。两站依次发布，中断后核对冲突再用原参数重试，禁止覆盖已有资产。运行 `python tools/release.py v1.0.0` 可只读核验。
+
+`main` 保持最新代码，以不可移动的 `vX.Y.Z-rc.N` 标签固定候选，修订递增 N。发布记录列出基线、候选参数、逐题得失、未过门槛的指标和复现命令。实验开关随 RC 提供，达到验收条件后再考虑调整默认值。
 
 ### v0.18 原定优先实验
 

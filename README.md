@@ -117,17 +117,32 @@ finally:
 
 <a id="benchmarks"></a>
 
+## v1.0.0 正式版评测
+
+正式安装包从空库重建，模型请求复用缓存。前两行是问答准确率，后三行只统计检索。
+
+| 数据集 | 指标 | 对照 | 对比配置 |
+|---|---|---:|---:|
+| LongMemEval-S · 500 | Field.ask | 默认 93.6% | 增强 **97.0%** |
+| HotpotQA · 500 | 语义准确率，v0.26 阅读器 | Atomic **92.2%** | Entity alias 92.0% |
+| LoCoMo · 1,533 | 证据齐全率@10 | Classic 47.7% | Graph **66.4%** |
+| BEAM · 355 | 证据齐全率@10 | Classic 31.8% | Graph **33.2%** |
+| 中文工程合成集 · 40 | 证据齐全率@10 | Classic 45.0% | Graph **47.5%** |
+
+BEAM 在 Top 5 时 Graph 反而少找齐 17 题。 [评测协议](docs/stable100.md) · [逐题结果](benchmarks/results/stable100/) · [GitHub Release](https://github.com/jimowo/agent-memory/releases/tag/v1.0.0)
+
 ## LongMemEval-S 跑分对比
 
 各系统采用不同的阅读模型、裁判与调用预算。下表汇总仓库已收录的结果，仅供参考。[评测口径](docs/comparison.md) · [复算脚本](benchmarks/compare_systems.py)
 
 | 主流系统 | LongMemEval-S 问答准确率 | 配置与来源 |
 |---|---:|---|
-| **[memo-field v0.20 RC](docs/rc020.md)** | **97.0%** | **485/500**，开启复查、事件保护与选择性补检，开发集回放 |
+| **[memo-field v1.0.0](docs/stable100.md)** | **97.0%** | **485/500**，开启复查、事件保护与选择性补检，开发集回放 |
 | [ClickHouse Loom](https://github.com/ClickHouse/loom/blob/adacde2df5880f1ae036360a05b1e3432912a510/docs/benchmarks/results.md#longmemeval-s) | 96.6% | 原生 memory.ask，固定 GPT-5 阅读器为 92.0% |
 | [Hindsight](https://benchmarks.hindsight.ai/benchmarks) | 94.6% | 官方 Gemini 单查询 |
 | [EverOS](https://github.com/EverMind-AI/EverOS/blob/main/benchmarks/README.md) | 94.0% | 官方 500 题 |
 | [Supermemory](https://supermemory.ai/research/) | 94.0% | 官方 Claude Sonnet 5.5 |
+| [memo-field v1.0.0](docs/stable100.md) | 93.6% | 默认配置 · 468/500 |
 | [Mastra OM](https://mastra.ai/research/observational-memory) | 93.6% | 按官方六类计数复算，页面另报 94.87% |
 | [Mem0 OSS GPT-5](benchmarks/results/comparison/v012/REPORT.md) | 91.6% | 公开答案按本项目规则重评 |
 | [Honcho](https://honcho.dev/evals/) | 90.4% | 官方 LongMem S |

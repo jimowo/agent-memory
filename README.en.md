@@ -117,17 +117,32 @@ Prefix turns with `user: ` or `assistant: ` and set `reference_date` to the date
 
 <a id="benchmarks"></a>
 
+## v1.0.0 benchmarks
+
+Fresh indexes built with the release wheel and cached model responses. Only the first two rows measure QA accuracy.
+
+| Dataset | Metric | Baseline | Alternative |
+|---|---|---:|---:|
+| LongMemEval-S · 500 | Field.ask | Default 93.6% | Selective **97.0%** |
+| HotpotQA · 500 | Semantic accuracy, v0.26 reader | Atomic **92.2%** | Entity alias 92.0% |
+| LoCoMo · 1,533 | All evidence@10 | Classic 47.7% | Graph **66.4%** |
+| BEAM · 355 | All evidence@10 | Classic 31.8% | Graph **33.2%** |
+| Synthetic Chinese engineering · 40 | All evidence@10 | Classic 45.0% | Graph **47.5%** |
+
+At Top 5, Graph found all evidence for 17 fewer BEAM questions. [Protocol (Chinese)](docs/stable100.md) · [Results](benchmarks/results/stable100/) · [GitHub Release](https://github.com/jimowo/agent-memory/releases/tag/v1.0.0)
+
 ## LongMemEval-S benchmarks
 
 These results come from different readers, judges and inference budgets. Use them for reference only. [Methodology](docs/comparison.md) · [Comparison script](benchmarks/compare_systems.py)
 
 | System | QA accuracy | Configuration and source |
 |---|---:|---|
-| **[memo-field v0.20 RC](docs/rc020.md)** | **97.0%** | **485/500** with recovery, event checks and selective retrieval on the development set |
+| **[memo-field v1.0.0](docs/stable100.md)** | **97.0%** | **485/500** with recovery, event checks and selective retrieval on the development set |
 | [ClickHouse Loom](https://github.com/ClickHouse/loom/blob/adacde2df5880f1ae036360a05b1e3432912a510/docs/benchmarks/results.md#longmemeval-s) | 96.6% | Native memory.ask. The fixed GPT-5 reader scored 92.0% |
 | [Hindsight](https://benchmarks.hindsight.ai/benchmarks) | 94.6% | Official single-query Gemini run |
 | [EverOS](https://github.com/EverMind-AI/EverOS/blob/main/benchmarks/README.md) | 94.0% | Official 500-question run |
 | [Supermemory](https://supermemory.ai/research/) | 94.0% | Official Claude Sonnet 5.5 run |
+| [memo-field v1.0.0](docs/stable100.md) | 93.6% | Default · 468/500 |
 | [Mastra OM](https://mastra.ai/research/observational-memory) | 93.6% | Recomputed from six category counts. The authors also report 94.87% |
 | [Mem0 OSS GPT-5](benchmarks/results/comparison/v012/REPORT.md) | 91.6% | Published answers rescored with our judge |
 | [Honcho](https://honcho.dev/evals/) | 90.4% | Official LongMem S result |
