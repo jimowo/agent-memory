@@ -1,0 +1,29 @@
+name: memo-field compatibility
+on:
+  push:
+    branches: [ci/memo-field-v100]
+permissions:
+  contents: read
+jobs:
+  matrix:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python: ['3.11', '3.12', '3.13', '3.14']
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Fetch pinned source with tags
+        run: |
+          git clone --branch ci/v1.0-compat https://gitcode.com/qq_37917228/memo-field.git project
+          cd project
+          test "$(git rev-parse HEAD)" = "33c912eeefad825814269e0ca6789ee7eca551b5"
+      - name: Unit, regression, wheel, migration and MCP
+        working-directory: project
+        run: |
+          python -m pip install -U pip setuptools wheel numpy
+          python -m benchmarks.compat100
