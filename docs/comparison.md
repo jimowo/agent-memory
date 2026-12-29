@@ -1,5 +1,7 @@
 # memo-field 与主流记忆系统对比
 
+[查看最新五套数据、四种配置的统一评分](five100.md)。本页保留此前的评测协议与结果。
+
 [正式版三组问答与外部同题 F1](e2e100.md) · [正式版五组评测与逐题复算](stable100.md) · 以下保留历史版本的对照口径。
 
 2026-12-23 · [返回首页](../README.md) · [500 题空库回归](../benchmarks/results/v016/REPORT.md) · [逐题分歧与统计](../benchmarks/results/v016/systems.json)

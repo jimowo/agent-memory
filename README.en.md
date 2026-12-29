@@ -119,27 +119,32 @@ Prefix turns with `user: ` or `assistant: ` and set `reference_date` to the date
 
 ## v1.0.0 benchmarks
 
-Fresh indexes built with the release wheel. The first two suites reuse historical responses. The last three pair Classic and Graph retrieval with the same Qwen reader.
+**97.40% applies to LongMemEval-S.** Enhanced QA scored **73.91%** on the 2,480 questions in the other four suites. All modes share a grading protocol. Classic and Graph share an external reader. Default and Enhanced use the full `Field.ask()` pipeline. The Chinese suite is synthetic.
 
-| Dataset | Metric | Baseline | Alternative |
-|---|---|---:|---:|
-| LongMemEval-S · 500 | Field.ask | Default 93.6% | Selective **97.0%** |
-| HotpotQA · 500 | Semantic accuracy, v0.26 reader | Atomic **92.2%** | Entity alias 92.0% |
-| LoCoMo · 1,540 | QA accuracy | Classic 50.39% | Graph 67.27% |
-| BEAM 100K · 400 | QA accuracy | Classic 42.50% | Graph 42.75% |
-| Synthetic Chinese engineering · 40 | QA accuracy | Classic 45.00% | Graph 47.50% |
+| Suite | Questions | Classic | Graph | Default | Enhanced |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| LongMemEval-S | 500 | 70.20% | 72.60% | 94.00% | 97.40% |
+| HotpotQA | 500 | 94.80% | 94.20% | 93.60% | 93.60% |
+| LoCoMo | 1,540 | 50.71% | 67.27% | 75.71% | 75.71% |
+| BEAM 100K | 400 | 43.75% | 45.75% | 40.75% | 40.75% |
+| Chinese engineering | 40 | 45.00% | 47.50% | 90.00% | 90.00% |
+| Other four | 2,480 | 58.39% | 68.91% | 73.91% | 73.91% |
+| All | 2,980 | 60.37% | 69.53% | 77.28% | 77.85% |
 
-### Does better retrieval improve answers?
+Enhanced QA gained 17 correct answers over Default on LongMemEval-S. Across the other four suites it gained one and lost one. On BEAM, Default found all evidence for 67 more questions than Graph but answered 20 fewer correctly. These are development-set regressions. Ten HTTP 400 failures on three HotpotQA questions count as incorrect.
 
-Fixed Top 10, reader and judge. Only questions with usable evidence labels are included. Arrows show Classic → Graph.
+| Mode | All evidence@10 | Abstention | Tokens / query | Online P95 |
+| --- | ---: | ---: | ---: | ---: |
+| Classic | 60.56% | 17.92% | 3,525 | 43.33 s |
+| Graph | 70.60% | 10.27% | 3,908 | 80.38 s |
+| Default | 80.68% | 5.23% | 22,605 | 84.75 s |
+| Enhanced | 80.68% | 4.77% | 23,326 | 76.40 s |
 
-| Dataset | All evidence@10 | QA on the same subset | Wins / losses |
-|---|---:|---:|---:|
-| LoCoMo · 1,533 | 47.75% → 66.41% | 50.36% → 67.32% | +301 / −41 |
-| BEAM · 355 | 31.83% → 33.24% | 41.13% → 41.69% | +24 / −22 |
-| Chinese · 40 | 45.00% → 47.50% | 45.00% → 47.50% | +1 / −0 |
+Accuracy is pooled by question. Evidence coverage uses 2,898 questions with resolvable sources. Tokens include query embedding, reranking and reading on a warm index. Live P95 uses the same 100 questions per mode, 20 per suite. The earlier 97.0% and current 97.4% use identical answers under different grading protocols.
 
-Graph alone retrieved all evidence on 297 LoCoMo questions. Of those, 217 changed from wrong to correct and 2 went the other way. BEAM and the Chinese suite each gained just one correct answer overall. Both modes scored 0/40 on BEAM event ordering. Empty outputs count as errors, including 15 Classic and 18 Graph answers on BEAM.
+[Full metrics and reproduction](docs/five100.md) · [Per-question scores](benchmarks/results/five100/) · [GitHub Release](https://github.com/jimowo/agent-memory/releases/tag/v1.0.0)
+
+### External comparisons
 
 **LoCoMo matched Token F1** · 1,533 questions. Token overlap is separate from QA accuracy. External scores use archived public answers with different readers and budgets.
 
@@ -154,7 +159,7 @@ The [OmniMemEval snapshot](docs/comparison.md) reports BEAM fact coverage of 70.
 
 [Analysis and BEAM comparisons](docs/e2e100.md) · [Per-question results](benchmarks/results/stable100/) · [Release protocol](docs/stable100.md) · [GitHub Release](https://github.com/jimowo/agent-memory/releases/tag/v1.0.0)
 
-## LongMemEval-S benchmarks
+## LongMemEval-S benchmarks (historical protocol)
 
 These results come from different readers, judges and inference budgets. Use them for reference only. [Methodology](docs/comparison.md) · [Comparison script](benchmarks/compare_systems.py)
 
