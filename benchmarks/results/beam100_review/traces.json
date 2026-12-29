@@ -1,0 +1,1050 @@
+[
+  {
+    "id": "1:7",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2
+  },
+  {
+    "id": "1:12",
+    "n": 3,
+    "changed": false,
+    "pool": 3,
+    "initial": 3,
+    "evidence": 3,
+    "citations": 0,
+    "kept": 2
+  },
+  {
+    "id": "10:1",
+    "n": 0,
+    "changed": false,
+    "pool": 0,
+    "initial": 0,
+    "evidence": 0,
+    "citations": 0,
+    "kept": 0
+  },
+  {
+    "id": "10:6",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "10:7",
+    "n": 1,
+    "changed": false,
+    "pool": 0,
+    "initial": 0,
+    "evidence": 0,
+    "citations": 0,
+    "kept": 0,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "10:8",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 0,
+    "evidence": 0,
+    "citations": 0,
+    "kept": 0,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "10:9",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 1
+  },
+  {
+    "id": "10:12",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "10:13",
+    "n": 11,
+    "changed": true,
+    "pool": 10,
+    "initial": 5,
+    "evidence": 9,
+    "citations": 4,
+    "kept": 5,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "10:15",
+    "n": 3,
+    "changed": true,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 3,
+    "citations": 1,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "id": "10:18",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "11:0",
+    "n": 0,
+    "changed": false,
+    "pool": 0,
+    "initial": 0,
+    "evidence": 0,
+    "citations": 0,
+    "kept": 0,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "11:3",
+    "n": 3,
+    "changed": false,
+    "pool": 3,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "11:7",
+    "n": 1,
+    "changed": false,
+    "pool": 0,
+    "initial": 0,
+    "evidence": 0,
+    "citations": 0,
+    "kept": 0,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "11:14",
+    "n": 1,
+    "changed": true,
+    "pool": 1,
+    "initial": 0,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 0,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "11:18",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2
+  },
+  {
+    "id": "11:19",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2
+  },
+  {
+    "id": "12:12",
+    "n": 10,
+    "changed": false,
+    "pool": 9,
+    "initial": 7,
+    "evidence": 9,
+    "citations": 0,
+    "kept": 2
+  },
+  {
+    "id": "12:13",
+    "n": 4,
+    "changed": false,
+    "pool": 4,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2
+  },
+  {
+    "id": "12:19",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "13:6",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "13:8",
+    "n": 1,
+    "changed": true,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 1,
+    "kept": 1
+  },
+  {
+    "id": "13:19",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "14:3",
+    "n": 2,
+    "changed": false,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 0,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "14:7",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "14:13",
+    "n": 4,
+    "changed": true,
+    "pool": 4,
+    "initial": 4,
+    "evidence": 4,
+    "citations": 2,
+    "kept": 3,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "14:15",
+    "n": 1,
+    "changed": true,
+    "pool": 0,
+    "initial": 0,
+    "evidence": 1,
+    "citations": 1,
+    "kept": 0
+  },
+  {
+    "id": "15:6",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "15:9",
+    "n": 1,
+    "changed": true,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 1,
+    "kept": 0
+  },
+  {
+    "id": "15:10",
+    "n": 2,
+    "changed": true,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 2,
+    "kept": 2,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "15:14",
+    "n": 2,
+    "changed": true,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 1,
+    "kept": 2
+  },
+  {
+    "id": "15:18",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "15:19",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2
+  },
+  {
+    "id": "16:13",
+    "n": 10,
+    "changed": true,
+    "pool": 4,
+    "initial": 4,
+    "evidence": 4,
+    "citations": 1,
+    "kept": 2
+  },
+  {
+    "id": "16:15",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 1
+  },
+  {
+    "id": "16:16",
+    "n": 6,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 0
+  },
+  {
+    "id": "16:18",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "17:17",
+    "n": 6,
+    "changed": false,
+    "pool": 4,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 1
+  },
+  {
+    "id": "18:0",
+    "n": 0,
+    "changed": true,
+    "pool": 0,
+    "initial": 0,
+    "evidence": 0,
+    "citations": 0,
+    "kept": 0,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "18:2",
+    "n": 5,
+    "changed": false,
+    "pool": 4,
+    "initial": 3,
+    "evidence": 4,
+    "citations": 0,
+    "kept": 3,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "18:3",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "18:9",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 0,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "18:13",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2
+  },
+  {
+    "id": "18:14",
+    "n": 3,
+    "changed": true,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 1,
+    "kept": 2
+  },
+  {
+    "id": "19:0",
+    "n": 0,
+    "changed": false,
+    "pool": 0,
+    "initial": 0,
+    "evidence": 0,
+    "citations": 0,
+    "kept": 0
+  },
+  {
+    "id": "19:2",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "19:14",
+    "n": 1,
+    "changed": true,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 1
+  },
+  {
+    "id": "19:18",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "2:9",
+    "n": 1,
+    "changed": true,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 1,
+    "kept": 0
+  },
+  {
+    "id": "2:17",
+    "n": 10,
+    "changed": false,
+    "pool": 7,
+    "initial": 5,
+    "evidence": 5,
+    "citations": 0,
+    "kept": 5,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "20:8",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 0,
+    "evidence": 0,
+    "citations": 0,
+    "kept": 0
+  },
+  {
+    "id": "20:14",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "20:18",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "20:19",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2
+  },
+  {
+    "id": "3:8",
+    "n": 1,
+    "changed": true,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 1,
+    "kept": 1
+  },
+  {
+    "id": "3:19",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "4:2",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 0,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "4:13",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "5:7",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 1
+  },
+  {
+    "id": "5:8",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 0,
+    "evidence": 0,
+    "citations": 0,
+    "kept": 0,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "5:10",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "6:3",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "6:8",
+    "n": 1,
+    "changed": true,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 1,
+    "kept": 0
+  },
+  {
+    "id": "6:13",
+    "n": 6,
+    "changed": false,
+    "pool": 3,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "6:16",
+    "n": 5,
+    "changed": false,
+    "pool": 4,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 0,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "7:1",
+    "n": 0,
+    "changed": false,
+    "pool": 0,
+    "initial": 0,
+    "evidence": 0,
+    "citations": 0,
+    "kept": 0,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "7:3",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "7:10",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2
+  },
+  {
+    "id": "7:13",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "7:18",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2,
+    "blind": [
+      "pass",
+      "uncertain"
+    ]
+  },
+  {
+    "id": "8:3",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "8:8",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "8:10",
+    "n": 3,
+    "changed": false,
+    "pool": 3,
+    "initial": 3,
+    "evidence": 3,
+    "citations": 0,
+    "kept": 0,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "8:13",
+    "n": 4,
+    "changed": true,
+    "pool": 3,
+    "initial": 3,
+    "evidence": 3,
+    "citations": 1,
+    "kept": 3,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "8:16",
+    "n": 5,
+    "changed": false,
+    "pool": 4,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2
+  },
+  {
+    "id": "8:19",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 1,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "id": "9:1",
+    "n": 0,
+    "changed": false,
+    "pool": 0,
+    "initial": 0,
+    "evidence": 0,
+    "citations": 0,
+    "kept": 0
+  },
+  {
+    "id": "9:5",
+    "n": 5,
+    "changed": true,
+    "pool": 5,
+    "initial": 4,
+    "evidence": 5,
+    "citations": 5,
+    "kept": 4
+  },
+  {
+    "id": "9:7",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 1
+  },
+  {
+    "id": "9:9",
+    "n": 1,
+    "changed": false,
+    "pool": 1,
+    "initial": 0,
+    "evidence": 1,
+    "citations": 0,
+    "kept": 0,
+    "blind": [
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "id": "9:10",
+    "n": 2,
+    "changed": true,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 1,
+    "kept": 1,
+    "blind": [
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "id": "9:12",
+    "n": 3,
+    "changed": true,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 2,
+    "kept": 2,
+    "blind": [
+      "fail",
+      "fail"
+    ]
+  },
+  {
+    "id": "9:13",
+    "n": 4,
+    "changed": false,
+    "pool": 4,
+    "initial": 4,
+    "evidence": 4,
+    "citations": 0,
+    "kept": 4,
+    "blind": [
+      "pass",
+      "fail"
+    ]
+  },
+  {
+    "id": "9:18",
+    "n": 2,
+    "changed": false,
+    "pool": 2,
+    "initial": 2,
+    "evidence": 2,
+    "citations": 0,
+    "kept": 2,
+    "blind": [
+      "pass",
+      "pass"
+    ]
+  }
+]

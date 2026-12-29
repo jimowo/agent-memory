@@ -356,13 +356,18 @@ class Field:
         return {"call_id":call,"hits":hits}
 
     def ask(self, question: str, question_date: str = "", as_of: str = "", kind: str = "",
-            max_requests: int = 64, debug: bool = False, recover: bool = False, fusion: str = "protected", diversify: bool = False, events: str = "off", facts: str = "off", track: bool = False):
-        """Answer from visible memories via Graph, dense retrieval, ARS and liteFTP. Enable recover for a quoted evidence check. Remote models may read visible history. Set track to persist ID-only QA provenance."""
+            max_requests: int = 64, debug: bool = False, recover: bool = False, fusion: str = "protected", diversify: bool = False, events: str = "off", facts: str = "off", track: bool = False, audit: int = 0):
+        """Answer from visible memories via Graph, dense retrieval, ARS and liteFTP. Enable recover for a quoted evidence check. Remote models may read visible history. Set track to persist ID-only QA provenance.
+
+        Optional cumulative audit levels: 1 revisit filtered personal evidence,
+        2 check personal attribution and event phase, 3 also verify revisions.
+        The default (0) skips this extra model review.
+        """
         if self.offline:
             raise ValueError("offline mode: use recall instead of ask")
         from .qa import ask
         at = timestamp(as_of) if as_of else self._clock()
-        return ask(self, question, question_date or at[:10], at, kind, max_requests, debug, recover, fusion, diversify, events, facts, track)
+        return ask(self, question, question_date or at[:10], at, kind, max_requests, debug, recover, fusion, diversify, events, facts, track, audit)
 
     def ask_trace(self, call_id: str):
         """Read tracked QA stages by call ID in this space. Missing or deleted traces return null."""

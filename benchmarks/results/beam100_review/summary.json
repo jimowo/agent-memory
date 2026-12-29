@@ -1,0 +1,73 @@
+{
+  "causes": {
+    "\u65f6\u95f4\u63a8\u7406": 5,
+    "\u68c0\u7d22\u7f3a\u5931": 6,
+    "\u88c1\u5224\u4e89\u8bae": 10,
+    "\u9605\u8bfb\u9519\u8bef": 11,
+    "\u4e0a\u4e0b\u6587\u5e72\u6270": 9,
+    "\u77db\u76fe\u6d88\u89e3": 11
+  },
+  "transition": {
+    "00": {
+      "n": 162,
+      "graph": 39,
+      "default": 34,
+      "loss": 16,
+      "gain": 11
+    },
+    "01": {
+      "n": 75,
+      "graph": 41,
+      "default": 44,
+      "loss": 11,
+      "gain": 14
+    },
+    "10": {
+      "n": 8,
+      "graph": 7,
+      "default": 5,
+      "loss": 2,
+      "gain": 0
+    },
+    "11": {
+      "n": 110,
+      "graph": 72,
+      "default": 56,
+      "loss": 20,
+      "gain": 4
+    },
+    "NA": {
+      "n": 45,
+      "graph": 24,
+      "default": 24,
+      "loss": 3,
+      "gain": 3
+    }
+  },
+  "loss": {
+    "pool": 38,
+    "initial": 33,
+    "kept": 20,
+    "evidence": 36,
+    "citations": 1,
+    "valid": 49,
+    "changed": 9,
+    "dropped": 13
+  },
+  "gain": {
+    "pool": 22,
+    "initial": 19,
+    "kept": 14,
+    "evidence": 21,
+    "citations": 7,
+    "valid": 29,
+    "changed": 11,
+    "dropped": 5
+  },
+  "blind": {
+    "pass/fail": 29,
+    "fail/fail": 17,
+    "pass/pass": 5,
+    "pass/uncertain": 1
+  }
+}

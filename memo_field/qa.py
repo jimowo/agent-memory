@@ -196,7 +196,7 @@ def visible(field, at, kind):
     )
 
 
-def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protected", diversify=False, events="off", facts="off", track=False):
+def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protected", diversify=False, events="off", facts="off", track=False, audit=0):
     from .facts import MODES as FACT_MODES
     if facts not in FACT_MODES:
         raise ValueError("invalid facts mode")
@@ -218,6 +218,8 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
     ):
         raise ValueError("invalid question or request budget")
     date.fromisoformat(stamp[:10].replace("/", "-"))
+    if type(audit) is not int or audit not in range(4):
+        raise ValueError("invalid audit level")
     if type(track) is not bool:
         raise ValueError("invalid track flag")
     tracker = Tracker({}) if track else None
@@ -289,7 +291,7 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
             history = {k: (dict(v, text="") if k in experiment.mask else v)
                        for k, v in history.items()}
         prior, trace, final, event_trace, fact_trace = read_ranked(
-            question, stamp, history, order, refs, models, tracker, recover, events, facts)
+            question, stamp, history, order, refs, models, tracker, recover, events, facts, audit)
     except (KeyError, IndexError, AttributeError, TypeError) as exc:
         raise ValueError("invalid model response or evidence") from exc
     if rows != visible(field, at, kind):
@@ -346,7 +348,7 @@ def ask(field, question, stamp, at, kind, limit, debug, recover, fusion="protect
     return out
 
 
-def read_ranked(question, stamp, history, order, refs, models, tracker, recover, events, facts):
+def read_ranked(question, stamp, history, order, refs, models, tracker, recover, events, facts, audit=0):
     from .events import review
     from .facts import review as fact_review
     fact_trace, event_trace = {}, {}
@@ -404,4 +406,9 @@ def read_ranked(question, stamp, history, order, refs, models, tracker, recover,
             final["answer"] = corrected
             final["citations"] = citations
             final["evidence"].extend(citations)
+    if audit:
+        from .consistency import audit as check
+        if tracker:
+            tracker.phase = "audit"
+        check(audit, question, stamp, history, refs, trace, prior, final, models.chat)
     return prior, trace, final, event_trace, fact_trace

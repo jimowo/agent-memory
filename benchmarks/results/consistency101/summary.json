@@ -1,0 +1,267 @@
+{
+  "lme": {
+    "n": 500,
+    "3_3": {
+      "extra_tokens": 2470562,
+      "extra_calls": 483,
+      "changed": 26,
+      "tokens": 20430676,
+      "p95_ms": 58586.756,
+      "primary": {
+        "graph": 363,
+        "default": 470,
+        "correct": 463,
+        "gain": 1,
+        "loss": 8,
+        "refused": 40,
+        "base_refused": 41,
+        "absent_wrong": 2
+      },
+      "second": {
+        "graph": 340,
+        "default": 466,
+        "correct": 462,
+        "gain": 3,
+        "loss": 7,
+        "refused": 41,
+        "base_refused": 41,
+        "absent_wrong": 2
+      }
+    },
+    "disagreements": 7
+  },
+  "hotpot": {
+    "n": 500,
+    "3_3": {
+      "extra_tokens": 28581,
+      "extra_calls": 13,
+      "changed": 0,
+      "tokens": 6335875,
+      "p95_ms": 21988.659,
+      "primary": {
+        "graph": 471,
+        "default": 468,
+        "correct": 468,
+        "gain": 0,
+        "loss": 0,
+        "refused": 5,
+        "base_refused": 5,
+        "absent_wrong": 0
+      },
+      "second": {
+        "graph": 469,
+        "default": 469,
+        "correct": 469,
+        "gain": 0,
+        "loss": 0,
+        "refused": 5,
+        "base_refused": 5,
+        "absent_wrong": 0
+      }
+    },
+    "disagreements": 17
+  },
+  "locomo": {
+    "n": 1540,
+    "3_3": {
+      "extra_tokens": 61349,
+      "extra_calls": 23,
+      "changed": 1,
+      "tokens": 19383816,
+      "p95_ms": 29773.763,
+      "primary": {
+        "graph": 1036,
+        "default": 1166,
+        "correct": 1165,
+        "gain": 0,
+        "loss": 1,
+        "refused": 77,
+        "base_refused": 76,
+        "absent_wrong": 0
+      },
+      "second": {
+        "graph": 978,
+        "default": 1169,
+        "correct": 1168,
+        "gain": 0,
+        "loss": 1,
+        "refused": 79,
+        "base_refused": 78,
+        "absent_wrong": 0
+      }
+    },
+    "disagreements": 107
+  },
+  "beam": {
+    "n": 400,
+    "3_3": {
+      "extra_tokens": 3897669,
+      "extra_calls": 376,
+      "changed": 69,
+      "tokens": 27285955,
+      "p95_ms": 130419.304,
+      "primary": {
+        "graph": 183,
+        "default": 163,
+        "correct": 174,
+        "gain": 20,
+        "loss": 9,
+        "refused": 31,
+        "base_refused": 31,
+        "absent_wrong": 17
+      },
+      "second": {
+        "graph": 178,
+        "default": 150,
+        "correct": 162,
+        "gain": 18,
+        "loss": 6,
+        "refused": 31,
+        "base_refused": 30,
+        "absent_wrong": 18
+      }
+    },
+    "disagreements": 48
+  },
+  "zh": {
+    "n": 40,
+    "3_3": {
+      "extra_tokens": 1710,
+      "extra_calls": 1,
+      "changed": 0,
+      "tokens": 385844,
+      "p95_ms": 31547.377,
+      "primary": {
+        "graph": 19,
+        "default": 36,
+        "correct": 36,
+        "gain": 0,
+        "loss": 0,
+        "refused": 3,
+        "base_refused": 3,
+        "absent_wrong": 0
+      },
+      "second": {
+        "graph": 16,
+        "default": 35,
+        "correct": 35,
+        "gain": 0,
+        "loss": 0,
+        "refused": 3,
+        "base_refused": 3,
+        "absent_wrong": 0
+      }
+    },
+    "disagreements": 1
+  },
+  "all": {
+    "n": 2980,
+    "3_3": {
+      "extra_tokens": 6459871,
+      "extra_calls": 896,
+      "changed": 96,
+      "tokens": 73822166,
+      "p95_ms": 88164.736,
+      "primary": {
+        "graph": 2072,
+        "default": 2303,
+        "correct": 2306,
+        "gain": 21,
+        "loss": 18,
+        "refused": 156,
+        "base_refused": 156,
+        "absent_wrong": 19
+      },
+      "second": {
+        "graph": 1981,
+        "default": 2289,
+        "correct": 2296,
+        "gain": 21,
+        "loss": 14,
+        "refused": 159,
+        "base_refused": 157,
+        "absent_wrong": 20
+      }
+    },
+    "disagreements": 180
+  },
+  "flips": {
+    "n": 84,
+    "123_1": {
+      "extra_tokens": 623048,
+      "extra_calls": 67,
+      "changed": 11,
+      "primary": {
+        "graph": 52,
+        "default": 32,
+        "correct": 33,
+        "gain": 3,
+        "loss": 2,
+        "refused": 6,
+        "base_refused": 6,
+        "absent_wrong": 3
+      },
+      "second": {
+        "graph": 45,
+        "default": 28,
+        "correct": 29,
+        "gain": 3,
+        "loss": 2,
+        "refused": 6,
+        "base_refused": 6,
+        "absent_wrong": 3
+      }
+    },
+    "123_2": {
+      "extra_tokens": 760339,
+      "extra_calls": 77,
+      "changed": 14,
+      "primary": {
+        "graph": 52,
+        "default": 32,
+        "correct": 36,
+        "gain": 5,
+        "loss": 1,
+        "refused": 5,
+        "base_refused": 6,
+        "absent_wrong": 3
+      },
+      "second": {
+        "graph": 45,
+        "default": 28,
+        "correct": 32,
+        "gain": 5,
+        "loss": 1,
+        "refused": 6,
+        "base_refused": 6,
+        "absent_wrong": 3
+      }
+    },
+    "123_3": {
+      "extra_tokens": 779705,
+      "extra_calls": 78,
+      "changed": 16,
+      "primary": {
+        "graph": 52,
+        "default": 32,
+        "correct": 36,
+        "gain": 5,
+        "loss": 1,
+        "refused": 6,
+        "base_refused": 6,
+        "absent_wrong": 3
+      },
+      "second": {
+        "graph": 45,
+        "default": 28,
+        "correct": 33,
+        "gain": 5,
+        "loss": 0,
+        "refused": 6,
+        "base_refused": 6,
+        "absent_wrong": 3
+      }
+    },
+    "disagreements": 13
+  }
+}
