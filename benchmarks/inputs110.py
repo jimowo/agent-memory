@@ -13,9 +13,9 @@ from pathlib import Path
 
 from memo_field import Field, terms
 
-from . import omni101
-from .route101 import MODES
-
+# Keep the public table schema available without loading the legacy numerical
+# benchmark stack. Recomputations cross-check this order against the frozen one.
+MODES = ("classic", "graph", "default", "enhanced", "rc")
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "benchmarks/results/evidence110"
 SUITES = {"beam": 400, "locomo": 1540}
@@ -114,6 +114,8 @@ def evidence(question, source_ids, by_id, database=None):
 
 
 def validate_cached_answer(job, reply, prompt, ids, uid):
+    from . import omni101
+
     # Reference answers occur ONLY in this provenance check. Match all request
     # digests with the original manifest without sending any request.
     actual = []
@@ -125,6 +127,9 @@ def validate_cached_answer(job, reply, prompt, ids, uid):
 
 def private_inputs(cache):
     """Yield query and each observed first route. Never pass the job to a featurizer."""
+    from . import omni101
+
+    check(tuple(omni101.MODES) == MODES, "frozen route order changed")
     base = cache / "five100"
     # The frozen loader reads the prompt constants via AST without executing the file.
     from unittest.mock import patch

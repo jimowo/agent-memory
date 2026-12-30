@@ -82,6 +82,28 @@ class EvidenceClients(unittest.TestCase):
 
 
 class InputChecks(unittest.TestCase):
+    def test_case_without_site_packages(self):
+        # -S keeps NumPy unavailable even on the development machine.
+        result = subprocess.run(
+            [
+                sys.executable,
+                "-B",
+                "-S",
+                "-m",
+                "benchmarks.evidence110",
+                "--case",
+                "beam_6_5",
+            ],
+            cwd=OUT.parents[2],
+            capture_output=True,
+            encoding="utf8",
+            check=True,
+        )
+        row = json.loads(result.stdout)
+        self.assertEqual(row["id"], "beam_6_5")
+        self.assertEqual(row["display_zero_loss"], "1")
+        self.assertLess(float(row["cascade_delta"]), 0)
+
     def test_pins_and_matrix(self):
         freeze = check_freeze()
         self.assertEqual(freeze["commit"], "6c3d5f3cece51128a5927ffb5d4e0eb03b72c262")

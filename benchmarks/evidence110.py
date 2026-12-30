@@ -12,8 +12,6 @@ from collections import Counter
 from statistics import fmean
 
 from .inputs110 import MODES, N_GROUPS, OUT, SUITES, check, check_freeze, indexed, rows
-from .review110 import BASELINES, review_rows
-from .route101 import load
 
 SIGNALS = (
     "q_token_count",
@@ -56,6 +54,8 @@ def counts(data, first, second):
 
 
 def audit(records):
+    from .review110 import BASELINES
+
     summary = {}
     for name, n in SUITES.items():
         ref = BASELINES[name]
@@ -432,8 +432,12 @@ def case_table(records, traces, decisions):
 
 def build():
     from .predict110 import FIRSTS, MARGIN, RIDGE, SECOND, analyze
+    from .review110 import review_rows
+    from .route101 import MODES as frozen_modes
+    from .route101 import load
 
     check_freeze()
+    check(tuple(frozen_modes) == MODES, "frozen route order changed")
     data = load()
     review = review_rows(data)
     meta = json.loads((OUT / "columns.json").read_bytes())

@@ -144,7 +144,7 @@ BEAM 级联的 48 道失分题中，8 道从满分跌到零，9 道本有更优�
 <a id="reproduce"></a>
 ## 离线复算
 
-以下命令在本标签的完整源码根目录执行。单题查询与客户端无需 NumPy，完整留出复算需要本地安装 NumPy 2.x。运行时不用模型、密钥或原文缓存。默认对照已发布文件，显式传入 `--export` 才重写本轮结果。
+以下命令在完整源码根目录执行。运行库和 `memo_field evidence` 命令只依赖 Python 标准库。原标签 `v1.1.0-rc.1` 的 `--case` 会间接导入 NumPy，标签发布后的主分支已修正。没有 NumPy 时也可以直接打开 [cases.csv](../benchmarks/results/evidence110/cases.csv) 查题。完整留出复算需要本地安装 NumPy 2.x。运行时不用模型、密钥或原文缓存。默认对照已发布文件，显式传入 `--export` 才重写本轮结果。
 
 ```bash
 python -m benchmarks.evidence110 --case beam_6_5
