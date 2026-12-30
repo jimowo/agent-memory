@@ -1,0 +1,218 @@
+{
+  "beam": {
+    "all": {
+      "n": 400,
+      "classic": 57.43037,
+      "graph": 58.42032,
+      "default": 51.85626,
+      "enhanced": 51.98126,
+      "rc": 55.14168
+    },
+    "abstention": {
+      "n": 40,
+      "classic": 60.0,
+      "graph": 66.25,
+      "default": 58.75,
+      "enhanced": 56.25,
+      "rc": 58.75
+    },
+    "contradiction_resolution": {
+      "n": 40,
+      "classic": 69.6875,
+      "graph": 70.625,
+      "default": 27.8125,
+      "enhanced": 27.8125,
+      "rc": 54.375
+    },
+    "event_ordering": {
+      "n": 40,
+      "classic": 23.25018,
+      "graph": 16.05884,
+      "default": 40.40491,
+      "enhanced": 40.40491,
+      "rc": 39.77991
+    },
+    "information_extraction": {
+      "n": 40,
+      "classic": 74.73958,
+      "graph": 80.625,
+      "default": 69.47917,
+      "enhanced": 69.47917,
+      "rc": 69.0625
+    },
+    "instruction_following": {
+      "n": 40,
+      "classic": 54.375,
+      "graph": 51.875,
+      "default": 56.875,
+      "enhanced": 58.125,
+      "rc": 61.875
+    },
+    "knowledge_update": {
+      "n": 40,
+      "classic": 56.25,
+      "graph": 58.75,
+      "default": 46.25,
+      "enhanced": 48.75,
+      "rc": 53.125
+    },
+    "multi_session_reasoning": {
+      "n": 40,
+      "classic": 57.46131,
+      "graph": 54.08333,
+      "default": 47.0625,
+      "enhanced": 47.0625,
+      "rc": 42.16667
+    },
+    "preference_following": {
+      "n": 40,
+      "classic": 79.375,
+      "graph": 82.5,
+      "default": 78.95833,
+      "enhanced": 78.95833,
+      "rc": 78.33333
+    },
+    "summarization": {
+      "n": 40,
+      "classic": 32.29018,
+      "graph": 32.18601,
+      "default": 44.22024,
+      "enhanced": 44.22024,
+      "rc": 44.5744
+    },
+    "temporal_reasoning": {
+      "n": 40,
+      "classic": 66.875,
+      "graph": 71.25,
+      "default": 48.75,
+      "enhanced": 48.75,
+      "rc": 49.375
+    },
+    "pairs": {
+      "graph_default": {
+        "delta": -6.5641,
+        "up": 92,
+        "down": 137,
+        "groups": 20,
+        "interval": [
+          -9.562,
+          -3.733
+        ]
+      },
+      "default_enhanced": {
+        "delta": 0.125,
+        "up": 2,
+        "down": 1,
+        "groups": 20,
+        "interval": [
+          -0.625,
+          0.875
+        ]
+      },
+      "default_rc": {
+        "delta": 3.2854,
+        "up": 34,
+        "down": 13,
+        "groups": 20,
+        "interval": [
+          1.656,
+          4.785
+        ]
+      },
+      "graph_rc": {
+        "delta": -3.2786,
+        "up": 106,
+        "down": 120,
+        "groups": 20,
+        "interval": [
+          -6.167,
+          -0.557
+        ]
+      }
+    }
+  },
+  "locomo": {
+    "all": {
+      "n": 1540,
+      "classic": 56.42857,
+      "graph": 73.57143,
+      "default": 82.92208,
+      "enhanced": 82.92208,
+      "rc": 82.85714
+    },
+    "1": {
+      "n": 282,
+      "classic": 32.62411,
+      "graph": 51.41844,
+      "default": 75.1773,
+      "enhanced": 75.1773,
+      "rc": 75.1773
+    },
+    "2": {
+      "n": 321,
+      "classic": 62.61682,
+      "graph": 74.45483,
+      "default": 86.60436,
+      "enhanced": 86.60436,
+      "rc": 86.60436
+    },
+    "3": {
+      "n": 96,
+      "classic": 37.5,
+      "graph": 43.75,
+      "default": 61.45833,
+      "enhanced": 61.45833,
+      "rc": 61.45833
+    },
+    "4": {
+      "n": 841,
+      "classic": 64.20927,
+      "graph": 84.06659,
+      "default": 86.56361,
+      "enhanced": 86.56361,
+      "rc": 86.44471
+    },
+    "pairs": {
+      "graph_default": {
+        "delta": 9.3506,
+        "up": 212,
+        "down": 68,
+        "groups": 10,
+        "interval": [
+          8.307,
+          10.577
+        ]
+      },
+      "default_enhanced": {
+        "delta": 0.0,
+        "up": 0,
+        "down": 0,
+        "groups": 10,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "default_rc": {
+        "delta": -0.0649,
+        "up": 0,
+        "down": 1,
+        "groups": 10,
+        "interval": [
+          -0.203,
+          0.0
+        ]
+      },
+      "graph_rc": {
+        "delta": 9.2857,
+        "up": 211,
+        "down": 68,
+        "groups": 10,
+        "interval": [
+          8.276,
+          10.503
+        ]
+      }
+    }
+  }
+}

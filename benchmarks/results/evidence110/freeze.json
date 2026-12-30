@@ -1,0 +1,44 @@
+{
+  "tag": "v1.0.1-rc.1",
+  "tag_object": "b360dc268fab4564c9ef78f7c5cf211be3b40f2b",
+  "commit": "6c3d5f3cece51128a5927ffb5d4e0eb03b72c262",
+  "wheel": "memo_field-1.0.1rc1-py3-none-any.whl",
+  "wheel_sha256": "4c92dde440abdc75b3e3d87ed09b11230a71ae5be936e2eae2ac55c23ce91831",
+  "verified_remotes": {
+    "origin": {
+      "repo": "qq_37917228/memo-field",
+      "prerelease": false
+    },
+    "github": {
+      "repo": "jimowo/agent-memory",
+      "prerelease": true
+    }
+  },
+  "protocol": "OmniMemEval f3d8d35cfce8aead40e028eaea243f0fc25a162a, existing DeepSeek V4 Flash labels, five saved answers per question. No new judgement.",
+  "local_analyses_after_rc": [
+    "omni101",
+    "route101"
+  ],
+  "sha256": {
+    "benchmarks/dual101.py": "91bdf18b0f1934436d61ad3f70e379cd0531efcd25909189ba86a0980bd264ed",
+    "benchmarks/judge_five100.py": "fd1a06474cef77f0b8db8bc60bd0aeaa92e1ec4740082cbc2d46e7586ae08516",
+    "benchmarks/omni101.py": "b0d8e8c920610abff16b7b23753d20d7dde0904c0e6c1d218595ca7d967646c9",
+    "benchmarks/paired_five100.py": "ae93dca637f15f5dc47de6b0526dac4ceb190e378598b2f0d2f02a1a037c4012",
+    "benchmarks/results/consistency101/labels.jsonl": "f605d28b41a2225cb448110e8e0b4370056818ab7e78d5902fc365710e0eadc3",
+    "benchmarks/results/five100/embedding.json": "2a5dfd8a946f88048c8f9d3c86a593ccedd7205aa4b2981d5b5b8add528b381b",
+    "benchmarks/results/five100/scores.jsonl": "cdbc0dc233ea432e93704d21ce1f69428d1b384c75ccb3ba63f377c9711520ef",
+    "benchmarks/results/omni101/labels.jsonl": "ae44f9a84e8c1045e70b831e69049160183f8328a7b0820be162d15d0b2e3cc8",
+    "benchmarks/results/omni101/summary.json": "4765ee7513f869036c09a875ec5d97c937ef93e623979271fffaaabbd029e374",
+    "benchmarks/results/omni101/usage.json": "985471aef48c3847e98012297d173b0fde81b77a9a03f20daaa5366128a1b36a",
+    "benchmarks/results/route101/routes.jsonl": "381c93b41024c9c0aaa7fc1c4bcca801d7550e360c0b7256d7f6726f209aa9ba",
+    "benchmarks/results/route101/summary.json": "ff72b319bba1bda80a8a903e40c6efdd00c016e85e3f9afb86fd65d4eabfc6fd",
+    "benchmarks/route101.py": "2f3896b7ba6ec65a9d8ce242ef6ddac29ee7acb50cdbe961b0b89cd50207bd10",
+    "benchmarks/score_consistency.py": "3072406ca40272a0be0ff23b232ad1a59ecefb7fdfd1846e831c824892a24a3b",
+    "benchmarks/score_five100.py": "4ebe16b6c59980899e2bf23136ebd6ad54acca63b88e605a9e9088b62c0da559",
+    "benchmarks/score_omni101.py": "c319986461805024791e5504728217b06087cb60a0c457b04ad05c256ba87f93",
+    "docs/omni101.md": "b5b95560bbbcb7db539e3c887065028b36a26e3f8a09cb9c269bca0b797e3e7d",
+    "docs/route101.md": "70bdb714c6b1324088cf0d117d1c45eefab162f2a9c44e794934af74e0d567cc",
+    "tests/test_omni101.py": "e8aff36029f37606c937d15fe3fa2498a9757a529850eac640eb2d5c2d06b464",
+    "tests/test_route101.py": "bf0f9beae86f81d4d168fa0173dba4e386aec0e812706452fb4e5d81fdc5d6ec"
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "beam": {
+    "ref": "graph",
+    "type_map": {
+      "abstention": "graph",
+      "contradiction_resolution": "graph",
+      "event_ordering": "default",
+      "information_extraction": "graph",
+      "instruction_following": "rc",
+      "knowledge_update": "graph",
+      "multi_session_reasoning": "classic",
+      "preference_following": "graph",
+      "summarization": "rc",
+      "temporal_reasoning": "graph"
+    },
+    "strategies": {
+      "classic": {
+        "score": 57.43037,
+        "tokens": 14479.72,
+        "gains": 80,
+        "losses": 78,
+        "lost_points": 33.3749,
+        "full_lost": 29,
+        "zeroed": 11,
+        "mix": {
+          "classic": 400
+        }
+      },
+      "graph": {
+        "score": 58.42032,
+        "tokens": 15660.02,
+        "gains": 0,
+        "losses": 0,
+        "lost_points": 0,
+        "full_lost": 0,
+        "zeroed": 0,
+        "mix": {
+          "graph": 400
+        }
+      },
+      "default": {
+        "score": 51.85626,
+        "tokens": 58470.71,
+        "gains": 92,
+        "losses": 137,
+        "lost_points": 65.0074,
+        "full_lost": 65,
+        "zeroed": 21,
+        "mix": {
+          "default": 400
+        }
+      },
+      "enhanced": {
+        "score": 51.98126,
+        "tokens": 60397.96,
+        "gains": 92,
+        "losses": 137,
+        "lost_points": 64.5074,
+        "full_lost": 65,
+        "zeroed": 20,
+        "mix": {
+          "enhanced": 400
+        }
+      },
+      "rc": {
+        "score": 55.14168,
+        "tokens": 68214.89,
+        "gains": 106,
+        "losses": 120,
+        "lost_points": 57.3408,
+        "full_lost": 60,
+        "zeroed": 22,
+        "mix": {
+          "rc": 400
+        }
+      },
+      "oracle": {
+        "score": 72.79384,
+        "tokens": 21540.97,
+        "gains": 142,
+        "losses": 0,
+        "lost_points": 0,
+        "full_lost": 0,
+        "zeroed": 0,
+        "mix": {
+          "graph": 131,
+          "classic": 192,
+          "rc": 12,
+          "default": 65
+        }
+      },
+      "type_oracle": {
+        "score": 63.43156,
+        "tokens": 28807.79,
+        "gains": 78,
+        "losses": 34,
+        "lost_points": 11.6074,
+        "full_lost": 8,
+        "zeroed": 3,
+        "mix": {
+          "graph": 240,
+          "default": 40,
+          "rc": 80,
+          "classic": 40
+        }
+      },
+      "type_cv": {
+        "score": 62.30656,
+        "tokens": 28632.75,
+        "gains": 80,
+        "losses": 44,
+        "lost_points": 16.3574,
+        "full_lost": 12,
+        "zeroed": 5,
+        "mix": {
+          "graph": 226,
+          "default": 40,
+          "rc": 80,
+          "classic": 54
+        }
+      },
+      "text": {
+        "score": 62.04793,
+        "tokens": 34400.4,
+        "gains": 85,
+        "losses": 48,
+        "lost_points": 22.0241,
+        "full_lost": 21,
+        "zeroed": 10,
+        "mix": {
+          "graph": 154,
+          "rc": 96,
+          "classic": 76,
+          "enhanced": 37,
+          "default": 37
+        },
+        "paired": {
+          "interval": [
+            1.289,
+            5.918
+          ]
+        }
+      },
+      "domain": {
+        "score": 61.19376,
+        "tokens": 29900.54,
+        "gains": 78,
+        "losses": 52,
+        "lost_points": 19.6491,
+        "full_lost": 17,
+        "zeroed": 5,
+        "mix": {
+          "graph": 180,
+          "rc": 79,
+          "classic": 85,
+          "enhanced": 22,
+          "default": 34
+        },
+        "paired": {
+          "interval": [
+            -0.348,
+            5.863
+          ]
+        }
+      },
+      "safe": {
+        "score": 61.31147,
+        "tokens": 21743.46,
+        "gains": 35,
+        "losses": 12,
+        "lost_points": 3.1866,
+        "full_lost": 1,
+        "zeroed": 0,
+        "mix": {
+          "graph": 343,
+          "enhanced": 15,
+          "default": 22,
+          "rc": 19,
+          "classic": 1
+        },
+        "paired": {
+          "interval": [
+            1.333,
+            4.588
+          ]
+        }
+      },
+      "budget": {
+        "score": 62.5406,
+        "tokens": 29115.49,
+        "gains": 77,
+        "losses": 41,
+        "lost_points": 16.7491,
+        "full_lost": 14,
+        "zeroed": 7,
+        "mix": {
+          "graph": 182,
+          "rc": 53,
+          "classic": 89,
+          "enhanced": 28,
+          "default": 48
+        },
+        "paired": {
+          "interval": [
+            1.706,
+            6.622
+          ]
+        }
+      },
+      "cascade": {
+        "score": 62.9896,
+        "tokens": 44883.72,
+        "gains": 86,
+        "losses": 48,
+        "lost_points": 19.3158,
+        "full_lost": 16,
+        "zeroed": 8,
+        "mix": {
+          "graph": 163,
+          "rc": 89,
+          "classic": 79,
+          "enhanced": 38,
+          "default": 31
+        },
+        "upgrades": 237,
+        "paired": {
+          "interval": [
+            1.97,
+            7.079
+          ]
+        }
+      }
+    },
+    "subset_oracles": {
+      "2": {
+        "modes": [
+          "graph",
+          "rc"
+        ],
+        "score": 69.47688,
+        "tokens": 28515.63
+      },
+      "3": {
+        "modes": [
+          "classic",
+          "graph",
+          "rc"
+        ],
+        "score": 72.64801,
+        "tokens": 23140.2
+      },
+      "4": {
+        "modes": [
+          "classic",
+          "graph",
+          "default",
+          "rc"
+        ],
+        "score": 72.79384,
+        "tokens": 21540.97
+      }
+    },
+    "all_five_tokens": 217223.3
+  },
+  "locomo": {
+    "ref": "default",
+    "type_map": {
+      "1": "default",
+      "2": "default",
+      "3": "default",
+      "4": "default"
+    },
+    "strategies": {
+      "classic": {
+        "score": 56.42857,
+        "tokens": 1251.58,
+        "gains": 51,
+        "losses": 459,
+        "lost_points": 459.0,
+        "full_lost": 459,
+        "zeroed": 459,
+        "mix": {
+          "classic": 1540
+        }
+      },
+      "graph": {
+        "score": 73.57143,
+        "tokens": 1321.0,
+        "gains": 68,
+        "losses": 212,
+        "lost_points": 212.0,
+        "full_lost": 212,
+        "zeroed": 212,
+        "mix": {
+          "graph": 1540
+        }
+      },
+      "default": {
+        "score": 82.92208,
+        "tokens": 12547.06,
+        "gains": 0,
+        "losses": 0,
+        "lost_points": 0,
+        "full_lost": 0,
+        "zeroed": 0,
+        "mix": {
+          "default": 1540
+        }
+      },
+      "enhanced": {
+        "score": 82.92208,
+        "tokens": 12625.83,
+        "gains": 0,
+        "losses": 0,
+        "lost_points": 0,
+        "full_lost": 0,
+        "zeroed": 0,
+        "mix": {
+          "enhanced": 1540
+        }
+      },
+      "rc": {
+        "score": 82.85714,
+        "tokens": 12586.89,
+        "gains": 0,
+        "losses": 1,
+        "lost_points": 1.0,
+        "full_lost": 1,
+        "zeroed": 1,
+        "mix": {
+          "rc": 1540
+        }
+      },
+      "oracle": {
+        "score": 88.05195,
+        "tokens": 2504.62,
+        "gains": 79,
+        "losses": 0,
+        "lost_points": 0,
+        "full_lost": 0,
+        "zeroed": 0,
+        "mix": {
+          "classic": 641,
+          "graph": 717,
+          "default": 182
+        }
+      },
+      "type_oracle": {
+        "score": 82.92208,
+        "tokens": 12547.06,
+        "gains": 0,
+        "losses": 0,
+        "lost_points": 0,
+        "full_lost": 0,
+        "zeroed": 0,
+        "mix": {
+          "default": 1540
+        }
+      },
+      "type_cv": {
+        "score": 82.92208,
+        "tokens": 12547.06,
+        "gains": 0,
+        "losses": 0,
+        "lost_points": 0,
+        "full_lost": 0,
+        "zeroed": 0,
+        "mix": {
+          "default": 1540
+        }
+      },
+      "text": {
+        "score": 82.53247,
+        "tokens": 10452.28,
+        "gains": 15,
+        "losses": 21,
+        "lost_points": 21.0,
+        "full_lost": 21,
+        "zeroed": 21,
+        "mix": {
+          "rc": 754,
+          "enhanced": 313,
+          "graph": 275,
+          "default": 182,
+          "classic": 16
+        },
+        "paired": {
+          "interval": [
+            -0.938,
+            0.208
+          ]
+        }
+      },
+      "domain": {
+        "score": 82.72727,
+        "tokens": 10859.78,
+        "gains": 13,
+        "losses": 16,
+        "lost_points": 16.0,
+        "full_lost": 16,
+        "zeroed": 16,
+        "mix": {
+          "rc": 663,
+          "default": 642,
+          "graph": 228,
+          "classic": 7
+        },
+        "paired": {
+          "interval": [
+            -0.625,
+            0.262
+          ]
+        }
+      },
+      "safe": {
+        "score": 82.98701,
+        "tokens": 12395.03,
+        "gains": 2,
+        "losses": 1,
+        "lost_points": 1.0,
+        "full_lost": 1,
+        "zeroed": 1,
+        "mix": {
+          "default": 1519,
+          "graph": 21
+        },
+        "paired": {
+          "interval": [
+            -0.138,
+            0.294
+          ]
+        }
+      },
+      "budget": {
+        "score": 82.53247,
+        "tokens": 9739.49,
+        "gains": 24,
+        "losses": 30,
+        "lost_points": 30.0,
+        "full_lost": 30,
+        "zeroed": 30,
+        "mix": {
+          "rc": 661,
+          "enhanced": 284,
+          "graph": 365,
+          "default": 209,
+          "classic": 21
+        },
+        "paired": {
+          "interval": [
+            -0.932,
+            0.13
+          ]
+        }
+      },
+      "cascade": {
+        "score": 82.92208,
+        "tokens": 9842.6,
+        "gains": 26,
+        "losses": 26,
+        "lost_points": 26.0,
+        "full_lost": 26,
+        "zeroed": 26,
+        "mix": {
+          "rc": 551,
+          "enhanced": 273,
+          "graph": 503,
+          "default": 198,
+          "classic": 15
+        },
+        "upgrades": 1037,
+        "paired": {
+          "interval": [
+            -0.591,
+            0.669
+          ]
+        }
+      }
+    },
+    "subset_oracles": {
+      "2": {
+        "modes": [
+          "graph",
+          "default"
+        ],
+        "score": 87.33766,
+        "tokens": 2872.89
+      },
+      "3": {
+        "modes": [
+          "classic",
+          "graph",
+          "default"
+        ],
+        "score": 88.05195,
+        "tokens": 2504.62
+      },
+      "4": {
+        "modes": [
+          "classic",
+          "graph",
+          "default",
+          "enhanced"
+        ],
+        "score": 88.05195,
+        "tokens": 2504.62
+      }
+    },
+    "all_five_tokens": 40332.36
+  }
+}

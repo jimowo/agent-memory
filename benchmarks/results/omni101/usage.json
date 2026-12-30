@@ -1,0 +1,10 @@
+{
+  "model": "deepseek-v4-flash",
+  "calls": 7271,
+  "tokens": 3615115,
+  "kinds": {
+    "binary": 4462,
+    "item": 2687,
+    "order": 122
+  }
+}
