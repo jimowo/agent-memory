@@ -1,6 +1,8 @@
 __pycache__/
 *.sqlite*
 .venv/
+/.agent-team/
+.ruff_cache/
 
 locomo10.json
 .cache/

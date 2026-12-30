@@ -16,6 +16,8 @@
 
 ## 最新进展
 
+**[v1.1.0-rc.1 · 离线证据质量分析](docs/evidence110.md)**　新增 `evidence_features` 和 `python -m memo_field evidence -`。复核 1,940 题中的 BEAM 142 道可提升题、LoCoMo 79 道可恢复题和反向失分。附[逐题表](benchmarks/results/evidence110/cases.csv)与按对话留出的复算结果。评分、默认检索和 MCP 工具保持原样。
+
 **[v1.0.1-rc.1 · 可选证据复核](docs/consistency101.md)**　`Field.ask(question, audit=3)` 在 BEAM 上从 40.75% 提升至 43.50%，低于 Graph 的 45.75%。LongMemEval-S 从 94.0% 降至 92.6%，因此默认关闭。下方正式版跑分保持不变。
 
 **[v1.0.0 · 本地记忆服务正式版](docs/v100.md)**　Windows、Linux 和 macOS 上的 Python 3.11–3.14 共 12 组测试通过。修复连续写入时历史版本时间戳重合的问题。提供离线模式、整库快照、校验恢复及 16 个 MCP 工具。

@@ -16,6 +16,8 @@
 
 ## What's new
 
+**[v1.1.0-rc.1 · Offline evidence diagnostics](docs/evidence110.md)** adds `evidence_features` and `python -m memo_field evidence -`. The [case table](benchmarks/results/evidence110/cases.csv) covers 1,940 questions, including 142 BEAM and 79 LoCoMo opportunities, plus regressions. The analysis holds out entire conversations and reports bounds for ungraded intermediate answers. Scoring, default retrieval and the MCP tools are unchanged.
+
 **[v1.0.1-rc.1 · Optional evidence review](docs/consistency101.md)**　`Field.ask(question, audit=3)` improved BEAM from 40.75% to 43.50%, below Graph at 45.75%. LongMemEval-S fell from 94.0% to 92.6%, so review remains off by default. The stable benchmark tables below still describe v1.0.0.
 
 **[v1.0.0 · Local memory service](docs/v100.md)** All 12 combinations of Windows, Linux and macOS with Python 3.11–3.14 passed. This release fixes version collisions on low-resolution clocks and includes offline mode, verified SQLite snapshots and 16 MCP tools.
